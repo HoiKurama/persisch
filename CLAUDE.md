@@ -1,0 +1,50 @@
+# Goftogu (Persisch lernen)
+
+Lern-App (PWA) für einen Schüler, der Persisch **verstehen und sprechen** lernen will, um mit seiner Familie
+(Iran, Farsi) zu reden. Er fängt bei null an und lernt allein. Der Nutzer ist kein Entwickler: Deutsch,
+Alltagssprache, Fachbegriffe kurz erklären.
+
+## Wichtig
+- **Öffentliches Repo** (`HoiKurama/persisch`, GitHub Pages: https://hoikurama.github.io/persisch/).
+  Nur Lerninhalte, nie persönliche Daten (keine echten Namen von Verwandten, keine Lernstände).
+- Pushen ist erlaubt. Vor jedem Push `git diff --cached` auf persönliche Daten prüfen.
+- Node liegt in `~/.local/node/bin`: Befehle mit `export PATH="$HOME/.local/node/bin:$PATH";` beginnen.
+- `ton-test/` ist ein lokaler Stimmen-Vergleich und nicht im Repo.
+
+## Sprache und Inhalte
+- **Gesprochenes Teheraner Alltagspersisch** (mikham, umadam, -in statt -id), nicht Schriftsprache.
+- Umschrift-Regeln in `src/config/umschrift.ts` (â, kh, gh, sh, ch, zh, ’). Einheitlich halten.
+- Ältere Verwandte werden mit shomâ angesprochen, Gleichaltrige mit to.
+- Figuren in den Dialogen: Sâm (Lernender aus Deutschland, 17), Tante (khâle), Cousine Minâ. Sâm spricht mit Farid,
+  weibliche Figuren mit Dilara.
+- Inhalte schreibt Claude. Gemeldete Fehler kommen als kopierter Text aus der App (Mehr → Gemeldete Fehler).
+
+## Technik
+Vite 8, React 19, TypeScript 7, Tailwind 4, Dexie 4 (IndexedDB), react-router 8 (HashRouter), vite-plugin-pwa, Vitest.
+
+- Lektionen: `src/inhalt/lektion-NN.ts`, eingetragen in `src/inhalt/index.ts` (Imports dort mit `.ts`-Endung,
+  weil `scripts/ton-erzeugen.ts` sie direkt mit Node lädt). 6–10 Ausdrücke je Lektion, IDs eindeutig (`lNN-…`, `dNN-n`).
+- **Tondateien:** `npm run ton` erzeugt fehlende oder geänderte Dateien in `public/audio/` mit edge-tts
+  (Stimmen `fa-IR-FaridNeural`, `fa-IR-DilaraNeural`, vom Nutzer gewählt) und `afconvert`. edge-tts liegt per
+  `pip --user` in `~/Library/Python/3.9/bin`. Weicht die Aussprache ab, Feld `tts` mit Vokalzeichen setzen.
+  Der Test `inhalt.test.ts` meldet fehlende Tondateien.
+- Lernlogik als reine Funktionen mit Tests in `src/logic/` (Leitner-Kasten, Sitzung nach Tagesziel, Serie, Quiz,
+  Rollenspiel-Text). Datenänderungen in `src/db/aktionen.ts`.
+- Datenbank-Schema `src/db/db.ts`: bei Änderungen neue `version()` anlegen, nie die alte ändern.
+  Backup (`src/db/backup.ts`) enthält keine Aufnahmen.
+- Gestaltung „Kāshi“: Farben als CSS-Variablen in `src/index.css` (Hell und Dunkel). Türkis = anfassen/hören,
+  Safran = Fortschritt, Granatapfel = nochmal/Fehler. Abspielknopf ist der achtzackige Stern (`src/ui/Stern.tsx`).
+  Persisch in Vazirmatn (Klasse `fa`), Umschrift fett (Klasse `um`). Tap-Flächen mindestens 44 px.
+- Im Entwicklungsmodus ist die Datenbank als `window.goftoguDb` erreichbar.
+
+## Prüfen vor „fertig“
+`npm test`, `npm run build`, `npm run lint` (nur Warnungen erlaubt). Vorschau `persisch` (Port 5175) und
+`persisch-build` (Port 4175) in `../../.claude/launch.json`, bei 375 px in Hell und Dunkel, Konsole ohne Fehler.
+Veröffentlichen mit `npm run veroeffentlichen` (Zweig gh-pages).
+
+## Stand und Phasen
+1. ✅ v0.1.0 (2026-12-09): Lektion 1–4, sechs Schritte je Lektion (Dialog, Wörter, Hören-Quiz, Sätze bauen,
+   Nachsprechen mit Aufnahme, Rollenspiel-Text für ChatGPT), Wiederholen (Leitner, zwei Richtungen),
+   Tagesziel 5/15/30 Min., Serie, Meldungen, Backup, offline.
+2. Lektion 5–12 (Liste in `DEMNAECHST` in `src/inhalt/index.ts`).
+3. Schrift-Modul: Alphabet und Buchstabenformen.

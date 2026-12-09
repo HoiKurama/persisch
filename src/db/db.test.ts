@@ -1,0 +1,73 @@
+import 'fake-indexeddb/auto'
+import { beforeEach, describe, expect, it } from 'vitest'
+import { GoftoguDB } from './db'
+import { kartenAnlegen, karteBewerten, lernzeitDazu, meldungenAlsText, melden, naechsteLektionId, schrittErledigt } from './aktionen'
+import { BackupFehler, exportiere, pruefeBackup, spieleEin } from './backup'
+import { LEKTIONEN } from '../inhalt'
+
+let d: GoftoguDB
+let n = 0
+beforeEach(() => {
+  d = new GoftoguDB(`test-${n++}`)
+})
+
+const TAG = '2026-12-09'
+
+describe('Lektionsfortschritt', () => {
+  it('nach „Wörter“ landen alle Ausdrücke als je zwei Karten im Kasten', async () => {
+    await schrittErledigt('l01', 'dialog', TAG, d)
+    expect(await d.karten.count()).toBe(0)
+    await schrittErledigt('l01', 'woerter', TAG, d)
+    expect(await d.karten.count()).toBe(LEKTIONEN[0].ausdruecke.length * 2)
+  })
+
+  it('Lektion ist fertig, wenn alle sechs Schritte erledigt sind', async () => {
+    for (const s of ['dialog', 'woerter', 'quiz', 'bauen', 'sprechen'] as const) await schrittErledigt('l01', s, TAG, d)
+    expect((await d.lektionen.get('l01'))?.fertigAm).toBeUndefined()
+    await schrittErledigt('l01', 'rollenspiel', TAG, d)
+    expect((await d.lektionen.get('l01'))?.fertigAm).toBe(TAG)
+    expect(naechsteLektionId(await d.lektionen.toArray())).toBe('l02')
+  })
+
+  it('Karten erneut anlegen überschreibt keinen Fortschritt', async () => {
+    await kartenAnlegen('l01', TAG, d)
+    const k = (await d.karten.get('l01-salam:hoeren'))!
+    await karteBewerten(k, 'gut', '2026-12-10', d)
+    await kartenAnlegen('l01', TAG, d)
+    expect((await d.karten.get('l01-salam:hoeren'))?.fach).toBe(2)
+  })
+})
+
+describe('Lernzeit und Meldungen', () => {
+  it('zählt Sekunden pro Tag zusammen', async () => {
+    await lernzeitDazu(30, TAG, d)
+    await lernzeitDazu(45, TAG, d)
+    expect((await d.tage.get(TAG))?.sekunden).toBe(75)
+  })
+
+  it('Meldungen werden lesbar zum Kopieren', async () => {
+    await melden({ eintragId: 'l01-salam', art: 'aussprache', notiz: 'zu schnell' }, d)
+    const t = meldungenAlsText(await d.meldungen.toArray())
+    expect(t).toContain('salâm')
+    expect(t).toContain('Klingt falsch')
+    expect(t).toContain('zu schnell')
+  })
+})
+
+describe('Backup', () => {
+  it('exportieren und in eine leere Datenbank einlesen', async () => {
+    await schrittErledigt('l01', 'woerter', TAG, d)
+    await lernzeitDazu(120, TAG, d)
+    const b = pruefeBackup(JSON.parse(JSON.stringify(await exportiere(d))))
+    const ziel = new GoftoguDB(`test-${n++}`)
+    await spieleEin(ziel, b)
+    expect(await ziel.karten.count()).toBe(20)
+    expect((await ziel.tage.get(TAG))?.sekunden).toBe(120)
+  })
+
+  it('lehnt fremde oder kaputte Dateien verständlich ab', () => {
+    expect(() => pruefeBackup({ app: 'mein-tag', version: 1, daten: {} })).toThrow(BackupFehler)
+    expect(() => pruefeBackup({ app: 'goftogu', version: 99, daten: {} })).toThrow(/neueren Version/)
+    expect(() => pruefeBackup({ app: 'goftogu', version: 1, daten: { karten: [{ x: 1 }] } })).toThrow(/beschädigt/)
+  })
+})

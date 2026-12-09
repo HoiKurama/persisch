@@ -1,0 +1,124 @@
+@import 'tailwindcss';
+@import '@fontsource-variable/atkinson-hyperlegible-next/wght.css';
+@import '@fontsource-variable/vazirmatn/wght.css';
+
+/*
+  Gestaltung „Kāshi“: Farben persischer Fliesen. Kühles Porzellanweiß als Grund, Lapisblau als Schrift,
+  Türkis (firuze) für alles, was man anfassen oder hören kann, Safran für Fortschritt, Granatapfel für „nochmal“.
+  Nachts: tiefes Lapisblau. Einziges Schmuckstück: der achtzackige Fliesenstern als Abspielknopf.
+*/
+
+@custom-variant dark (&:where([data-theme='dunkel'], [data-theme='dunkel'] *));
+
+:root {
+  --bg: #f5f7fa;
+  --flaeche: #ffffff;
+  --flaeche-2: #e8edf4;
+  --tinte: #182244;
+  --tinte-2: #4e5a78;
+  --linie: #d5dce8;
+  --firuze: #0b7a76;
+  --firuze-zart: #dff1ef;
+  --safran: #9a6500;
+  --safran-fuell: #f2b630;
+  --anar: #b0243c;
+  --anar-zart: #f9e3e7;
+  color-scheme: light;
+}
+
+[data-theme='dunkel'] {
+  --bg: #0e1324;
+  --flaeche: #161d33;
+  --flaeche-2: #20294a;
+  --tinte: #e9edf7;
+  --tinte-2: #a5aecb;
+  --linie: #2a3456;
+  --firuze: #45c7be;
+  --firuze-zart: #123a44;
+  --safran: #f2c14e;
+  --safran-fuell: #f2c14e;
+  --anar: #ff7d8e;
+  --anar-zart: #3d1a2a;
+  color-scheme: dark;
+}
+
+@theme inline {
+  --color-grund: var(--bg);
+  --color-flaeche: var(--flaeche);
+  --color-flaeche-2: var(--flaeche-2);
+  --color-tinte: var(--tinte);
+  --color-tinte-2: var(--tinte-2);
+  --color-linie: var(--linie);
+  --color-firuze: var(--firuze);
+  --color-firuze-zart: var(--firuze-zart);
+  --color-safran: var(--safran);
+  --color-safran-fuell: var(--safran-fuell);
+  --color-anar: var(--anar);
+  --color-anar-zart: var(--anar-zart);
+  --font-sans: 'Atkinson Hyperlegible Next Variable', system-ui, sans-serif;
+  --font-fa: 'Vazirmatn Variable', 'Geeza Pro', system-ui, sans-serif;
+}
+
+@layer base {
+  html {
+    background: var(--bg);
+    -webkit-text-size-adjust: 100%;
+    -webkit-tap-highlight-color: transparent;
+  }
+
+  body {
+    margin: 0;
+    background: var(--bg);
+    color: var(--tinte);
+    font-family: var(--font-sans);
+    font-size: 17px;
+    line-height: 1.45;
+    -webkit-font-smoothing: antialiased;
+  }
+
+  /* Persische Schrift: eigene Schriftart, von rechts nach links, etwas mehr Zeilenabstand */
+  .fa {
+    font-family: var(--font-fa);
+    direction: rtl;
+    line-height: 1.8;
+  }
+
+  /* Umschrift: das, was man liest und nachspricht */
+  .um {
+    font-weight: 700;
+    letter-spacing: -0.005em;
+  }
+
+  :focus-visible {
+    outline: 3px solid var(--firuze);
+    outline-offset: 2px;
+    border-radius: 12px;
+  }
+
+  button {
+    font: inherit;
+    color: inherit;
+  }
+
+  dialog::backdrop {
+    background: rgb(14 19 36 / 0.45);
+  }
+}
+
+/* Der Stern dreht sich beim Abspielen um eine Achtel-Drehung (nur wenn Bewegung erlaubt ist) */
+@media (prefers-reduced-motion: no-preference) {
+  .stern-form {
+    transition: transform 380ms cubic-bezier(0.3, 1.4, 0.5, 1);
+    transform-origin: center;
+  }
+  .stern-laeuft .stern-form {
+    transform: rotate(45deg);
+  }
+  .wackeln {
+    animation: wackeln 300ms ease-in-out;
+  }
+  @keyframes wackeln {
+    25% { transform: translateX(-6px); }
+    75% { transform: translateX(6px); }
+  }
+}

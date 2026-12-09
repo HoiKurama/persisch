@@ -1,0 +1,258 @@
+{
+  "l01-salam": {
+    "text": "سلام",
+    "stimme": "farid"
+  },
+  "l01-khubi": {
+    "text": "خوبی؟",
+    "stimme": "farid"
+  },
+  "l01-khubin": {
+    "text": "خوبین؟",
+    "stimme": "farid"
+  },
+  "l01-chetori": {
+    "text": "چطوری؟",
+    "stimme": "farid"
+  },
+  "l01-khubam": {
+    "text": "خوبم، مرسی.",
+    "stimme": "farid"
+  },
+  "l01-badnistam": {
+    "text": "بد نیستم.",
+    "stimme": "farid"
+  },
+  "l01-shomachetorin": {
+    "text": "شما چطورین؟",
+    "stimme": "farid"
+  },
+  "l01-sobh": {
+    "text": "صبح بخیر",
+    "stimme": "farid"
+  },
+  "l01-shab": {
+    "text": "شب بخیر",
+    "stimme": "farid"
+  },
+  "l01-khodahafez": {
+    "text": "خداحافظ",
+    "stimme": "farid"
+  },
+  "d01-1": {
+    "text": "سلام عزیزم! خوبی؟",
+    "stimme": "dilara"
+  },
+  "d01-2": {
+    "text": "سلام خاله! خوبم، مرسی. شما چطورین؟",
+    "stimme": "farid"
+  },
+  "d01-3": {
+    "text": "مرسی، بد نیستم. بیا تو!",
+    "stimme": "dilara"
+  },
+  "d01-4": {
+    "text": "خداحافظ خاله! شب بخیر.",
+    "stimme": "farid"
+  },
+  "d01-5": {
+    "text": "خداحافظ عزیزم. شب بخیر.",
+    "stimme": "dilara"
+  },
+  "l02-esmet": {
+    "text": "اسمت چیه؟",
+    "stimme": "farid"
+  },
+  "l02-esmam": {
+    "text": "اسمم سامه.",
+    "stimme": "farid"
+  },
+  "l02-khoshbakhtam": {
+    "text": "خوشبختم.",
+    "stimme": "farid"
+  },
+  "l02-chandsal": {
+    "text": "چند سالته؟",
+    "stimme": "farid"
+  },
+  "l02-hivdah": {
+    "text": "هفده سالمه.",
+    "stimme": "farid"
+  },
+  "l02-almanzendegi": {
+    "text": "من تو آلمان زندگی می‌کنم.",
+    "stimme": "farid"
+  },
+  "l02-daneshamuz": {
+    "text": "من دانش‌آموزم.",
+    "stimme": "farid"
+  },
+  "l02-yekam": {
+    "text": "یه کم فارسی بلدم.",
+    "stimme": "farid"
+  },
+  "l02-motevajeh": {
+    "text": "ببخشید، متوجه نشدم.",
+    "stimme": "farid"
+  },
+  "l02-yavashtar": {
+    "text": "لطفاً یواش‌تر.",
+    "stimme": "farid"
+  },
+  "d02-1": {
+    "text": "سلام! من مینام. اسمت چیه؟",
+    "stimme": "dilara"
+  },
+  "d02-2": {
+    "text": "سلام مینا! اسمم سامه. خوشبختم.",
+    "stimme": "farid"
+  },
+  "d02-3": {
+    "text": "منم خوشبختم. چند سالته؟",
+    "stimme": "dilara"
+  },
+  "d02-4": {
+    "text": "هفده سالمه. من تو آلمان زندگی می‌کنم.",
+    "stimme": "farid"
+  },
+  "d02-5": {
+    "text": "وای، فارسی بلدی؟",
+    "stimme": "dilara"
+  },
+  "d02-6": {
+    "text": "یه کم. لطفاً یواش‌تر!",
+    "stimme": "farid"
+  },
+  "d02-7": {
+    "text": "باشه!",
+    "stimme": "dilara"
+  },
+  "l03-mamanbaba": {
+    "text": "مامان و بابا",
+    "stimme": "farid"
+  },
+  "l03-baradar": {
+    "text": "برادر",
+    "stimme": "farid"
+  },
+  "l03-khahar": {
+    "text": "خواهر",
+    "stimme": "farid"
+  },
+  "l03-mamanbozorg": {
+    "text": "مامان‌بزرگ",
+    "stimme": "farid"
+  },
+  "l03-bababozorg": {
+    "text": "بابابزرگ",
+    "stimme": "farid"
+  },
+  "l03-khale": {
+    "text": "خاله",
+    "stimme": "farid"
+  },
+  "l03-amme": {
+    "text": "عمه",
+    "stimme": "farid"
+  },
+  "l03-dayi": {
+    "text": "دایی",
+    "stimme": "farid"
+  },
+  "l03-amu": {
+    "text": "عمو",
+    "stimme": "farid"
+  },
+  "l03-daram": {
+    "text": "یه برادر و یه خواهر دارم.",
+    "stimme": "farid"
+  },
+  "d03-1": {
+    "text": "این مامان‌بزرگه.",
+    "stimme": "dilara"
+  },
+  "d03-2": {
+    "text": "این کیه؟",
+    "stimme": "farid"
+  },
+  "d03-3": {
+    "text": "این دایی رضاست، برادر مامانم.",
+    "stimme": "dilara"
+  },
+  "d03-4": {
+    "text": "تو برادر داری؟",
+    "stimme": "farid"
+  },
+  "d03-5": {
+    "text": "نه، یه خواهر دارم. تو چی؟",
+    "stimme": "dilara"
+  },
+  "d03-6": {
+    "text": "من یه برادر و یه خواهر دارم.",
+    "stimme": "farid"
+  },
+  "l04-mamnun": {
+    "text": "ممنون",
+    "stimme": "farid"
+  },
+  "l04-kheylimamnun": {
+    "text": "خیلی ممنون",
+    "stimme": "farid"
+  },
+  "l04-khahesh": {
+    "text": "خواهش می‌کنم",
+    "stimme": "farid"
+  },
+  "l04-befarmayid": {
+    "text": "بفرمایید",
+    "stimme": "farid"
+  },
+  "l04-bebakhshid": {
+    "text": "ببخشید",
+    "stimme": "farid"
+  },
+  "l04-dastet": {
+    "text": "دستت درد نکنه",
+    "stimme": "farid"
+  },
+  "l04-dastetun": {
+    "text": "دستتون درد نکنه",
+    "stimme": "farid"
+  },
+  "l04-ghabel": {
+    "text": "قابل نداره",
+    "stimme": "farid"
+  },
+  "l04-chashm": {
+    "text": "چشم",
+    "stimme": "farid"
+  },
+  "l04-sir": {
+    "text": "نه مرسی، سیر شدم.",
+    "stimme": "farid"
+  },
+  "d04-1": {
+    "text": "بفرمایید، چایی!",
+    "stimme": "dilara"
+  },
+  "d04-2": {
+    "text": "خیلی ممنون خاله جون. دستتون درد نکنه.",
+    "stimme": "farid"
+  },
+  "d04-3": {
+    "text": "خواهش می‌کنم عزیزم. شیرینی هم بخور!",
+    "stimme": "dilara"
+  },
+  "d04-4": {
+    "text": "نه مرسی، سیر شدم.",
+    "stimme": "farid"
+  },
+  "d04-5": {
+    "text": "تعارف نکن! بخور!",
+    "stimme": "dilara"
+  },
+  "d04-6": {
+    "text": "چشم!",
+    "stimme": "farid"
+  }
+}

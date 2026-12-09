@@ -1,0 +1,72 @@
+import Dexie, { type EntityTable } from 'dexie'
+import type { Karte } from '../logic/leitner'
+import type { Lerntag } from '../logic/serie'
+import type { Tagesziel } from '../logic/sitzung'
+
+export interface Einstellungen {
+  id: 'app'
+  eingerichtet: boolean
+  tagesziel: Tagesziel
+  /** persische Schrift unter der Umschrift zeigen */
+  schrift: boolean
+  /** Abspieltempo: 1 = normal, 0.75 = langsam */
+  tempo: 1 | 0.75
+  theme: 'system' | 'hell' | 'dunkel'
+}
+
+export const SCHRITTE = ['dialog', 'woerter', 'quiz', 'bauen', 'sprechen', 'rollenspiel'] as const
+export type Schritt = (typeof SCHRITTE)[number]
+
+export interface LektionStand {
+  /** Lektions-ID, z. B. "l01" */
+  id: string
+  erledigt: Schritt[]
+  fertigAm?: string
+}
+
+export interface Aufnahme {
+  /** Ausdruck-ID */
+  id: string
+  blob: Blob
+  typ: string
+  am: string
+}
+
+export interface Meldung {
+  id: string
+  eintragId: string
+  art: 'aussprache' | 'uebersetzung' | 'anderes'
+  notiz: string
+  am: string
+}
+
+export class GoftoguDB extends Dexie {
+  einstellungen!: EntityTable<Einstellungen, 'id'>
+  karten!: EntityTable<Karte, 'id'>
+  lektionen!: EntityTable<LektionStand, 'id'>
+  tage!: EntityTable<Lerntag, 'id'>
+  aufnahmen!: EntityTable<Aufnahme, 'id'>
+  meldungen!: EntityTable<Meldung, 'id'>
+
+  constructor(name = 'goftogu') {
+    super(name)
+    this.version(1).stores({
+      einstellungen: 'id',
+      karten: 'id, faellig, ausdruckId',
+      lektionen: 'id',
+      tage: 'id',
+      aufnahmen: 'id',
+      meldungen: 'id, eintragId',
+    })
+  }
+}
+
+/** Tabellen im Backup. Aufnahmen fehlen absichtlich (zu groß, nur fürs eigene Vergleichen). */
+export const BACKUP_TABELLEN = ['einstellungen', 'karten', 'lektionen', 'tage', 'meldungen'] as const
+export type BackupTabelle = (typeof BACKUP_TABELLEN)[number]
+
+export const db = new GoftoguDB()
+
+export function standardEinstellungen(): Einstellungen {
+  return { id: 'app', eingerichtet: false, tagesziel: 15, schrift: true, tempo: 1, theme: 'system' }
+}
