@@ -254,5 +254,265 @@
   "d04-6": {
     "text": "چشم!",
     "stimme": "farid"
+  },
+  "l05-nushejan": {
+    "text": "نوش جان!",
+    "stimme": "farid"
+  },
+  "l05-khoshmaze": {
+    "text": "خیلی خوشمزه‌ست!",
+    "stimme": "farid"
+  },
+  "l05-bahbah": {
+    "text": "به به!",
+    "stimme": "farid"
+  },
+  "l05-goshname": {
+    "text": "گشنمه.",
+    "stimme": "farid"
+  },
+  "l05-bazam": {
+    "text": "بازم می‌خوای؟",
+    "stimme": "farid"
+  },
+  "l05-yekamdige": {
+    "text": "یه کم دیگه، لطفاً.",
+    "stimme": "farid"
+  },
+  "l05-ab": {
+    "text": "آب می‌خوام، لطفاً.",
+    "stimme": "farid"
+  },
+  "l05-namak": {
+    "text": "نمک رو می‌دی؟",
+    "stimme": "farid"
+  },
+  "l05-nun": {
+    "text": "نون",
+    "stimme": "farid"
+  },
+  "l05-berenj": {
+    "text": "برنج",
+    "stimme": "farid"
+  },
+  "d05-1": {
+    "text": "شام حاضره! بیاین سر سفره.",
+    "stimme": "dilara"
+  },
+  "d05-2": {
+    "text": "به به! چه بوی خوبی!",
+    "stimme": "farid"
+  },
+  "d05-3": {
+    "text": "نوش جان! قورمه‌سبزی درست کردم.",
+    "stimme": "dilara"
+  },
+  "d05-4": {
+    "text": "خیلی خوشمزه‌ست! دستتون درد نکنه.",
+    "stimme": "farid"
+  },
+  "d05-5": {
+    "text": "بازم می‌خوای؟",
+    "stimme": "dilara"
+  },
+  "d05-6": {
+    "text": "آره، یه کم دیگه لطفاً. نون هم می‌خوام.",
+    "stimme": "farid"
+  },
+  "l06-eins": {
+    "text": "یک، دو، سه، چهار، پنج",
+    "stimme": "farid"
+  },
+  "l06-sechs": {
+    "text": "شیش، هفت، هشت، نه، ده",
+    "stimme": "farid"
+  },
+  "l06-zehner": {
+    "text": "بیست، سی، چهل، پنجا، صد",
+    "stimme": "farid"
+  },
+  "l06-bistopanj": {
+    "text": "بیست و پنج",
+    "stimme": "farid"
+  },
+  "l06-chandsaletune": {
+    "text": "شما چند سالتونه؟",
+    "stimme": "farid"
+  },
+  "l06-saat": {
+    "text": "ساعت چنده؟",
+    "stimme": "farid"
+  },
+  "l06-panje": {
+    "text": "الان ساعت پنجه.",
+    "stimme": "farid"
+  },
+  "l06-haftonim": {
+    "text": "ساعت هفت و نیم",
+    "stimme": "farid"
+  },
+  "l06-chandta": {
+    "text": "چند تا؟",
+    "stimme": "farid"
+  },
+  "l06-farda": {
+    "text": "فردا ساعت ده می‌بینمت.",
+    "stimme": "farid"
+  },
+  "d06-1": {
+    "text": "سام، ساعت چنده؟",
+    "stimme": "dilara"
+  },
+  "d06-2": {
+    "text": "الان ساعت پنجه.",
+    "stimme": "farid"
+  },
+  "d06-3": {
+    "text": "وای! ساعت هفت و نیم کلاس زبان دارم.",
+    "stimme": "dilara"
+  },
+  "d06-4": {
+    "text": "باشه. فردا ساعت ده می‌بینمت؟",
+    "stimme": "farid"
+  },
+  "d06-5": {
+    "text": "آره! مامان‌بزرگ هم میاد. می‌دونی چند سالشه؟",
+    "stimme": "dilara"
+  },
+  "d06-6": {
+    "text": "نه. چند سالشه؟",
+    "stimme": "farid"
+  },
+  "d06-7": {
+    "text": "هشتاد و دو سالشه!",
+    "stimme": "dilara"
+  },
+  "l07-inchiye": {
+    "text": "این چیه؟",
+    "stimme": "farid"
+  },
+  "l07-yanichi": {
+    "text": "یعنی چی؟",
+    "stimme": "farid"
+  },
+  "l07-befarsi": {
+    "text": "به فارسی چی می‌گن؟",
+    "stimme": "farid"
+  },
+  "l07-kojai": {
+    "text": "کجایی؟",
+    "stimme": "farid"
+  },
+  "l07-kojazendegi": {
+    "text": "کجا زندگی می‌کنی؟",
+    "stimme": "farid"
+  },
+  "l07-key": {
+    "text": "کی میای؟",
+    "stimme": "farid"
+  },
+  "l07-chera": {
+    "text": "چرا نمیای؟",
+    "stimme": "farid"
+  },
+  "l07-chikar": {
+    "text": "چی کار می‌کنی؟",
+    "stimme": "farid"
+  },
+  "l07-chimikhai": {
+    "text": "چی می‌خوای؟",
+    "stimme": "farid"
+  },
+  "l07-kodum": {
+    "text": "کدوم رو می‌خوای؟",
+    "stimme": "farid"
+  },
+  "d07-1": {
+    "text": "مینا، این چیه؟",
+    "stimme": "farid"
+  },
+  "d07-2": {
+    "text": "این سماوره.",
+    "stimme": "dilara"
+  },
+  "d07-3": {
+    "text": "سماور یعنی چی؟",
+    "stimme": "farid"
+  },
+  "d07-4": {
+    "text": "باهاش چایی درست می‌کنیم. تو آلمان سماور ندارین؟",
+    "stimme": "dilara"
+  },
+  "d07-5": {
+    "text": "نه، ما کتری داریم. چرا این‌قدر بزرگه؟",
+    "stimme": "farid"
+  },
+  "d07-6": {
+    "text": "چون خانواده‌ی ما خیلی بزرگه!",
+    "stimme": "dilara"
+  },
+  "l08-chekhabar": {
+    "text": "چه خبر؟",
+    "stimme": "farid"
+  },
+  "l08-khanevade": {
+    "text": "خانواده خوبن؟",
+    "stimme": "farid"
+  },
+  "l08-salamberesun": {
+    "text": "سلام برسون!",
+    "stimme": "farid"
+  },
+  "l08-chishode": {
+    "text": "چی شده؟",
+    "stimme": "farid"
+  },
+  "l08-khastam": {
+    "text": "خسته‌م.",
+    "stimme": "farid"
+  },
+  "l08-khoshhalam": {
+    "text": "خوشحالم.",
+    "stimme": "farid"
+  },
+  "l08-narahatam": {
+    "text": "ناراحتم.",
+    "stimme": "farid"
+  },
+  "l08-sarma": {
+    "text": "سرما خوردم.",
+    "stimme": "farid"
+  },
+  "l08-ishalla": {
+    "text": "ایشالا زود خوب بشی.",
+    "stimme": "farid"
+  },
+  "l08-deltang": {
+    "text": "دلم براتون تنگ شده.",
+    "stimme": "farid"
+  },
+  "d08-1": {
+    "text": "سام جون، چه خبر؟ خانواده خوبن؟",
+    "stimme": "dilara"
+  },
+  "d08-2": {
+    "text": "سلامتی. همه خوبن، سلام می‌رسونن.",
+    "stimme": "farid"
+  },
+  "d08-3": {
+    "text": "سلامت باشن. چی شده؟ خسته‌ای؟",
+    "stimme": "dilara"
+  },
+  "d08-4": {
+    "text": "آره، یه کم خسته‌م. سرما هم خوردم.",
+    "stimme": "farid"
+  },
+  "d08-5": {
+    "text": "ای وای! ایشالا زود خوب بشی. چایی می‌خوای؟",
+    "stimme": "dilara"
+  },
+  "d08-6": {
+    "text": "آره، مرسی. خیلی خوشحالم که اینجام. دلم براتون تنگ شده بود.",
+    "stimme": "farid"
   }
 }
