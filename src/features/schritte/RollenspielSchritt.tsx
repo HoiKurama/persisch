@@ -1,6 +1,6 @@
 import { useMemo, useState } from 'react'
 import { LEKTIONEN } from '../../inhalt'
-import { rollenspielText } from '../../logic/rollenspiel'
+import { rolleFuerDich, rollenspielText } from '../../logic/rollenspiel'
 import { Knopf } from '../../ui/bausteine'
 import { IconKopieren } from '../../ui/Icons'
 import { Abspielen } from '../../ui/Stern'
@@ -25,7 +25,7 @@ export function RollenspielSchritt({ l, fertig }: SchrittProps) {
   return (
     <>
       <p>
-        Jetzt wird es echt: Du sprichst mit ChatGPT, und ChatGPT spielt <strong>{l.rollenspiel.rolle.replace(/^mein/, 'dein')}</strong>.
+        Jetzt wird es echt: Du sprichst mit ChatGPT, und ChatGPT spielt <strong>{rolleFuerDich(l.rollenspiel.rolle)}</strong>.
       </p>
 
       <ol className="my-5 grid gap-3">

@@ -3,15 +3,17 @@ import { lektion01 } from './lektion-01.ts'
 import { lektion02 } from './lektion-02.ts'
 import { lektion03 } from './lektion-03.ts'
 import { lektion04 } from './lektion-04.ts'
+import { lektion05 } from './lektion-05.ts'
+import { lektion06 } from './lektion-06.ts'
+import { lektion07 } from './lektion-07.ts'
+import { lektion08 } from './lektion-08.ts'
 import type { Ausdruck, DialogZeile, Lektion, LektionVorschau } from './typen.ts'
 
-export const LEKTIONEN: Lektion[] = [lektion01, lektion02, lektion03, lektion04]
+export const LEKTIONEN: Lektion[] = [
+  lektion01, lektion02, lektion03, lektion04, lektion05, lektion06, lektion07, lektion08,
+]
 
 export const DEMNAECHST: LektionVorschau[] = [
-  { nr: 5, titel: 'Essen am Tisch', kurz: 'Lecker!, guten Appetit und noch ein bisschen mehr.' },
-  { nr: 6, titel: 'Zahlen, Alter, Uhrzeit', kurz: 'Von 1 bis 100 und wie spät es ist.' },
-  { nr: 7, titel: 'Fragen stellen', kurz: 'Wer, was, wo, wann, warum?' },
-  { nr: 8, titel: 'Wie geht’s der Familie?', kurz: 'Gefühle und Nachfragen.' },
   { nr: 9, titel: 'Hobbys', kurz: 'Volleyball, Laufen, Klavier, Kochen.' },
   { nr: 10, titel: 'Schule und Alltag', kurz: 'Was du den ganzen Tag machst.' },
   { nr: 11, titel: 'Telefonieren', kurz: 'Ein Anruf bei Verwandten.' },

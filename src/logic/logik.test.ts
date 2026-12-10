@@ -4,7 +4,7 @@ import { bewerte, faelligeKarten, neueKarten, type Karte } from './leitner'
 import { kartenLimit, stelleWiederholungZusammen, verteile, vorschlag } from './sitzung'
 import { serie } from './serie'
 import { ablenker, antworten, bausteine, eignetSichZumBauen, istRichtigGebaut, mische, zufall } from './quiz'
-import { rollenspielText } from './rollenspiel'
+import { rolleFuerDich, rollenspielText } from './rollenspiel'
 import { ALLE_AUSDRUECKE, LEKTIONEN } from '../inhalt'
 
 const HEUTE = '2026-12-09'
@@ -132,6 +132,13 @@ describe('Quiz', () => {
 })
 
 describe('Rollenspiel', () => {
+  it('spricht den Lernenden in der App mit du an', () => {
+    expect(rolleFuerDich('meine Oma, die nach meiner Familie fragt und mir Tee gibt, weil sie mich mag')).toBe(
+      'deine Oma, die nach deiner Familie fragt und dir Tee gibt, weil sie dich mag',
+    )
+    for (const l of LEKTIONEN) expect(rolleFuerDich(l.rollenspiel.rolle), l.id).not.toMatch(/\b(ich|mich|mir|mein\w*)\b/)
+  })
+
   it('nennt Rolle, Ziele und bekannte Wörter', () => {
     const t = rollenspielText(LEKTIONEN[0], LEKTIONEN[0].ausdruecke.slice(0, 2))
     expect(t).toContain('meine Tante')

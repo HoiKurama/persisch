@@ -17,6 +17,8 @@ Alltagssprache, Fachbegriffe kurz erklären.
 - Ältere Verwandte werden mit shomâ angesprochen, Gleichaltrige mit to.
 - Figuren in den Dialogen: Sâm (Lernender aus Deutschland, 17), Tante (khâle), Cousine Minâ. Sâm spricht mit Farid,
   weibliche Figuren mit Dilara.
+- Rollen im Rollenspiel aus Sicht des Lernenden schreiben („meine Tante, die mich …“), ohne „ich“;
+  die App macht daraus „deine Tante, die dich …“ (`rolleFuerDich`).
 - Inhalte schreibt Claude. Gemeldete Fehler kommen als kopierter Text aus der App (Mehr → Gemeldete Fehler).
 
 ## Technik
@@ -46,5 +48,6 @@ Veröffentlichen mit `npm run veroeffentlichen` (Zweig gh-pages).
 1. ✅ v0.1.0 (2026-12-09): Lektion 1–4, sechs Schritte je Lektion (Dialog, Wörter, Hören-Quiz, Sätze bauen,
    Nachsprechen mit Aufnahme, Rollenspiel-Text für ChatGPT), Wiederholen (Leitner, zwei Richtungen),
    Tagesziel 5/15/30 Min., Serie, Meldungen, Backup, offline.
-2. Lektion 5–12 (Liste in `DEMNAECHST` in `src/inhalt/index.ts`).
+2. ✅ v0.2.0 (2026-12-10): Lektion 5–8 (Essen, Zahlen/Uhrzeit, Fragen, Familie und Gefühle).
+   Offen: Lektion 9–12 (Liste in `DEMNAECHST` in `src/inhalt/index.ts`).
 3. Schrift-Modul: Alphabet und Buchstabenformen.

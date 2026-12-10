@@ -18,3 +18,11 @@ export function rollenspielText(l: Lektion, bekannt: Ausdruck[]): string {
     `- Wenn ich „Stopp“ sage, beende das Rollenspiel und gib mir auf Deutsch eine kurze Rückmeldung: Was war gut, was sollte ich üben?`,
   ].join('\n')
 }
+
+/** Die Rolle steht aus Sicht des Lernenden („meine Tante, die mich …“). In der App wird sie ihm vorgelesen: „deine Tante, die dich …“. */
+export function rolleFuerDich(rolle: string): string {
+  return rolle
+    .replace(/\bmein(e|er|em|en|es)?\b/g, 'dein$1')
+    .replace(/\bmich\b/g, 'dich')
+    .replace(/\bmir\b/g, 'dir')
+}
