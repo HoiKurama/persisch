@@ -13,7 +13,7 @@ export function normalisiere(s: string): string {
     .trim()
 }
 
-export function suche(frage: string, alle: Ausdruck[]): Ausdruck[] {
+export function suche<T extends Ausdruck>(frage: string, alle: T[]): T[] {
   const teile = normalisiere(frage).split(' ').filter(Boolean)
   if (!teile.length) return alle
   return alle.filter((a) => {

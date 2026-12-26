@@ -8,7 +8,7 @@ import { Abspielen } from '../ui/Stern'
 import { Punkte } from './schritte/WoerterSchritt'
 
 /** Frage mit vier Antworten. Falsch beantwortete Fragen kommen am Ende neu gemischt nochmal. */
-export function AuswahlQuiz({ fragen, fertig }: { fragen: AuswahlFrage[]; fertig: (fehler: number) => void }) {
+export function AuswahlQuiz({ fragen, fertig, falsch }: { fragen: AuswahlFrage[]; fertig: (fehler: number) => void; falsch?: (f: AuswahlFrage) => void }) {
   const tempo = useEinstellungen()?.tempo ?? 1
   const [reihe, setReihe] = useState(fragen)
   const [i, setI] = useState(0)
@@ -28,6 +28,7 @@ export function AuswahlQuiz({ fragen, fertig }: { fragen: AuswahlFrage[]; fertig
     setGewaehlt(o)
     if (o !== f.richtig) {
       setFehler(fehler + 1)
+      falsch?.(f)
       setReihe([...reihe, { ...f, optionen: mische(f.optionen) }])
     }
     if (!nurTon && f.tonId) spiele(f.tonId, tempo)

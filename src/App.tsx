@@ -3,6 +3,7 @@ import { useEffect } from 'react'
 import { HashRouter, Navigate, Route, Routes, useLocation } from 'react-router'
 import { db, standardEinstellungen, type Einstellungen } from './db/db'
 import { useHeute } from './db/hooks'
+import { EigeneSeite } from './features/EigeneSeite'
 import { GeschichteSeite, GeschichtenSeite } from './features/GeschichtenSeite'
 import { HeuteSeite } from './features/HeuteSeite'
 import { LektionenSeite } from './features/LektionenSeite'
@@ -54,6 +55,7 @@ function Rahmen({ e }: { e: Einstellungen }) {
         <Route path="/verben" element={<VerbenSeite />} />
         <Route path="/verben/ueben" element={<VerbenUebenSeite />} />
         <Route path="/nachschlagen" element={<NachschlagenSeite />} />
+        <Route path="/eigene" element={<EigeneSeite />} />
         <Route path="/wiederholen" element={<WiederholenSeite />} />
         <Route path="/mehr" element={<MehrSeite />} />
         <Route path="*" element={<Navigate to="/heute" replace />} />

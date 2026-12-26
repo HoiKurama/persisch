@@ -2,8 +2,8 @@
 
 import { lektion, LEKTIONEN, tonEintrag } from '../inhalt'
 import { toISO } from '../logic/datum'
-import { bewerte, neueKarten, type Bewertung, type Karte } from '../logic/leitner'
-import { db, SCHRITTE, standardEinstellungen, type Einstellungen, type GoftoguDB, type Meldung, type Schritt } from './db'
+import { bewerte, karteNachFehler, kartenId, neueKarten, type Bewertung, type Karte, type Richtung } from '../logic/leitner'
+import { db, SCHRITTE, standardEinstellungen, type EigenesWort, type Einstellungen, type GoftoguDB, type Meldung, type Schritt } from './db'
 
 export function heute(): string {
   return toISO(new Date())
@@ -38,6 +38,39 @@ export async function karteBewerten(k: Karte, b: Bewertung, tag = heute(), d: Go
   const neu = bewerte(k, b, tag)
   await d.karten.put(neu)
   return neu
+}
+
+/** Legt eine falsch beantwortete Verbform in den Karteikasten, nur in der Richtung, die falsch war. */
+export async function verbFehler(formId: string, richtung: Richtung, tag = heute(), d: GoftoguDB = db) {
+  await d.transaction('rw', d.karten, async () => {
+    const alt = await d.karten.get(kartenId(formId, richtung))
+    await d.karten.put(karteNachFehler(alt, formId, richtung, tag))
+  })
+}
+
+export type WortEingabe = Pick<EigenesWort, 'um' | 'de' | 'fa' | 'tipp'>
+
+/** Speichert ein eigenes Wort. Neue Wörter bekommen zwei Karten, beim Ändern bleibt der Lernstand. */
+export async function wortSpeichern(w: WortEingabe, id?: string, tag = heute(), d: GoftoguDB = db) {
+  const felder = { um: w.um.trim(), de: w.de.trim(), fa: w.fa.trim(), tipp: w.tipp?.trim() || undefined }
+  if (!felder.um || !felder.de) throw new Error('Persisch und Deutsch müssen ausgefüllt sein.')
+  await d.transaction('rw', d.eigene, d.karten, async () => {
+    if (id) {
+      await d.eigene.update(id, felder)
+      return
+    }
+    const neu = { ...felder, id: `e-${crypto.randomUUID()}`, am: new Date().toISOString() }
+    await d.eigene.put(neu)
+    await d.karten.bulkPut(neueKarten(neu.id, tag))
+  })
+}
+
+/** Löscht ein eigenes Wort samt seinen Karten. */
+export async function wortLoeschen(id: string, d: GoftoguDB = db) {
+  await d.transaction('rw', d.eigene, d.karten, async () => {
+    await d.eigene.delete(id)
+    await d.karten.where('ausdruckId').equals(id).delete()
+  })
 }
 
 /** Merkt sich eine geschaffte Einheit im Schrift-Kurs (das erste Datum bleibt). */

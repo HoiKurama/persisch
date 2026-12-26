@@ -38,6 +38,16 @@ export function neueKarten(ausdruckId: string, heute: string): Karte[] {
   }))
 }
 
+/**
+ * Karte für etwas, das gerade falsch war (Verb-Trainer): Fach 1, ab morgen dran.
+ * Eine vorhandene Karte fällt zurück, wird aber nie später dran sein als vorher.
+ */
+export function karteNachFehler(alt: Karte | undefined, ausdruckId: string, richtung: Richtung, heute: string): Karte {
+  const neu = neueKarten(ausdruckId, heute).find((k) => k.richtung === richtung)!
+  if (!alt) return neu
+  return { ...alt, fach: 1, faellig: alt.faellig < neu.faellig ? alt.faellig : neu.faellig }
+}
+
 export function istFaellig(k: Karte, heute: string): boolean {
   return k.faellig <= heute
 }

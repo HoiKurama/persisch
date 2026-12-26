@@ -37,6 +37,9 @@ Vite 8, React 19, TypeScript 7, Tailwind 4, Dexie 4 (IndexedDB), react-router 8 
 - **Hörgeschichten:** `src/inhalt/geschichten.ts` (Sätze `hNN-n`, erste Antwort ist die richtige, Titel dürfen keine
   Antwort verraten), Fortschritt in der Tabelle `geschichten`. **Verb-Trainer:** `src/inhalt/verben.ts` bildet die Formen
   aus Stamm + Endung (Ton `v-<verb>-j1…f6`), Fragen in `src/logic/verben.ts`. Beide nutzen `AuswahlQuiz.tsx`.
+- **Karteikasten:** `karten.ausdruckId` zeigt auf einen Ausdruck, eine Verbform (`v-…`, landet dort nach einem Fehler im
+  Verb-Trainer, nur in der falschen Richtung) oder ein eigenes Wort (`e-…`, Tabelle `eigene`, ohne Ton).
+  Was auf der Karte steht, liefert `kartenInhalt()` in `src/inhalt/index.ts`.
 - Lernlogik als reine Funktionen mit Tests in `src/logic/` (Leitner-Kasten, Sitzung nach Tagesziel, Serie, Quiz,
   Rollenspiel-Text). Datenänderungen in `src/db/aktionen.ts`.
 - Datenbank-Schema `src/db/db.ts`: bei Änderungen neue `version()` anlegen, nie die alte ändern.
@@ -60,4 +63,5 @@ Veröffentlichen mit `npm run veroeffentlichen` (Zweig gh-pages).
    `src/inhalt/schrift.ts`), Nachschlagen, Dialog mit verteilten Rollen vor dem Rollenspiel. Tonfehler behoben.
 4. ✅ v1.1.0 (2026-12-26): Lektion 13–24 (Vergangenheit, Können/Müssen, Früher, Meinung, Wege, Einkaufen, Kochen,
    Gesundheit, Wetter/Reisen, Menschen, Zukunft, im Gespräch bleiben), acht Hörgeschichten, Verb-Trainer.
+5. ✅ v1.2.0 (2026-12-26): eigene Wörter (`EigeneSeite.tsx`) und falsch beantwortete Verbformen im Karteikasten.
    Weiteres nach Meldungen oder Wünschen des Nutzers.

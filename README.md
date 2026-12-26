@@ -6,7 +6,7 @@ mit der Familie. Läuft im Browser und offline als App auf dem Home-Bildschirm.
 **App:** https://hoikurama.github.io/persisch/
 
 - Lektionen mit Dialog, Wörtern, Hören-Quiz, Sätze bauen, Nachsprechen und Rollenspiel (im Sprachmodus von ChatGPT)
-- Karteikasten zum Wiederholen
+- Karteikasten zum Wiederholen, auch für eigene Wörter und falsch beantwortete Verbformen
 - 24 Lektionen, von der Begrüßung bis zum großen Familienessen
 - Hörgeschichten: Verwandte erzählen, danach Verständnisfragen
 - Verb-Trainer: zwölf Verben in Gegenwart und Vergangenheit

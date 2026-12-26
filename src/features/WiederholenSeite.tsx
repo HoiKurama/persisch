@@ -1,10 +1,10 @@
 import { useLiveQuery } from 'dexie-react-hooks'
 import { useEffect, useState } from 'react'
-import { useNavigate } from 'react-router'
+import { Link, useNavigate } from 'react-router'
 import { karteBewerten } from '../db/aktionen'
-import { db } from '../db/db'
+import { db, type EigenesWort } from '../db/db'
 import { useEinstellungen, useHeute, useLernzeit } from '../db/hooks'
-import { ausdruck } from '../inhalt'
+import { kartenInhalt } from '../inhalt'
 import { vonISO } from '../logic/datum'
 import type { Bewertung, Karte } from '../logic/leitner'
 import { mische } from '../logic/quiz'
@@ -21,18 +21,20 @@ const BEWERTUNGEN: { wert: Bewertung; text: string; stil: string }[] = [
   { wert: 'gut', text: 'Gut', stil: 'bg-firuze text-grund' },
 ]
 
-function Sitzung({ start, zaehlt, ende }: { start: Karte[]; zaehlt: boolean; ende: (anzahl: number) => void }) {
+function Sitzung({ start, eigene, zaehlt, ende }: { start: Karte[]; eigene: EigenesWort[]; zaehlt: boolean; ende: (anzahl: number) => void }) {
   const e = useEinstellungen()
   const [reihe, setReihe] = useState(start)
   const [i, setI] = useState(0)
   const [offen, setOffen] = useState(false)
   useLernzeit()
   const k = reihe[i]
-  const a = k ? ausdruck(k.ausdruckId) : undefined
+  const inhalt = k && kartenInhalt(k.ausdruckId, eigene)
+  const a = inhalt?.a
+  const ton = inhalt?.ton
   const tempo = e?.tempo ?? 1
 
   useEffect(() => {
-    if (k?.richtung === 'hoeren' && a) spiele(a.id, tempo)
+    if (k?.richtung === 'hoeren' && a && ton) spiele(a.id, tempo)
     return () => stoppe()
     // nur beim Wechsel der Karte
   }, [i, reihe.length])
@@ -45,7 +47,7 @@ function Sitzung({ start, zaehlt, ende }: { start: Karte[]; zaehlt: boolean; end
 
   function aufdecken() {
     setOffen(true)
-    if (k.richtung === 'sprechen') spiele(a!.id, tempo)
+    if (k.richtung === 'sprechen' && ton) spiele(a!.id, tempo)
   }
 
   async function bewerten(b: Bewertung) {
@@ -61,19 +63,19 @@ function Sitzung({ start, zaehlt, ende }: { start: Karte[]; zaehlt: boolean; end
         <span>
           Karte {Math.min(i + 1, reihe.length)} von {reihe.length}
         </span>
-        <span>{k.richtung === 'hoeren' ? 'Hören und verstehen' : 'Selbst sagen'}</span>
+        <span>{k.richtung === 'hoeren' ? ton ? 'Hören und verstehen' : 'Lesen und verstehen' : 'Selbst sagen'}</span>
       </div>
       <Flaeche className="flex flex-1 flex-col items-center justify-center text-center">
         {k.richtung === 'hoeren' ? (
           <>
-            <Abspielen id={a.id} gross />
+            {ton ? <Abspielen id={a.id} gross /> : !offen && <p className="um max-w-full text-[30px] leading-tight break-words">{a.um}</p>}
             {!offen && <p className="mt-4 font-bold">Was bedeutet das?</p>}
           </>
         ) : (
           <>
             <p className="text-[15px] text-tinte-2">Sag laut auf Persisch:</p>
             <p className="mt-1 text-2xl font-bold">{a.de}</p>
-            {offen && (
+            {offen && ton && (
               <div className="mt-4">
                 <Abspielen id={a.id} />
               </div>
@@ -83,7 +85,7 @@ function Sitzung({ start, zaehlt, ende }: { start: Karte[]; zaehlt: boolean; end
         {offen && (
           <div className="mt-5">
             <AusdruckAnzeige a={a} ohneDeutsch={k.richtung === 'sprechen'} />
-            <Melden key={k.id} eintragId={a.id} />
+            {ton && <Melden key={k.id} eintragId={a.id} />}
           </div>
         )}
       </Flaeche>
@@ -113,17 +115,23 @@ export function WiederholenSeite() {
   const e = useEinstellungen()
   const nav = useNavigate()
   const tag = useHeute()
-  const karten = useLiveQuery(() => db.karten.toArray())
+  const daten = useLiveQuery(async () => {
+    const [alle, eigene] = await Promise.all([db.karten.toArray(), db.eigene.toArray()])
+    // Karten ohne Inhalt (z. B. nach einem alten Backup) überspringen
+    return { eigene, karten: alle.filter((k) => kartenInhalt(k.ausdruckId, eigene)) }
+  })
   const [sitzung, setSitzung] = useState<{ karten: Karte[]; zaehlt: boolean } | null>(null)
   const [geschafft, setGeschafft] = useState<number | null>(null)
 
-  if (!e || !karten) return null
+  if (!e || !daten) return null
+  const { karten, eigene } = daten
 
   if (sitzung) {
     return (
       <Seite titel={sitzung.zaehlt ? 'Wiederholen' : 'Freies Üben'}>
         <Sitzung
           start={sitzung.karten}
+          eigene={eigene}
           zaehlt={sitzung.zaehlt}
           ende={(n) => {
             setSitzung(null)
@@ -147,7 +155,7 @@ export function WiederholenSeite() {
       {karten.length === 0 ? (
         <Flaeche>
           <p className="text-lg font-bold">Der Karteikasten ist noch leer.</p>
-          <p className="mt-1 text-tinte-2">Nach dem Schritt „Wörter und Sätze“ einer Lektion landen die Ausdrücke hier.</p>
+          <p className="mt-1 text-tinte-2">Nach dem Schritt „Wörter und Sätze“ einer Lektion landen die Ausdrücke hier. Dazu kommen eigene Wörter und Verbformen, die im Verb-Trainer falsch waren.</p>
           <Knopf art="haupt" className="mt-4 w-full" onClick={() => nav('/lektion/l01')}>
             Zu Lektion 1
           </Knopf>
@@ -177,6 +185,11 @@ export function WiederholenSeite() {
           <p className="mt-2 text-[14px] text-tinte-2">Freies Üben ändert nichts an deinem Plan.</p>
         </Flaeche>
       )}
+
+      <Link to="/eigene" className="mt-4 flex min-h-14 flex-col justify-center rounded-3xl bg-firuze-zart px-5 py-3 hover:brightness-95">
+        <span className="font-bold">Eigenes Wort eintragen</span>
+        <span className="text-[15px] leading-snug text-tinte-2">{eigene.length ? `${eigene.length} schon im Kasten` : 'Aufgeschnapptes von der Familie'}</span>
+      </Link>
 
       <Faecher karten={karten} />
     </Seite>

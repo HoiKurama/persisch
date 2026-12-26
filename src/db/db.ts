@@ -37,6 +37,19 @@ export interface GeschichteStand {
   fertigAm: string
 }
 
+/** Selbst eingetragenes Wort. Passt auf `Ausdruck`, hat aber keine Tondatei. */
+export interface EigenesWort {
+  /** `e-<uuid>` */
+  id: string
+  um: string
+  de: string
+  /** Persische Schrift, darf leer sein */
+  fa: string
+  /** Notiz, z. B. wer das sagt */
+  tipp?: string
+  am: string
+}
+
 export interface Aufnahme {
   /** Ausdruck-ID */
   id: string
@@ -62,6 +75,7 @@ export class GoftoguDB extends Dexie {
   meldungen!: EntityTable<Meldung, 'id'>
   schrift!: EntityTable<SchriftStand, 'id'>
   geschichten!: EntityTable<GeschichteStand, 'id'>
+  eigene!: EntityTable<EigenesWort, 'id'>
 
   constructor(name = 'goftogu') {
     super(name)
@@ -77,11 +91,13 @@ export class GoftoguDB extends Dexie {
     this.version(2).stores({ schrift: 'id' })
     // v1.1: Hörgeschichten
     this.version(3).stores({ geschichten: 'id' })
+    // v1.2: eigene Wörter
+    this.version(4).stores({ eigene: 'id' })
   }
 }
 
 /** Tabellen im Backup. Aufnahmen fehlen absichtlich (zu groß, nur fürs eigene Vergleichen). */
-export const BACKUP_TABELLEN = ['einstellungen', 'karten', 'lektionen', 'tage', 'meldungen', 'schrift', 'geschichten'] as const
+export const BACKUP_TABELLEN = ['einstellungen', 'karten', 'lektionen', 'tage', 'meldungen', 'schrift', 'geschichten', 'eigene'] as const
 export type BackupTabelle = (typeof BACKUP_TABELLEN)[number]
 
 export const db = new GoftoguDB()

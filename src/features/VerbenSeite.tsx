@@ -1,5 +1,6 @@
 import { useMemo, useState } from 'react'
 import { useNavigate, useSearchParams } from 'react-router'
+import { verbFehler } from '../db/aktionen'
 import { useEinstellungen } from '../db/hooks'
 import { VERBEN, type Zeit } from '../inhalt/verben'
 import { verbFragen } from '../logic/verben'
@@ -20,7 +21,7 @@ export function VerbenSeite() {
     <Seite titel="Verb-Trainer" unter="Zwölf Verben, mit denen du fast alles sagen kannst. Die Vergangenheit kommt in Lektion 13 dran.">
       <Flaeche className="mb-6">
         <p className="text-lg font-bold">Zwölf gemischte Fragen</p>
-        <p className="mt-1 text-tinte-2">Achte auf die Endung: Sie verrät, wer etwas tut.</p>
+        <p className="mt-1 text-tinte-2">Achte auf die Endung: Sie verrät, wer etwas tut. Was falsch war, kommt in den Karteikasten.</p>
         <Knopf art="haupt" className="mt-4 w-full" onClick={() => nav('/verben/ueben')}>
           Alles üben
         </Knopf>
@@ -70,9 +71,16 @@ export function VerbenUebenSeite() {
   return (
     <UebungsRahmen zurueck="/verben" ueber="Verb-Trainer" titel={nur ? 'Gegenwart üben' : 'Alles üben'}>
       {fehler === null ? (
-        <AuswahlQuiz key={runde} fragen={fragen} fertig={setFehler} />
+        <AuswahlQuiz
+          key={runde}
+          fragen={fragen}
+          fertig={setFehler}
+          // Fragen ohne Text sind Hörfragen
+          falsch={(f) => f.tonId && void verbFehler(f.tonId, f.frage ? 'sprechen' : 'hoeren')}
+        />
       ) : (
         <Geschafft fehler={fehler} text="Runde geschafft">
+          {fehler > 0 && <p className="rounded-2xl bg-firuze-zart p-3 text-[15px]">Was falsch war, liegt jetzt im Karteikasten und ist ab morgen dran.</p>}
           <Knopf
             art="haupt"
             onClick={() => {

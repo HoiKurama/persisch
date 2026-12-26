@@ -8,9 +8,9 @@ import { SCHRIFT } from '../inhalt/schrift'
 import { Seite } from '../ui/bausteine'
 import { IconHaken } from '../ui/Icons'
 
-function Kachel({ zu, titel, unter }: { zu: string; titel: string; unter: string }) {
+function Kachel({ zu, titel, unter, breit }: { zu: string; titel: string; unter: string; breit?: boolean }) {
   return (
-    <Link to={zu} className="flex flex-col rounded-3xl bg-firuze-zart p-4 hover:brightness-95">
+    <Link to={zu} className={`flex flex-col rounded-3xl bg-firuze-zart p-4 hover:brightness-95 ${breit ? 'col-span-2' : ''}`}>
       <span className="font-bold">{titel}</span>
       <span className="text-[15px] leading-snug text-tinte-2">{unter}</span>
     </Link>
@@ -21,6 +21,7 @@ export function LektionenSeite() {
   const staende = useLiveQuery(() => db.lektionen.toArray(), [], [])
   const schrift = useLiveQuery(() => db.schrift.count(), [], 0)
   const geschichten = useLiveQuery(() => db.geschichten.count(), [], 0)
+  const eigene = useLiveQuery(() => db.eigene.count(), [], 0)
   const naechste = naechsteLektionId(staende)
   return (
     <Seite titel="Lektionen" unter="Am besten der Reihe nach. Jede Lektion hat sechs kurze Schritte.">
@@ -29,6 +30,7 @@ export function LektionenSeite() {
         <Kachel zu="/verben" titel="Verb-Trainer" unter="Gestern und heute" />
         <Kachel zu="/schrift" titel="Schrift lesen" unter={schrift ? `${schrift} von ${SCHRIFT.length} Einheiten` : 'Das Alphabet lernen'} />
         <Kachel zu="/nachschlagen" titel="Nachschlagen" unter="Ausdrücke suchen" />
+        <Kachel zu="/eigene" titel="Eigene Wörter" unter={eigene ? `${eigene} eingetragen` : 'Aufgeschnapptes von der Familie eintragen'} breit />
       </div>
       <ol className="grid gap-3">
         {LEKTIONEN.map((l) => {

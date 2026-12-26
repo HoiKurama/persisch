@@ -1,9 +1,9 @@
 import 'fake-indexeddb/auto'
 import { beforeEach, describe, expect, it } from 'vitest'
 import { GoftoguDB } from './db'
-import { kartenAnlegen, karteBewerten, lernzeitDazu, meldungenAlsText, melden, naechsteLektionId, schriftErledigt, schrittErledigt } from './aktionen'
+import { kartenAnlegen, karteBewerten, lernzeitDazu, meldungenAlsText, melden, naechsteLektionId, schriftErledigt, schrittErledigt, verbFehler, wortLoeschen, wortSpeichern } from './aktionen'
 import { BackupFehler, exportiere, pruefeBackup, spieleEin } from './backup'
-import { LEKTIONEN } from '../inhalt'
+import { kartenInhalt, LEKTIONEN } from '../inhalt'
 
 let d: GoftoguDB
 let n = 0
@@ -51,6 +51,53 @@ describe('Lernzeit und Meldungen', () => {
     expect(t).toContain('salâm')
     expect(t).toContain('Klingt falsch')
     expect(t).toContain('zu schnell')
+  })
+})
+
+describe('Eigene Wörter', () => {
+  it('neues Wort bekommt zwei Karten, Ändern behält den Lernstand, Löschen räumt auf', async () => {
+    await kartenAnlegen('l01', TAG, d)
+    const vorher = await d.karten.count()
+    await wortSpeichern({ um: ' ghorme ', de: 'Eintopf', fa: '', tipp: ' ' }, undefined, TAG, d)
+    const [w] = await d.eigene.toArray()
+    expect(w).toMatchObject({ um: 'ghorme', de: 'Eintopf', tipp: undefined })
+    expect(kartenInhalt(w.id, [w])).toEqual({ a: w, ton: false })
+    const k = (await d.karten.get(`${w.id}:hoeren`))!
+    await karteBewerten(k, 'gut', TAG, d)
+    await wortSpeichern({ um: 'ghorme sabzi', de: 'Kräutereintopf', fa: 'قرمه سبزی' }, w.id, TAG, d)
+    expect((await d.eigene.get(w.id))?.de).toBe('Kräutereintopf')
+    expect((await d.karten.get(k.id))?.fach).toBe(2)
+    expect(await d.karten.count()).toBe(vorher + 2)
+    await wortLoeschen(w.id, d)
+    expect(await d.eigene.count()).toBe(0)
+    expect(await d.karten.count()).toBe(vorher)
+  })
+
+  it('speichert nichts ohne Persisch oder Deutsch', async () => {
+    await expect(wortSpeichern({ um: ' ', de: 'x', fa: '' }, undefined, TAG, d)).rejects.toThrow()
+    expect(await d.karten.count()).toBe(0)
+  })
+
+  it('kommt ins Backup und wieder heraus', async () => {
+    await wortSpeichern({ um: 'nun', de: 'Brot', fa: '' }, undefined, TAG, d)
+    const ziel = new GoftoguDB(`test-eigene-${n}`)
+    await spieleEin(ziel, pruefeBackup(JSON.parse(JSON.stringify(await exportiere(d)))))
+    expect((await ziel.eigene.toArray())[0].um).toBe('nun')
+    expect(await ziel.karten.count()).toBe(2)
+  })
+})
+
+describe('Verbformen im Karteikasten', () => {
+  it('legt nur die falsche Richtung an und wirft eine sichere Karte zurück', async () => {
+    await verbFehler('v-raftan-f1', 'sprechen', TAG, d)
+    expect(await d.karten.toArray()).toMatchObject([{ id: 'v-raftan-f1:sprechen', fach: 1, faellig: '2026-12-10' }])
+    expect(kartenInhalt('v-raftan-f1', [])).toMatchObject({ a: { um: 'man raftam' }, ton: true })
+    await d.karten.update('v-raftan-f1:sprechen', { fach: 4, faellig: '2026-12-20', wiederholungen: 3 })
+    await verbFehler('v-raftan-f1', 'sprechen', TAG, d)
+    expect(await d.karten.get('v-raftan-f1:sprechen')).toMatchObject({ fach: 1, faellig: '2026-12-10', wiederholungen: 3 })
+    await d.karten.update('v-raftan-f1:sprechen', { faellig: '2026-12-01' })
+    await verbFehler('v-raftan-f1', 'sprechen', TAG, d)
+    expect((await d.karten.get('v-raftan-f1:sprechen'))?.faellig).toBe('2026-12-01')
   })
 })
 

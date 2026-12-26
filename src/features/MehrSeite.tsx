@@ -134,7 +134,7 @@ export function MehrSeite() {
       </Abschnitt>
 
       <Abschnitt titel="Backup">
-        <p className="mb-3 text-tinte-2">Dein Lernstand liegt nur auf diesem Gerät. Ein Backup ist eine Datei, mit der du ihn sichern oder auf ein anderes Gerät bringen kannst.</p>
+        <p className="mb-3 text-tinte-2">Dein Lernstand und deine eigenen Wörter liegen nur auf diesem Gerät. Ein Backup ist eine Datei, mit der du alles sichern oder auf ein anderes Gerät bringen kannst.</p>
         <div className="grid grid-cols-2 gap-3">
           <Knopf onClick={backupSpeichern}>Backup speichern</Knopf>
           <Knopf onClick={() => datei.current?.click()}>Backup einlesen</Knopf>

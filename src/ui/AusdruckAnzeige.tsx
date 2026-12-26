@@ -4,7 +4,7 @@ import { useEinstellungen } from '../db/hooks'
 
 export function Persisch({ text, className = '' }: { text: string; className?: string }) {
   const e = useEinstellungen()
-  if (e && !e.schrift) return null
+  if (!text || (e && !e.schrift)) return null
   return (
     <p lang="fa" className={`fa text-tinte-2 ${className}`}>
       {text}
@@ -15,7 +15,7 @@ export function Persisch({ text, className = '' }: { text: string; className?: s
 export function AusdruckAnzeige({ a, ohneDeutsch }: { a: Ausdruck; ohneDeutsch?: boolean }) {
   return (
     <div className="text-center">
-      <p className="um text-[30px] leading-tight">{a.um}</p>
+      <p className="um text-[30px] leading-tight break-words">{a.um}</p>
       <Persisch text={a.fa} className="mt-1 text-[24px]" />
       {!ohneDeutsch && (
         <>

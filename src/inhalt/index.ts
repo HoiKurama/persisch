@@ -40,6 +40,16 @@ export function ausdruck(id: string): Ausdruck | undefined {
   return NACH_ID.get(id)
 }
 
+const VERBFORMEN = new Map(VERBEN.flatMap((v) => v.formen).map((f) => [f.id, f]))
+
+/** Was auf einer Karte im Karteikasten steht: Ausdruck, Verbform oder eigenes Wort (ohne Tondatei). */
+export function kartenInhalt(id: string, eigene: Ausdruck[]): { a: Ausdruck; ton: boolean } | undefined {
+  const a = ausdruck(id) ?? VERBFORMEN.get(id)
+  if (a) return { a, ton: true }
+  const wort = eigene.find((w) => w.id === id)
+  return wort && { a: wort, ton: false }
+}
+
 export function lektion(id: string): Lektion | undefined {
   return LEKTIONEN.find((l) => l.id === id)
 }
