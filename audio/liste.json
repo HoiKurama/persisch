@@ -514,5 +514,573 @@
   "d08-6": {
     "text": "آره، مرسی. خیلی خوشحالم که اینجام. دلم براتون تنگ شده بود.",
     "stimme": "farid"
+  },
+  "l09-valibal": {
+    "text": "والیبال بازی می‌کنم.",
+    "stimme": "farid"
+  },
+  "l09-piano": {
+    "text": "پیانو می‌زنم.",
+    "stimme": "farid"
+  },
+  "l09-midoam": {
+    "text": "هر روز می‌دوم.",
+    "stimme": "farid"
+  },
+  "l09-vaghteazad": {
+    "text": "تو وقت آزادت چی کار می‌کنی؟",
+    "stimme": "farid"
+  },
+  "l09-ahang": {
+    "text": "آهنگ گوش می‌دم.",
+    "stimme": "farid"
+  },
+  "l09-dustnadaram": {
+    "text": "دویدن دوست ندارم.",
+    "stimme": "farid"
+  },
+  "l09-ashpazi": {
+    "text": "آشپزی دوست دارم.",
+    "stimme": "farid"
+  },
+  "l09-baham": {
+    "text": "می‌خوای با هم بازی کنیم؟",
+    "stimme": "farid"
+  },
+  "l09-khoshgozasht": {
+    "text": "خیلی خوش گذشت!",
+    "stimme": "farid"
+  },
+  "d09-1": {
+    "text": "تو وقت آزادت چی کار می‌کنی؟",
+    "stimme": "dilara"
+  },
+  "l09-baladnistam": {
+    "text": "زیاد بلد نیستم.",
+    "stimme": "farid"
+  },
+  "d09-2": {
+    "text": "والیبال بازی می‌کنم. بعضی وقتا هم می‌دوم.",
+    "stimme": "farid"
+  },
+  "d09-4": {
+    "text": "آره، پیانو می‌زنم. تو چی دوست داری؟",
+    "stimme": "farid"
+  },
+  "d09-3": {
+    "text": "چه جالب! ساز هم می‌زنی؟",
+    "stimme": "dilara"
+  },
+  "d09-6": {
+    "text": "آره، حتماً! ولی من زیاد بلد نیستم.",
+    "stimme": "farid"
+  },
+  "d09-5": {
+    "text": "من آشپزی دوست دارم. می‌خوای با هم غذا درست کنیم؟",
+    "stimme": "dilara"
+  },
+  "l10-bidar": {
+    "text": "ساعت هفت بیدار می‌شم.",
+    "stimme": "farid"
+  },
+  "l10-madrese": {
+    "text": "می‌رم مدرسه.",
+    "stimme": "farid"
+  },
+  "l10-kelas": {
+    "text": "امروز کلاس دارم.",
+    "stimme": "farid"
+  },
+  "l10-emtehan": {
+    "text": "فردا امتحان دارم.",
+    "stimme": "farid"
+  },
+  "l10-riazi": {
+    "text": "ریاضی دوست دارم.",
+    "stimme": "farid"
+  },
+  "l10-mashgh": {
+    "text": "مشقام رو می‌نویسم.",
+    "stimme": "farid"
+  },
+  "l10-sakhte": {
+    "text": "سخته، ولی جالبه.",
+    "stimme": "farid"
+  },
+  "l10-kardaram": {
+    "text": "امروز خیلی کار دارم.",
+    "stimme": "farid"
+  },
+  "l10-khune": {
+    "text": "می‌رم خونه.",
+    "stimme": "farid"
+  },
+  "l10-mikhabam": {
+    "text": "شب زود می‌خوابم.",
+    "stimme": "farid"
+  },
+  "d10-3": {
+    "text": "چه درسی رو بیشتر دوست داری؟",
+    "stimme": "dilara"
+  },
+  "d10-2": {
+    "text": "ساعت شیش و نیم. بعد با دوچرخه می‌رم مدرسه.",
+    "stimme": "farid"
+  },
+  "d10-1": {
+    "text": "سام جون، صبحا ساعت چند بیدار می‌شی؟",
+    "stimme": "dilara"
+  },
+  "d10-4": {
+    "text": "ریاضی و فیزیک. ولی امتحانا سخته.",
+    "stimme": "farid"
+  },
+  "l11-alo": {
+    "text": "الو؟",
+    "stimme": "farid"
+  },
+  "l11-manam": {
+    "text": "منم، سام.",
+    "stimme": "farid"
+  },
+  "d10-5": {
+    "text": "آفرین! بعد از مدرسه چی کار می‌کنی؟",
+    "stimme": "dilara"
+  },
+  "d10-6": {
+    "text": "اول مشقام رو می‌نویسم، بعد می‌رم تمرین. شب زود می‌خوابم.",
+    "stimme": "farid"
+  },
+  "l11-minahast": {
+    "text": "مینا هست؟",
+    "stimme": "farid"
+  },
+  "l11-sedam": {
+    "text": "صدام میاد؟",
+    "stimme": "farid"
+  },
+  "l11-nemishnavam": {
+    "text": "خوب نمی‌شنوم.",
+    "stimme": "farid"
+  },
+  "l11-ghat": {
+    "text": "صداتون قطع می‌شه.",
+    "stimme": "farid"
+  },
+  "l11-gushi": {
+    "text": "یه لحظه گوشی.",
+    "stimme": "farid"
+  },
+  "l11-zang": {
+    "text": "بعداً زنگ می‌زنم.",
+    "stimme": "farid"
+  },
+  "l11-ghorbunet": {
+    "text": "قربونت برم!",
+    "stimme": "farid"
+  },
+  "l11-movazeb": {
+    "text": "مواظب خودت باش!",
+    "stimme": "farid"
+  },
+  "d11-1": {
+    "text": "الو؟ بفرمایید!",
+    "stimme": "dilara"
+  },
+  "d11-3": {
+    "text": "سلام عزیز دلم! قربونت برم! صدات قطع می‌شه.",
+    "stimme": "dilara"
+  },
+  "d11-4": {
+    "text": "اینترنت ضعیفه. الان بهتر شد؟",
+    "stimme": "farid"
+  },
+  "d11-5": {
+    "text": "آره، حالا خوب می‌شنوم. کی میای ایران؟",
+    "stimme": "dilara"
+  },
+  "d11-2": {
+    "text": "الو، سلام مامان‌بزرگ! منم، سام. صدام میاد؟",
+    "stimme": "farid"
+  },
+  "l12-salno": {
+    "text": "سال نو مبارک!",
+    "stimme": "farid"
+  },
+  "d11-6": {
+    "text": "ایشالا تابستون. بعداً دوباره زنگ می‌زنم.",
+    "stimme": "farid"
+  },
+  "l12-eydet": {
+    "text": "عیدت مبارک!",
+    "stimme": "farid"
+  },
+  "d11-7": {
+    "text": "باشه عزیزم. مواظب خودت باش!",
+    "stimme": "dilara"
+  },
+  "l12-eydetun": {
+    "text": "عیدتون مبارک!",
+    "stimme": "farid"
+  },
+  "l12-tavallodet": {
+    "text": "تولدت مبارک!",
+    "stimme": "farid"
+  },
+  "l12-cheruzi": {
+    "text": "تولدت چه روزیه؟",
+    "stimme": "farid"
+  },
+  "l12-yalda": {
+    "text": "یلدا مبارک!",
+    "stimme": "farid"
+  },
+  "l12-mobarak": {
+    "text": "مبارک باشه!",
+    "stimme": "farid"
+  },
+  "l12-ghashange": {
+    "text": "چقدر قشنگه!",
+    "stimme": "farid"
+  },
+  "l12-jatun": {
+    "text": "جاتون خالی!",
+    "stimme": "farid"
+  },
+  "l12-kado": {
+    "text": "این کادو مال شماست.",
+    "stimme": "farid"
+  },
+  "d12-1": {
+    "text": "عیدت مبارک، سام جون!",
+    "stimme": "dilara"
+  },
+  "d12-2": {
+    "text": "عید شما هم مبارک، خاله!",
+    "stimme": "farid"
+  },
+  "d12-3": {
+    "text": "این عیدی مال توئه. بفرما!",
+    "stimme": "dilara"
+  },
+  "d12-4": {
+    "text": "وای، خیلی ممنون! این سفره چقدر قشنگه! اسمش چیه؟",
+    "stimme": "farid"
+  },
+  "d12-5": {
+    "text": "هفت‌سین. هفت تا چیز که با سین شروع می‌شه.",
+    "stimme": "dilara"
+  },
+  "d12-6": {
+    "text": "چه جالب! پس سال نو مبارک!",
+    "stimme": "farid"
+  },
+  "s-alef": {
+    "text": "اَلِف",
+    "stimme": "farid"
+  },
+  "s-be": {
+    "text": "بِه",
+    "stimme": "farid"
+  },
+  "s-te": {
+    "text": "تِه",
+    "stimme": "farid"
+  },
+  "s-ab": {
+    "text": "آب",
+    "stimme": "farid"
+  },
+  "s-pe": {
+    "text": "پِه",
+    "stimme": "farid"
+  },
+  "s-baba": {
+    "text": "بابا",
+    "stimme": "farid"
+  },
+  "s-pa": {
+    "text": "پا",
+    "stimme": "farid"
+  },
+  "s-tab": {
+    "text": "تاب",
+    "stimme": "farid"
+  },
+  "s-nun": {
+    "text": "نون",
+    "stimme": "farid"
+  },
+  "s-mim": {
+    "text": "میم",
+    "stimme": "farid"
+  },
+  "s-dal": {
+    "text": "دال",
+    "stimme": "farid"
+  },
+  "s-ye": {
+    "text": "یِه",
+    "stimme": "farid"
+  },
+  "s-maman": {
+    "text": "مامان",
+    "stimme": "farid"
+  },
+  "s-man": {
+    "text": "مَن",
+    "stimme": "farid"
+  },
+  "s-bia": {
+    "text": "بیا",
+    "stimme": "farid"
+  },
+  "s-dayi": {
+    "text": "دایی",
+    "stimme": "farid"
+  },
+  "s-nim": {
+    "text": "نیم",
+    "stimme": "farid"
+  },
+  "s-vav": {
+    "text": "واو",
+    "stimme": "farid"
+  },
+  "s-re": {
+    "text": "رِه",
+    "stimme": "farid"
+  },
+  "s-ze": {
+    "text": "زِه",
+    "stimme": "farid"
+  },
+  "s-nun-brot": {
+    "text": "نون",
+    "stimme": "farid"
+  },
+  "s-he2": {
+    "text": "هِه",
+    "stimme": "farid"
+  },
+  "s-ruz": {
+    "text": "روز",
+    "stimme": "farid"
+  },
+  "s-dah": {
+    "text": "دَه",
+    "stimme": "farid"
+  },
+  "s-baradar": {
+    "text": "برادر",
+    "stimme": "farid"
+  },
+  "s-hame": {
+    "text": "همه",
+    "stimme": "farid"
+  },
+  "s-zud": {
+    "text": "زود",
+    "stimme": "farid"
+  },
+  "s-sin": {
+    "text": "سین",
+    "stimme": "farid"
+  },
+  "s-lam": {
+    "text": "لام",
+    "stimme": "farid"
+  },
+  "s-shin": {
+    "text": "شین",
+    "stimme": "farid"
+  },
+  "s-salam": {
+    "text": "سلام",
+    "stimme": "farid"
+  },
+  "s-kaf": {
+    "text": "کاف",
+    "stimme": "farid"
+  },
+  "s-esm": {
+    "text": "اسم",
+    "stimme": "farid"
+  },
+  "s-shab": {
+    "text": "شب",
+    "stimme": "farid"
+  },
+  "s-yek": {
+    "text": "یک",
+    "stimme": "farid"
+  },
+  "s-ketab": {
+    "text": "کتاب",
+    "stimme": "farid"
+  },
+  "s-sib": {
+    "text": "سیب",
+    "stimme": "farid"
+  },
+  "s-jim": {
+    "text": "جیم",
+    "stimme": "farid"
+  },
+  "s-che": {
+    "text": "چِه",
+    "stimme": "farid"
+  },
+  "s-he1": {
+    "text": "حِه",
+    "stimme": "farid"
+  },
+  "s-khe": {
+    "text": "خِه",
+    "stimme": "farid"
+  },
+  "s-khub": {
+    "text": "خوب",
+    "stimme": "farid"
+  },
+  "s-chayi": {
+    "text": "چایی",
+    "stimme": "farid"
+  },
+  "s-khale": {
+    "text": "خاله",
+    "stimme": "farid"
+  },
+  "s-jun": {
+    "text": "جون",
+    "stimme": "farid"
+  },
+  "s-hala": {
+    "text": "حالا",
+    "stimme": "farid"
+  },
+  "s-gaf": {
+    "text": "گاف",
+    "stimme": "farid"
+  },
+  "s-khahar": {
+    "text": "خواهر",
+    "stimme": "farid"
+  },
+  "s-ghaf": {
+    "text": "قاف",
+    "stimme": "farid"
+  },
+  "s-fe": {
+    "text": "فِه",
+    "stimme": "farid"
+  },
+  "s-bozorg": {
+    "text": "بزرگ",
+    "stimme": "farid"
+  },
+  "s-gheyn": {
+    "text": "غِین",
+    "stimme": "farid"
+  },
+  "s-farsi": {
+    "text": "فارسی",
+    "stimme": "farid"
+  },
+  "s-ghashang": {
+    "text": "قشنگ",
+    "stimme": "farid"
+  },
+  "s-barf": {
+    "text": "برف",
+    "stimme": "farid"
+  },
+  "s-gol": {
+    "text": "گُل",
+    "stimme": "farid"
+  },
+  "s-chagh": {
+    "text": "چاق",
+    "stimme": "farid"
+  },
+  "s-eyn": {
+    "text": "عِین",
+    "stimme": "farid"
+  },
+  "s-zal": {
+    "text": "ذال",
+    "stimme": "farid"
+  },
+  "s-zhe": {
+    "text": "ژِه",
+    "stimme": "farid"
+  },
+  "s-amu": {
+    "text": "عمو",
+    "stimme": "farid"
+  },
+  "s-amme": {
+    "text": "عمه",
+    "stimme": "farid"
+  },
+  "s-azizam": {
+    "text": "عزیزم",
+    "stimme": "farid"
+  },
+  "s-saat": {
+    "text": "ساعت",
+    "stimme": "farid"
+  },
+  "s-zhale": {
+    "text": "ژاله",
+    "stimme": "farid"
+  },
+  "s-ghaza": {
+    "text": "غذا",
+    "stimme": "farid"
+  },
+  "s-sad": {
+    "text": "صاد",
+    "stimme": "farid"
+  },
+  "s-se": {
+    "text": "ثِه",
+    "stimme": "farid"
+  },
+  "s-zad": {
+    "text": "ضاد",
+    "stimme": "farid"
+  },
+  "s-ta": {
+    "text": "طا",
+    "stimme": "farid"
+  },
+  "s-za": {
+    "text": "ظا",
+    "stimme": "farid"
+  },
+  "s-sobh": {
+    "text": "صبح",
+    "stimme": "farid"
+  },
+  "s-hazer": {
+    "text": "حاضر",
+    "stimme": "farid"
+  },
+  "s-khodahafez": {
+    "text": "خداحافظ",
+    "stimme": "farid"
+  },
+  "s-tala": {
+    "text": "طلا",
+    "stimme": "farid"
+  },
+  "s-mesl": {
+    "text": "مِثل",
+    "stimme": "farid"
+  },
+  "s-sad-hundert": {
+    "text": "صَد",
+    "stimme": "farid"
   }
 }
