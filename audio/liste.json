@@ -1082,5 +1082,1577 @@
   "s-sad-hundert": {
     "text": "صَد",
     "stimme": "farid"
+  },
+  "l13-chikarkardi": {
+    "text": "دیروز چی کار کردی؟",
+    "stimme": "farid"
+  },
+  "l13-raftam": {
+    "text": "رفتم بیرون.",
+    "stimme": "farid"
+  },
+  "l13-didam": {
+    "text": "دوستم رو دیدم.",
+    "stimme": "farid"
+  },
+  "l13-khordim": {
+    "text": "با هم غذا خوردیم.",
+    "stimme": "farid"
+  },
+  "l13-alibud": {
+    "text": "عالی بود!",
+    "stimme": "farid"
+  },
+  "l13-budam": {
+    "text": "خونه بودم.",
+    "stimme": "farid"
+  },
+  "l13-kharidam": {
+    "text": "یه کتاب خریدم.",
+    "stimme": "farid"
+  },
+  "l13-nayumad": {
+    "text": "نیومد.",
+    "stimme": "farid"
+  },
+  "l13-tazeumadam": {
+    "text": "تازه اومدم.",
+    "stimme": "farid"
+  },
+  "l13-haftepish": {
+    "text": "هفته‌ی پیش",
+    "stimme": "farid"
+  },
+  "d13-1": {
+    "text": "دیروز چی کار کردی؟",
+    "stimme": "dilara"
+  },
+  "d13-2": {
+    "text": "با دوستام رفتم بیرون.",
+    "stimme": "farid"
+  },
+  "d13-4": {
+    "text": "رفتیم سینما. بعد هم پیتزا خوردیم.",
+    "stimme": "farid"
+  },
+  "d13-5": {
+    "text": "فیلمش خوب بود؟",
+    "stimme": "dilara"
+  },
+  "d13-3": {
+    "text": "خوش گذشت؟ کجا رفتین؟",
+    "stimme": "dilara"
+  },
+  "d13-6": {
+    "text": "آره، عالی بود! شما چی کار کردین؟",
+    "stimme": "farid"
+  },
+  "l14-mikhamberam": {
+    "text": "می‌خوام برم خونه.",
+    "stimme": "farid"
+  },
+  "l14-bayadberam": {
+    "text": "باید برم.",
+    "stimme": "farid"
+  },
+  "d13-7": {
+    "text": "من خونه بودم. مهمون داشتیم.",
+    "stimme": "dilara"
+  },
+  "l14-komakkonam": {
+    "text": "می‌تونم کمک کنم؟",
+    "stimme": "farid"
+  },
+  "l14-komakamkoni": {
+    "text": "می‌تونی کمکم کنی؟",
+    "stimme": "farid"
+  },
+  "l14-biaberim": {
+    "text": "بیا بریم!",
+    "stimme": "farid"
+  },
+  "l14-nemitunam": {
+    "text": "نمی‌تونم بیام.",
+    "stimme": "farid"
+  },
+  "l14-darsbekhunam": {
+    "text": "باید درس بخونم.",
+    "stimme": "farid"
+  },
+  "l14-say": {
+    "text": "سعی می‌کنم.",
+    "stimme": "farid"
+  },
+  "l14-doch": {
+    "text": "چرا، می‌تونم.",
+    "stimme": "farid"
+  },
+  "l14-shayad": {
+    "text": "شاید بیام.",
+    "stimme": "farid"
+  },
+  "d14-1": {
+    "text": "جمعه می‌خوایم بریم کوه. تو هم میای؟",
+    "stimme": "dilara"
+  },
+  "d14-2": {
+    "text": "دوست دارم بیام، ولی باید درس بخونم.",
+    "stimme": "farid"
+  },
+  "d14-3": {
+    "text": "نمی‌تونی پنجشنبه بخونی؟",
+    "stimme": "dilara"
+  },
+  "d14-4": {
+    "text": "چرا، می‌تونم. ساعت چند باید بریم؟",
+    "stimme": "farid"
+  },
+  "l15-bachchebudam": {
+    "text": "بچه که بودم",
+    "stimme": "farid"
+  },
+  "d14-6": {
+    "text": "وای! باشه، سعی می‌کنم.",
+    "stimme": "farid"
+  },
+  "d14-5": {
+    "text": "صبح زود. باید ساعت شیش بیدار بشی!",
+    "stimme": "dilara"
+  },
+  "l15-unmoghe": {
+    "text": "اون موقع",
+    "stimme": "farid"
+  },
+  "l15-ghadima": {
+    "text": "قدیما بهتر بود.",
+    "stimme": "farid"
+  },
+  "l15-miraftam": {
+    "text": "هر روز پیاده می‌رفتم.",
+    "stimme": "farid"
+  },
+  "l15-yadeshbekheyr": {
+    "text": "یادش بخیر!",
+    "stimme": "farid"
+  },
+  "l15-zendegimikardim": {
+    "text": "قبلاً اینجا زندگی می‌کردیم.",
+    "stimme": "farid"
+  },
+  "l15-yadete": {
+    "text": "یادته؟",
+    "stimme": "farid"
+  },
+  "l15-yadamnist": {
+    "text": "یادم نیست.",
+    "stimme": "farid"
+  },
+  "l15-ashnashodin": {
+    "text": "چطوری آشنا شدین؟",
+    "stimme": "farid"
+  },
+  "l15-tarif": {
+    "text": "از قدیما تعریف کنین!",
+    "stimme": "farid"
+  },
+  "d15-1": {
+    "text": "این منم، بچه که بودم.",
+    "stimme": "dilara"
+  },
+  "d15-2": {
+    "text": "چه خوشگل بودین! کجا زندگی می‌کردین؟",
+    "stimme": "farid"
+  },
+  "d15-4": {
+    "text": "مدرسه هم می‌رفتین؟",
+    "stimme": "farid"
+  },
+  "d15-3": {
+    "text": "اون موقع تو یه روستای کوچیک زندگی می‌کردیم.",
+    "stimme": "dilara"
+  },
+  "d15-5": {
+    "text": "آره، هر روز پیاده می‌رفتم. زمستونا خیلی سرد بود.",
+    "stimme": "dilara"
+  },
+  "d15-6": {
+    "text": "با بابابزرگ چطوری آشنا شدین؟",
+    "stimme": "farid"
+  },
+  "l16-benazaram": {
+    "text": "به نظرم خوبه.",
+    "stimme": "farid"
+  },
+  "d15-7": {
+    "text": "تو عروسی دخترخاله‌م. یادش بخیر!",
+    "stimme": "dilara"
+  },
+  "l16-benazaret": {
+    "text": "به نظرت چطوره؟",
+    "stimme": "farid"
+  },
+  "l16-fekrmikonam": {
+    "text": "فکر می‌کنم آره.",
+    "stimme": "farid"
+  },
+  "l16-rastmigi": {
+    "text": "راست می‌گی.",
+    "stimme": "farid"
+  },
+  "l16-movafegham": {
+    "text": "موافقم.",
+    "stimme": "farid"
+  },
+  "l16-jeddi": {
+    "text": "جدی؟",
+    "stimme": "farid"
+  },
+  "l16-nemidunam": {
+    "text": "نمی‌دونم.",
+    "stimme": "farid"
+  },
+  "l16-shukhi": {
+    "text": "شوخی کردم!",
+    "stimme": "farid"
+  },
+  "l16-chejaleb": {
+    "text": "چه جالب!",
+    "stimme": "farid"
+  },
+  "l16-farghi": {
+    "text": "فرقی نداره.",
+    "stimme": "farid"
+  },
+  "d16-1": {
+    "text": "به نظرت فیلمش چطور بود؟",
+    "stimme": "dilara"
+  },
+  "d16-2": {
+    "text": "به نظرم یه کم طولانی بود. تو چی فکر می‌کنی؟",
+    "stimme": "farid"
+  },
+  "d16-3": {
+    "text": "راست می‌گی، ولی آخرش خیلی قشنگ بود.",
+    "stimme": "dilara"
+  },
+  "d16-4": {
+    "text": "آره، موافقم. راستی، مامان‌بزرگ هم این فیلم رو دیده!",
+    "stimme": "farid"
+  },
+  "l17-dastshuyi": {
+    "text": "دستشویی کجاست؟",
+    "stimme": "farid"
+  },
+  "d16-6": {
+    "text": "نه به خدا! خودش گفت.",
+    "stimme": "farid"
+  },
+  "d16-5": {
+    "text": "جدی؟ شوخی می‌کنی!",
+    "stimme": "dilara"
+  },
+  "l17-gomshodam": {
+    "text": "گم شدم.",
+    "stimme": "farid"
+  },
+  "l17-mostaghim": {
+    "text": "مستقیم برو.",
+    "stimme": "farid"
+  },
+  "l17-rast": {
+    "text": "دست راست",
+    "stimme": "farid"
+  },
+  "l17-kenar": {
+    "text": "کنار خونه",
+    "stimme": "farid"
+  },
+  "l17-chap": {
+    "text": "دست چپ",
+    "stimme": "farid"
+  },
+  "l17-ruberu": {
+    "text": "روبه‌روی پارک",
+    "stimme": "farid"
+  },
+  "l17-dure": {
+    "text": "خیلی دوره؟",
+    "stimme": "farid"
+  },
+  "l17-nazdike": {
+    "text": "نزدیکه.",
+    "stimme": "farid"
+  },
+  "l17-ruyemiz": {
+    "text": "روی میزه.",
+    "stimme": "farid"
+  },
+  "d17-2": {
+    "text": "الان کجایی؟ چی می‌بینی؟",
+    "stimme": "dilara"
+  },
+  "d17-1": {
+    "text": "مینا، خونه‌تون کجاست؟ من گم شدم!",
+    "stimme": "farid"
+  },
+  "d17-3": {
+    "text": "کنار یه نونوایی. روبه‌روش یه پارکه.",
+    "stimme": "farid"
+  },
+  "d17-4": {
+    "text": "خب، مستقیم بیا، بعد بپیچ دست راست.",
+    "stimme": "dilara"
+  },
+  "d17-5": {
+    "text": "دوره؟",
+    "stimme": "farid"
+  },
+  "d17-6": {
+    "text": "نه، نزدیکه. پنج دقیقه راهه.",
+    "stimme": "dilara"
+  },
+  "l18-chande": {
+    "text": "این چنده؟",
+    "stimme": "farid"
+  },
+  "d17-7": {
+    "text": "آهان، دیدمت!",
+    "stimme": "farid"
+  },
+  "l18-gerune": {
+    "text": "خیلی گرونه!",
+    "stimme": "farid"
+  },
+  "l18-arzuntar": {
+    "text": "ارزون‌تر هم دارین؟",
+    "stimme": "farid"
+  },
+  "l18-takhfif": {
+    "text": "می‌شه تخفیف بدین؟",
+    "stimme": "farid"
+  },
+  "l18-mibaram": {
+    "text": "همین رو می‌برم.",
+    "stimme": "farid"
+  },
+  "l18-negah": {
+    "text": "فقط نگاه می‌کنم.",
+    "stimme": "farid"
+  },
+  "l18-kart": {
+    "text": "با کارت می‌شه؟",
+    "stimme": "farid"
+  },
+  "l18-groesse": {
+    "text": "کوچیک‌تر، بزرگ‌تر",
+    "stimme": "farid"
+  },
+  "l18-tausend": {
+    "text": "هزار، صد هزار، یه میلیون",
+    "stimme": "farid"
+  },
+  "l18-farben": {
+    "text": "قرمز، آبی، سبز، سفید، سیاه",
+    "stimme": "farid"
+  },
+  "d18-1": {
+    "text": "ببخشید، این چنده؟",
+    "stimme": "farid"
+  },
+  "d18-4": {
+    "text": "اون یکی ارزون‌تره. چه رنگی می‌خواین؟",
+    "stimme": "dilara"
+  },
+  "d18-2": {
+    "text": "پونصد هزار تومن. قابل نداره.",
+    "stimme": "dilara"
+  },
+  "d18-3": {
+    "text": "خیلی گرونه! ارزون‌تر هم دارین؟",
+    "stimme": "farid"
+  },
+  "d18-5": {
+    "text": "آبی، لطفاً. می‌شه یه کم تخفیف بدین؟",
+    "stimme": "farid"
+  },
+  "l19-chikarkonam": {
+    "text": "چی کار کنم؟",
+    "stimme": "farid"
+  },
+  "d18-6": {
+    "text": "چشم، برای شما چهارصد.",
+    "stimme": "dilara"
+  },
+  "d18-7": {
+    "text": "مرسی! همین رو می‌برم.",
+    "stimme": "farid"
+  },
+  "l19-beshur": {
+    "text": "برنج رو بشور.",
+    "stimme": "farid"
+  },
+  "l19-khurdkon": {
+    "text": "پیاز رو خرد کن.",
+    "stimme": "farid"
+  },
+  "l19-beriz": {
+    "text": "یه کم نمک بریز.",
+    "stimme": "farid"
+  },
+  "l19-hambezan": {
+    "text": "هم بزن.",
+    "stimme": "farid"
+  },
+  "l19-base": {
+    "text": "بسه، مرسی.",
+    "stimme": "farid"
+  },
+  "l19-daghe": {
+    "text": "مواظب باش، داغه!",
+    "stimme": "farid"
+  },
+  "l19-sabrkon": {
+    "text": "یه کم صبر کن.",
+    "stimme": "farid"
+  },
+  "l19-ghashogh": {
+    "text": "اون قاشق رو بده.",
+    "stimme": "farid"
+  },
+  "l19-yadbedin": {
+    "text": "به من یاد بدین!",
+    "stimme": "farid"
+  },
+  "d19-2": {
+    "text": "باشه! اول چی کار کنم؟",
+    "stimme": "farid"
+  },
+  "d19-3": {
+    "text": "اول برنج رو بشور، بعد پیاز رو خرد کن.",
+    "stimme": "dilara"
+  },
+  "d19-4": {
+    "text": "این‌قدر نمک بسه؟",
+    "stimme": "farid"
+  },
+  "d19-1": {
+    "text": "بیا با هم زرشک‌پلو درست کنیم.",
+    "stimme": "dilara"
+  },
+  "d19-5": {
+    "text": "یه کم دیگه بریز. حالا هم بزن.",
+    "stimme": "dilara"
+  },
+  "d19-6": {
+    "text": "چقدر باید صبر کنیم؟",
+    "stimme": "farid"
+  },
+  "l20-halam": {
+    "text": "حالم خوب نیست.",
+    "stimme": "farid"
+  },
+  "d19-7": {
+    "text": "نیم ساعت. مواظب باش، داغه!",
+    "stimme": "dilara"
+  },
+  "l20-saram": {
+    "text": "سرم درد می‌کنه.",
+    "stimme": "farid"
+  },
+  "l20-delam": {
+    "text": "دلم درد می‌کنه.",
+    "stimme": "farid"
+  },
+  "l20-tab": {
+    "text": "تب دارم.",
+    "stimme": "farid"
+  },
+  "l20-esterahat": {
+    "text": "باید استراحت کنم.",
+    "stimme": "farid"
+  },
+  "l20-doktor": {
+    "text": "باید برم دکتر.",
+    "stimme": "farid"
+  },
+  "l20-daru": {
+    "text": "دارو خوردم.",
+    "stimme": "farid"
+  },
+  "l20-behtaram": {
+    "text": "الان بهترم.",
+    "stimme": "farid"
+  },
+  "l20-negaran": {
+    "text": "نگران نباش!",
+    "stimme": "farid"
+  },
+  "l20-hasasiyat": {
+    "text": "من به آجیل حساسیت دارم.",
+    "stimme": "farid"
+  },
+  "d20-1": {
+    "text": "چی شده عزیزم؟ رنگت پریده!",
+    "stimme": "dilara"
+  },
+  "d20-3": {
+    "text": "تب داری؟",
+    "stimme": "dilara"
+  },
+  "d20-2": {
+    "text": "حالم خوب نیست. سرم درد می‌کنه.",
+    "stimme": "farid"
+  },
+  "d20-4": {
+    "text": "آره، از دیروز. گلوم هم درد می‌کنه.",
+    "stimme": "farid"
+  },
+  "d20-5": {
+    "text": "باید استراحت کنی. برات سوپ درست می‌کنم.",
+    "stimme": "dilara"
+  },
+  "l21-hava": {
+    "text": "هوا چطوره؟",
+    "stimme": "farid"
+  },
+  "l21-garme": {
+    "text": "خیلی گرمه.",
+    "stimme": "farid"
+  },
+  "d20-6": {
+    "text": "نگران نباشین، چیزی نیست.",
+    "stimme": "farid"
+  },
+  "d20-7": {
+    "text": "اگه بهتر نشدی، می‌ریم دکتر.",
+    "stimme": "dilara"
+  },
+  "l21-sarde": {
+    "text": "بیرون سرده.",
+    "stimme": "farid"
+  },
+  "l21-belit": {
+    "text": "بلیت گرفتم.",
+    "stimme": "farid"
+  },
+  "l21-barun": {
+    "text": "بارون میاد.",
+    "stimme": "farid"
+  },
+  "l21-aftabi": {
+    "text": "امروز آفتابیه.",
+    "stimme": "farid"
+  },
+  "l21-miresam": {
+    "text": "ساعت سه می‌رسم.",
+    "stimme": "farid"
+  },
+  "l21-mimunam": {
+    "text": "دو هفته می‌مونم.",
+    "stimme": "farid"
+  },
+  "l21-safar": {
+    "text": "سفر خوبی داشته باشی!",
+    "stimme": "farid"
+  },
+  "l21-residam": {
+    "text": "رسیدم!",
+    "stimme": "farid"
+  },
+  "d21-1": {
+    "text": "اونجا هوا چطوره؟",
+    "stimme": "dilara"
+  },
+  "d21-2": {
+    "text": "سرده، برف میاد. اونجا چی؟",
+    "stimme": "farid"
+  },
+  "d21-4": {
+    "text": "آره، بلیت گرفتم! دو هفته می‌مونم.",
+    "stimme": "farid"
+  },
+  "d21-3": {
+    "text": "اینجا آفتابیه. تابستون میای پیش ما؟",
+    "stimme": "dilara"
+  },
+  "l22-unkiye": {
+    "text": "اون کیه؟",
+    "stimme": "farid"
+  },
+  "d21-5": {
+    "text": "به به! می‌برمت شمال، کنار دریا.",
+    "stimme": "dilara"
+  },
+  "d21-6": {
+    "text": "عالیه! دلم می‌خواد اصفهان رو هم ببینم.",
+    "stimme": "farid"
+  },
+  "l22-mehrabune": {
+    "text": "خیلی مهربونه.",
+    "stimme": "farid"
+  },
+  "l22-ghadesh": {
+    "text": "قدش بلنده.",
+    "stimme": "farid"
+  },
+  "l22-eynak": {
+    "text": "اون که عینک داره",
+    "stimme": "farid"
+  },
+  "l22-bozorgshodi": {
+    "text": "چقدر بزرگ شدی!",
+    "stimme": "farid"
+  },
+  "l22-bamaze": {
+    "text": "خیلی بامزه‌ست.",
+    "stimme": "farid"
+  },
+  "l22-shabih": {
+    "text": "شبیه مامانتی.",
+    "stimme": "farid"
+  },
+  "l22-ezdevaj": {
+    "text": "ازدواج کرده.",
+    "stimme": "farid"
+  },
+  "l22-javunpir": {
+    "text": "جوون، پیر",
+    "stimme": "farid"
+  },
+  "d22-1": {
+    "text": "مینا، اون خانمه کیه؟",
+    "stimme": "farid"
+  },
+  "l22-moarefi": {
+    "text": "دوستم رو معرفی می‌کنم.",
+    "stimme": "farid"
+  },
+  "d22-2": {
+    "text": "کدوم؟ اون که موهاش بلنده؟",
+    "stimme": "dilara"
+  },
+  "d22-3": {
+    "text": "نه، اون که عینک داره.",
+    "stimme": "farid"
+  },
+  "d22-5": {
+    "text": "پسرش شبیه توئه!",
+    "stimme": "farid"
+  },
+  "d22-4": {
+    "text": "اون زن‌دایی منه. خیلی مهربونه.",
+    "stimme": "dilara"
+  },
+  "l23-fizikbekhunam": {
+    "text": "می‌خوام فیزیک بخونم.",
+    "stimme": "farid"
+  },
+  "l23-daneshgah": {
+    "text": "می‌خوام برم دانشگاه.",
+    "stimme": "farid"
+  },
+  "d22-6": {
+    "text": "همه همین رو می‌گن! بیا، معرفیت کنم.",
+    "stimme": "dilara"
+  },
+  "l23-motmaen": {
+    "text": "هنوز مطمئن نیستم.",
+    "stimme": "farid"
+  },
+  "l23-shoghlet": {
+    "text": "شغلت چیه؟",
+    "stimme": "farid"
+  },
+  "l23-sherkat": {
+    "text": "تو یه شرکت کار می‌کنم.",
+    "stimme": "farid"
+  },
+  "l23-saledige": {
+    "text": "سال دیگه",
+    "stimme": "farid"
+  },
+  "l23-gharare": {
+    "text": "قراره برم سفر.",
+    "stimme": "farid"
+  },
+  "l23-omidvaram": {
+    "text": "امیدوارم.",
+    "stimme": "farid"
+  },
+  "l23-movafagh": {
+    "text": "موفق باشی!",
+    "stimme": "farid"
+  },
+  "l23-tamumshod": {
+    "text": "مدرسه‌م تموم شد.",
+    "stimme": "farid"
+  },
+  "d23-2": {
+    "text": "می‌خوام برم دانشگاه.",
+    "stimme": "farid"
+  },
+  "d23-1": {
+    "text": "بعد از مدرسه می‌خوای چی کار کنی؟",
+    "stimme": "dilara"
+  },
+  "d23-3": {
+    "text": "به سلامتی! چی می‌خوای بخونی؟",
+    "stimme": "dilara"
+  },
+  "d23-5": {
+    "text": "چرا دکتر نمی‌شی؟",
+    "stimme": "dilara"
+  },
+  "d23-7": {
+    "text": "هر چی خودت دوست داری. ایشالا موفق باشی!",
+    "stimme": "dilara"
+  },
+  "d23-4": {
+    "text": "هنوز مطمئن نیستم. شاید فیزیک یا مهندسی.",
+    "stimme": "farid"
+  },
+  "d23-6": {
+    "text": "خون دوست ندارم! مهندسی رو بیشتر دوست دارم.",
+    "stimme": "farid"
+  },
+  "l24-yebardige": {
+    "text": "یه بار دیگه بگین، لطفاً.",
+    "stimme": "farid"
+  },
+  "l24-manzuretun": {
+    "text": "منظورتون چیه؟",
+    "stimme": "farid"
+  },
+  "l24-yanibiam": {
+    "text": "یعنی من هم بیام؟",
+    "stimme": "farid"
+  },
+  "l24-fahmidam": {
+    "text": "حالا فهمیدم.",
+    "stimme": "farid"
+  },
+  "l24-yadamraft": {
+    "text": "کلمه‌ش یادم رفت.",
+    "stimme": "farid"
+  },
+  "l24-rasti": {
+    "text": "راستی!",
+    "stimme": "farid"
+  },
+  "l24-dashtammigoftam": {
+    "text": "داشتم می‌گفتم…",
+    "stimme": "farid"
+  },
+  "l24-chifekr": {
+    "text": "شما چی فکر می‌کنین؟",
+    "stimme": "farid"
+  },
+  "l24-behtarshode": {
+    "text": "فارسیم بهتر شده؟",
+    "stimme": "farid"
+  },
+  "l24-harfbezanim": {
+    "text": "بیا فارسی حرف بزنیم!",
+    "stimme": "farid"
+  },
+  "d24-1": {
+    "text": "سام، شنیدی چی گفتم؟",
+    "stimme": "dilara"
+  },
+  "d24-2": {
+    "text": "ببخشید، یه بار دیگه می‌گین؟",
+    "stimme": "farid"
+  },
+  "d24-3": {
+    "text": "گفتم فردا همه می‌ریم باغ دایی.",
+    "stimme": "dilara"
+  },
+  "d24-4": {
+    "text": "یعنی من هم بیام؟",
+    "stimme": "farid"
+  },
+  "d24-5": {
+    "text": "معلومه! بدون تو که نمی‌شه.",
+    "stimme": "dilara"
+  },
+  "d24-6": {
+    "text": "چه خوب! راستی خاله، فارسیم بهتر شده؟",
+    "stimme": "farid"
+  },
+  "d24-7": {
+    "text": "خیلی! مثل بلبل حرف می‌زنی!",
+    "stimme": "dilara"
+  },
+  "h01-1": {
+    "text": "سلام، من مینام. هجده سالمه.",
+    "stimme": "dilara"
+  },
+  "h01-2": {
+    "text": "تو تهران زندگی می‌کنم.",
+    "stimme": "dilara"
+  },
+  "h01-4": {
+    "text": "مامانم معلمه و بابام مهندسه.",
+    "stimme": "dilara"
+  },
+  "h01-3": {
+    "text": "یه خواهر دارم، اسمش ساراست.",
+    "stimme": "dilara"
+  },
+  "h01-6": {
+    "text": "خونه‌ش خیلی نزدیکه.",
+    "stimme": "dilara"
+  },
+  "h01-5": {
+    "text": "عصرا می‌رم خونه‌ی مامان‌بزرگ.",
+    "stimme": "dilara"
+  },
+  "h02-2": {
+    "text": "فردا شب همه میان خونه‌ی ما.",
+    "stimme": "dilara"
+  },
+  "h02-1": {
+    "text": "سام جون، سلام! خوبی عزیزم؟",
+    "stimme": "dilara"
+  },
+  "h02-3": {
+    "text": "ساعت هشت شام می‌خوریم.",
+    "stimme": "dilara"
+  },
+  "h02-4": {
+    "text": "من قورمه‌سبزی درست می‌کنم.",
+    "stimme": "dilara"
+  },
+  "h02-5": {
+    "text": "لطفاً یه کم نون بخر.",
+    "stimme": "dilara"
+  },
+  "h03-1": {
+    "text": "جمعه‌ها زود بیدار نمی‌شم.",
+    "stimme": "dilara"
+  },
+  "h02-6": {
+    "text": "یادت نره! می‌بینمت.",
+    "stimme": "dilara"
+  },
+  "h03-2": {
+    "text": "ساعت ده صبحونه می‌خورم.",
+    "stimme": "dilara"
+  },
+  "h03-3": {
+    "text": "بعد با دوستام والیبال بازی می‌کنم.",
+    "stimme": "dilara"
+  },
+  "h03-5": {
+    "text": "عصر فیلم می‌بینیم و چایی می‌خوریم.",
+    "stimme": "dilara"
+  },
+  "h03-4": {
+    "text": "ناهار همیشه خونه‌ی مامان‌بزرگم.",
+    "stimme": "dilara"
+  },
+  "h03-6": {
+    "text": "جمعه رو خیلی دوست دارم.",
+    "stimme": "dilara"
+  },
+  "h04-2": {
+    "text": "هندونه و انار می‌خوریم.",
+    "stimme": "dilara"
+  },
+  "h04-3": {
+    "text": "بابابزرگ شعر حافظ می‌خونه.",
+    "stimme": "dilara"
+  },
+  "h04-1": {
+    "text": "شب یلدا همه میان خونه‌ی من.",
+    "stimme": "dilara"
+  },
+  "h04-4": {
+    "text": "بچه‌ها تا نصف شب بیدار می‌مونن.",
+    "stimme": "dilara"
+  },
+  "h04-6": {
+    "text": "سام جون، جات خیلی خالی بود.",
+    "stimme": "dilara"
+  },
+  "h04-5": {
+    "text": "پارسال هجده نفر بودیم!",
+    "stimme": "dilara"
+  },
+  "h05-1": {
+    "text": "بچه که بودم، تو یه روستای کوچیک زندگی می‌کردیم.",
+    "stimme": "farid"
+  },
+  "h05-2": {
+    "text": "اون موقع تلویزیون نداشتیم.",
+    "stimme": "farid"
+  },
+  "h05-4": {
+    "text": "شبا مامانم برامون قصه می‌گفت.",
+    "stimme": "farid"
+  },
+  "h05-6": {
+    "text": "آخرش سگمون پیدام کرد!",
+    "stimme": "farid"
+  },
+  "h05-5": {
+    "text": "یه روز تو برف گم شدم.",
+    "stimme": "farid"
+  },
+  "h05-3": {
+    "text": "بعد از مدرسه به بابام کمک می‌کردم.",
+    "stimme": "farid"
+  },
+  "h06-1": {
+    "text": "دیروز رفتم بازار که یه کیف بخرم.",
+    "stimme": "dilara"
+  },
+  "h06-2": {
+    "text": "کیفه خیلی قشنگ بود، ولی گرون بود.",
+    "stimme": "dilara"
+  },
+  "h06-4": {
+    "text": "آقاهه گفت: قابل نداره!",
+    "stimme": "dilara"
+  },
+  "h06-3": {
+    "text": "گفتم: می‌شه تخفیف بدین؟",
+    "stimme": "dilara"
+  },
+  "h06-5": {
+    "text": "آخرش نصف قیمت خریدمش.",
+    "stimme": "dilara"
+  },
+  "h07-1": {
+    "text": "سام، ما رسیدیم شمال!",
+    "stimme": "dilara"
+  },
+  "h07-2": {
+    "text": "هوا عالیه، نه گرمه نه سرد.",
+    "stimme": "dilara"
+  },
+  "h06-6": {
+    "text": "تو خونه فهمیدم که زیپش خرابه!",
+    "stimme": "dilara"
+  },
+  "h07-3": {
+    "text": "دیشب بارون اومد، ولی الان آفتابیه.",
+    "stimme": "dilara"
+  },
+  "h07-5": {
+    "text": "بابام ماهی خرید و کباب کرد.",
+    "stimme": "dilara"
+  },
+  "h07-4": {
+    "text": "صبح رفتیم کنار دریا.",
+    "stimme": "dilara"
+  },
+  "h07-6": {
+    "text": "پس‌فردا برمی‌گردیم تهران.",
+    "stimme": "dilara"
+  },
+  "h08-1": {
+    "text": "مامان‌بزرگت رو تو یه عروسی دیدم.",
+    "stimme": "farid"
+  },
+  "h08-4": {
+    "text": "برای همین براش چایی بردم.",
+    "stimme": "farid"
+  },
+  "h08-2": {
+    "text": "اون موقع بیست و سه سالم بود.",
+    "stimme": "farid"
+  },
+  "h08-5": {
+    "text": "ولی چایی ریخت روی لباسش!",
+    "stimme": "farid"
+  },
+  "h08-3": {
+    "text": "خجالت می‌کشیدم باهاش حرف بزنم.",
+    "stimme": "farid"
+  },
+  "h08-6": {
+    "text": "همه خندیدن، خودش هم خندید.",
+    "stimme": "farid"
+  },
+  "v-raftan-j1": {
+    "text": "من می‌رم",
+    "stimme": "farid"
+  },
+  "v-raftan-j2": {
+    "text": "تو می‌ری",
+    "stimme": "farid"
+  },
+  "h08-7": {
+    "text": "الان پنجاه ساله که با هم زندگی می‌کنیم.",
+    "stimme": "farid"
+  },
+  "v-raftan-j3": {
+    "text": "اون می‌ره",
+    "stimme": "farid"
+  },
+  "v-raftan-j5": {
+    "text": "شما می‌رین",
+    "stimme": "farid"
+  },
+  "v-raftan-j4": {
+    "text": "ما می‌ریم",
+    "stimme": "farid"
+  },
+  "v-raftan-j6": {
+    "text": "اونا می‌رن",
+    "stimme": "farid"
+  },
+  "v-raftan-f2": {
+    "text": "تو رفتی",
+    "stimme": "farid"
+  },
+  "v-raftan-f1": {
+    "text": "من رفتم",
+    "stimme": "farid"
+  },
+  "v-raftan-f3": {
+    "text": "اون رفت",
+    "stimme": "farid"
+  },
+  "v-raftan-f4": {
+    "text": "ما رفتیم",
+    "stimme": "farid"
+  },
+  "v-raftan-f5": {
+    "text": "شما رفتین",
+    "stimme": "farid"
+  },
+  "v-raftan-f6": {
+    "text": "اونا رفتن",
+    "stimme": "farid"
+  },
+  "v-umadan-j2": {
+    "text": "تو میای",
+    "stimme": "farid"
+  },
+  "v-umadan-j1": {
+    "text": "من میام",
+    "stimme": "farid"
+  },
+  "v-umadan-j3": {
+    "text": "اون میاد",
+    "stimme": "farid"
+  },
+  "v-umadan-j4": {
+    "text": "ما میایم",
+    "stimme": "farid"
+  },
+  "v-umadan-j5": {
+    "text": "شما میاین",
+    "stimme": "farid"
+  },
+  "v-umadan-j6": {
+    "text": "اونا میان",
+    "stimme": "farid"
+  },
+  "v-umadan-f1": {
+    "text": "من اومدم",
+    "stimme": "farid"
+  },
+  "v-umadan-f3": {
+    "text": "اون اومد",
+    "stimme": "farid"
+  },
+  "v-umadan-f2": {
+    "text": "تو اومدی",
+    "stimme": "farid"
+  },
+  "v-umadan-f4": {
+    "text": "ما اومدیم",
+    "stimme": "farid"
+  },
+  "v-umadan-f5": {
+    "text": "شما اومدین",
+    "stimme": "farid"
+  },
+  "v-budan-j1": {
+    "text": "من هستم",
+    "stimme": "farid"
+  },
+  "v-budan-j2": {
+    "text": "تو هستی",
+    "stimme": "farid"
+  },
+  "v-umadan-f6": {
+    "text": "اونا اومدن",
+    "stimme": "farid"
+  },
+  "v-budan-j3": {
+    "text": "اون هست",
+    "stimme": "farid"
+  },
+  "v-budan-j4": {
+    "text": "ما هستیم",
+    "stimme": "farid"
+  },
+  "v-budan-j5": {
+    "text": "شما هستین",
+    "stimme": "farid"
+  },
+  "v-budan-j6": {
+    "text": "اونا هستن",
+    "stimme": "farid"
+  },
+  "v-budan-f1": {
+    "text": "من بودم",
+    "stimme": "farid"
+  },
+  "v-budan-f2": {
+    "text": "تو بودی",
+    "stimme": "farid"
+  },
+  "v-budan-f4": {
+    "text": "ما بودیم",
+    "stimme": "farid"
+  },
+  "v-budan-f3": {
+    "text": "اون بود",
+    "stimme": "farid"
+  },
+  "v-budan-f5": {
+    "text": "شما بودین",
+    "stimme": "farid"
+  },
+  "v-budan-f6": {
+    "text": "اونا بودن",
+    "stimme": "farid"
+  },
+  "v-dashtan-j1": {
+    "text": "من دارم",
+    "stimme": "farid"
+  },
+  "v-dashtan-j2": {
+    "text": "تو داری",
+    "stimme": "farid"
+  },
+  "v-dashtan-j3": {
+    "text": "اون داره",
+    "stimme": "farid"
+  },
+  "v-dashtan-j4": {
+    "text": "ما داریم",
+    "stimme": "farid"
+  },
+  "v-dashtan-j5": {
+    "text": "شما دارین",
+    "stimme": "farid"
+  },
+  "v-dashtan-j6": {
+    "text": "اونا دارن",
+    "stimme": "farid"
+  },
+  "v-dashtan-f1": {
+    "text": "من داشتم",
+    "stimme": "farid"
+  },
+  "v-dashtan-f2": {
+    "text": "تو داشتی",
+    "stimme": "farid"
+  },
+  "v-dashtan-f3": {
+    "text": "اون داشت",
+    "stimme": "farid"
+  },
+  "v-dashtan-f4": {
+    "text": "ما داشتیم",
+    "stimme": "farid"
+  },
+  "v-dashtan-f5": {
+    "text": "شما داشتین",
+    "stimme": "farid"
+  },
+  "v-dashtan-f6": {
+    "text": "اونا داشتن",
+    "stimme": "farid"
+  },
+  "v-kardan-j1": {
+    "text": "من می‌کنم",
+    "stimme": "farid"
+  },
+  "v-kardan-j2": {
+    "text": "تو می‌کنی",
+    "stimme": "farid"
+  },
+  "v-kardan-j4": {
+    "text": "ما می‌کنیم",
+    "stimme": "farid"
+  },
+  "v-kardan-j3": {
+    "text": "اون می‌کنه",
+    "stimme": "farid"
+  },
+  "v-kardan-j5": {
+    "text": "شما می‌کنین",
+    "stimme": "farid"
+  },
+  "v-kardan-j6": {
+    "text": "اونا می‌کنن",
+    "stimme": "farid"
+  },
+  "v-kardan-f1": {
+    "text": "من کردم",
+    "stimme": "farid"
+  },
+  "v-kardan-f2": {
+    "text": "تو کردی",
+    "stimme": "farid"
+  },
+  "v-kardan-f3": {
+    "text": "اون کرد",
+    "stimme": "farid"
+  },
+  "v-kardan-f4": {
+    "text": "ما کردیم",
+    "stimme": "farid"
+  },
+  "v-kardan-f5": {
+    "text": "شما کردین",
+    "stimme": "farid"
+  },
+  "v-kardan-f6": {
+    "text": "اونا کردن",
+    "stimme": "farid"
+  },
+  "v-khastan-j1": {
+    "text": "من می‌خوام",
+    "stimme": "farid"
+  },
+  "v-khastan-j2": {
+    "text": "تو می‌خوای",
+    "stimme": "farid"
+  },
+  "v-khastan-j3": {
+    "text": "اون می‌خواد",
+    "stimme": "farid"
+  },
+  "v-khastan-j4": {
+    "text": "ما می‌خوایم",
+    "stimme": "farid"
+  },
+  "v-khastan-j6": {
+    "text": "اونا می‌خوان",
+    "stimme": "farid"
+  },
+  "v-khastan-j5": {
+    "text": "شما می‌خواین",
+    "stimme": "farid"
+  },
+  "v-khastan-f1": {
+    "text": "من می‌خواستم",
+    "stimme": "farid"
+  },
+  "v-khastan-f2": {
+    "text": "تو می‌خواستی",
+    "stimme": "farid"
+  },
+  "v-khastan-f3": {
+    "text": "اون می‌خواست",
+    "stimme": "farid"
+  },
+  "v-khastan-f4": {
+    "text": "ما می‌خواستیم",
+    "stimme": "farid"
+  },
+  "v-khastan-f5": {
+    "text": "شما می‌خواستین",
+    "stimme": "farid"
+  },
+  "v-khastan-f6": {
+    "text": "اونا می‌خواستن",
+    "stimme": "farid"
+  },
+  "v-tunestan-j2": {
+    "text": "تو می‌تونی",
+    "stimme": "farid"
+  },
+  "v-tunestan-j1": {
+    "text": "من می‌تونم",
+    "stimme": "farid"
+  },
+  "v-tunestan-j4": {
+    "text": "ما می‌تونیم",
+    "stimme": "farid"
+  },
+  "v-tunestan-j6": {
+    "text": "اونا می‌تونن",
+    "stimme": "farid"
+  },
+  "v-tunestan-j5": {
+    "text": "شما می‌تونین",
+    "stimme": "farid"
+  },
+  "v-tunestan-j3": {
+    "text": "اون می‌تونه",
+    "stimme": "farid"
+  },
+  "v-tunestan-f2": {
+    "text": "تو تونستی",
+    "stimme": "farid"
+  },
+  "v-tunestan-f1": {
+    "text": "من تونستم",
+    "stimme": "farid"
+  },
+  "v-tunestan-f3": {
+    "text": "اون تونست",
+    "stimme": "farid"
+  },
+  "v-tunestan-f4": {
+    "text": "ما تونستیم",
+    "stimme": "farid"
+  },
+  "v-tunestan-f6": {
+    "text": "اونا تونستن",
+    "stimme": "farid"
+  },
+  "v-khordan-j1": {
+    "text": "من می‌خورم",
+    "stimme": "farid"
+  },
+  "v-tunestan-f5": {
+    "text": "شما تونستین",
+    "stimme": "farid"
+  },
+  "v-khordan-j2": {
+    "text": "تو می‌خوری",
+    "stimme": "farid"
+  },
+  "v-khordan-j4": {
+    "text": "ما می‌خوریم",
+    "stimme": "farid"
+  },
+  "v-khordan-j3": {
+    "text": "اون می‌خوره",
+    "stimme": "farid"
+  },
+  "v-khordan-j6": {
+    "text": "اونا می‌خورن",
+    "stimme": "farid"
+  },
+  "v-khordan-j5": {
+    "text": "شما می‌خورین",
+    "stimme": "farid"
+  },
+  "v-khordan-f1": {
+    "text": "من خوردم",
+    "stimme": "farid"
+  },
+  "v-khordan-f2": {
+    "text": "تو خوردی",
+    "stimme": "farid"
+  },
+  "v-khordan-f4": {
+    "text": "ما خوردیم",
+    "stimme": "farid"
+  },
+  "v-khordan-f3": {
+    "text": "اون خورد",
+    "stimme": "farid"
+  },
+  "v-khordan-f5": {
+    "text": "شما خوردین",
+    "stimme": "farid"
+  },
+  "v-khordan-f6": {
+    "text": "اونا خوردن",
+    "stimme": "farid"
+  },
+  "v-didan-j1": {
+    "text": "من می‌بینم",
+    "stimme": "farid"
+  },
+  "v-didan-j2": {
+    "text": "تو می‌بینی",
+    "stimme": "farid"
+  },
+  "v-didan-j3": {
+    "text": "اون می‌بینه",
+    "stimme": "farid"
+  },
+  "v-didan-j5": {
+    "text": "شما می‌بینین",
+    "stimme": "farid"
+  },
+  "v-didan-j4": {
+    "text": "ما می‌بینیم",
+    "stimme": "farid"
+  },
+  "v-didan-j6": {
+    "text": "اونا می‌بینن",
+    "stimme": "farid"
+  },
+  "v-didan-f1": {
+    "text": "من دیدم",
+    "stimme": "farid"
+  },
+  "v-didan-f2": {
+    "text": "تو دیدی",
+    "stimme": "farid"
+  },
+  "v-didan-f3": {
+    "text": "اون دید",
+    "stimme": "farid"
+  },
+  "v-didan-f4": {
+    "text": "ما دیدیم",
+    "stimme": "farid"
+  },
+  "v-didan-f5": {
+    "text": "شما دیدین",
+    "stimme": "farid"
+  },
+  "v-goftan-j1": {
+    "text": "من می‌گم",
+    "stimme": "farid"
+  },
+  "v-didan-f6": {
+    "text": "اونا دیدن",
+    "stimme": "farid"
+  },
+  "v-goftan-j2": {
+    "text": "تو می‌گی",
+    "stimme": "farid"
+  },
+  "v-goftan-j3": {
+    "text": "اون می‌گه",
+    "stimme": "farid"
+  },
+  "v-goftan-j5": {
+    "text": "شما می‌گین",
+    "stimme": "farid"
+  },
+  "v-goftan-j4": {
+    "text": "ما می‌گیم",
+    "stimme": "farid"
+  },
+  "v-goftan-j6": {
+    "text": "اونا می‌گن",
+    "stimme": "farid"
+  },
+  "v-goftan-f1": {
+    "text": "من گفتم",
+    "stimme": "farid"
+  },
+  "v-goftan-f3": {
+    "text": "اون گفت",
+    "stimme": "farid"
+  },
+  "v-goftan-f2": {
+    "text": "تو گفتی",
+    "stimme": "farid"
+  },
+  "v-goftan-f4": {
+    "text": "ما گفتیم",
+    "stimme": "farid"
+  },
+  "v-goftan-f5": {
+    "text": "شما گفتین",
+    "stimme": "farid"
+  },
+  "v-dadan-j1": {
+    "text": "من می‌دم",
+    "stimme": "farid"
+  },
+  "v-goftan-f6": {
+    "text": "اونا گفتن",
+    "stimme": "farid"
+  },
+  "v-dadan-j2": {
+    "text": "تو می‌دی",
+    "stimme": "farid"
+  },
+  "v-dadan-j3": {
+    "text": "اون می‌ده",
+    "stimme": "farid"
+  },
+  "v-dadan-j4": {
+    "text": "ما می‌دیم",
+    "stimme": "farid"
+  },
+  "v-dadan-j5": {
+    "text": "شما می‌دین",
+    "stimme": "farid"
+  },
+  "v-dadan-j6": {
+    "text": "اونا می‌دن",
+    "stimme": "farid"
+  },
+  "v-dadan-f1": {
+    "text": "من دادم",
+    "stimme": "farid"
+  },
+  "v-dadan-f2": {
+    "text": "تو دادی",
+    "stimme": "farid"
+  },
+  "v-dadan-f3": {
+    "text": "اون داد",
+    "stimme": "farid"
+  },
+  "v-dadan-f4": {
+    "text": "ما دادیم",
+    "stimme": "farid"
+  },
+  "v-dadan-f5": {
+    "text": "شما دادین",
+    "stimme": "farid"
+  },
+  "v-dadan-f6": {
+    "text": "اونا دادن",
+    "stimme": "farid"
+  },
+  "v-kharidan-j1": {
+    "text": "من می‌خرم",
+    "stimme": "farid"
+  },
+  "v-kharidan-j2": {
+    "text": "تو می‌خری",
+    "stimme": "farid"
+  },
+  "v-kharidan-j3": {
+    "text": "اون می‌خره",
+    "stimme": "farid"
+  },
+  "v-kharidan-j5": {
+    "text": "شما می‌خرین",
+    "stimme": "farid"
+  },
+  "v-kharidan-j6": {
+    "text": "اونا می‌خرن",
+    "stimme": "farid"
+  },
+  "v-kharidan-j4": {
+    "text": "ما می‌خریم",
+    "stimme": "farid"
+  },
+  "v-kharidan-f1": {
+    "text": "من خریدم",
+    "stimme": "farid"
+  },
+  "v-kharidan-f2": {
+    "text": "تو خریدی",
+    "stimme": "farid"
+  },
+  "v-kharidan-f3": {
+    "text": "اون خرید",
+    "stimme": "farid"
+  },
+  "v-kharidan-f4": {
+    "text": "ما خریدیم",
+    "stimme": "farid"
+  },
+  "v-kharidan-f6": {
+    "text": "اونا خریدن",
+    "stimme": "farid"
+  },
+  "v-kharidan-f5": {
+    "text": "شما خریدین",
+    "stimme": "farid"
   }
 }
