@@ -2,6 +2,7 @@
 import { existsSync } from 'node:fs'
 import { describe, expect, it } from 'vitest'
 import { alleTonEintraege, LEKTIONEN } from '.'
+import { SCHNELLFRAGEN } from './antworten'
 import { saetzeZumBauen } from '../logic/quiz'
 
 describe('Lerninhalte', () => {
@@ -28,6 +29,15 @@ describe('Lerninhalte', () => {
       expect(l.ausdruecke.length, l.id).toBeLessThanOrEqual(10)
       expect(l.dialog.zeilen.length, l.id).toBeGreaterThan(2)
       expect(saetzeZumBauen(l.ausdruecke, l.dialog.zeilen).length, l.id).toBeGreaterThanOrEqual(2)
+    }
+  })
+
+  it('jede Lektion hat mindestens zwei Schnellfragen mit vollständigem Text', () => {
+    for (const l of LEKTIONEN) expect(SCHNELLFRAGEN.filter((q) => q.lektion === l.nr).length, l.id).toBeGreaterThanOrEqual(2)
+    for (const s of SCHNELLFRAGEN.flatMap((q) => [q.frage, q.antwort])) {
+      for (const feld of ['fa', 'um', 'de'] as const) expect(s[feld].trim(), s.id).not.toBe('')
+      expect(/[a-z]/i.test(s.fa), s.id).toBe(false)
+      expect(/[\u0600-\u06ff]/.test(s.um + s.de), s.id).toBe(false)
     }
   })
 

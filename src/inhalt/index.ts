@@ -23,6 +23,7 @@ import { lektion21 } from './lektion-21.ts'
 import { lektion22 } from './lektion-22.ts'
 import { lektion23 } from './lektion-23.ts'
 import { lektion24 } from './lektion-24.ts'
+import { SCHNELLFRAGEN } from './antworten.ts'
 import { GESCHICHTEN } from './geschichten.ts'
 import { SCHRIFT, schriftTonId } from './schrift.ts'
 import type { Ausdruck, DialogZeile, Lektion, Stimme } from './typen.ts'
@@ -65,6 +66,7 @@ export function tonEintrag(id: string): { fa: string; um: string; de: string } |
     LEKTIONEN.flatMap((l) => l.dialog.zeilen).find((z) => z.id === id) ??
     GESCHICHTEN.flatMap((g) => g.saetze).find((s) => s.id === id) ??
     VERBEN.flatMap((v) => v.formen).find((f) => f.id === id) ??
+    SCHNELLFRAGEN.flatMap((q) => [q.frage, q.antwort]).find((s) => s.id === id) ??
     SCHRIFT.flatMap((e) => [
       ...e.woerter,
       ...e.buchstaben.map((b) => ({ id: b.id, fa: b.zeichen, um: b.name, de: `Buchstabe, Laut ${b.laut}` })),
@@ -79,6 +81,10 @@ export function alleTonEintraege(): { id: string; text: string; stimme: Stimme }
     ...zeilen.map((z) => ({ id: z.id, text: z.tts ?? z.fa, stimme: 'stimme' in z ? z.stimme : ('farid' as const) })),
     ...GESCHICHTEN.flatMap((g) => g.saetze.map((s) => ({ id: s.id, text: s.tts ?? s.fa, stimme: g.stimme }))),
     ...VERBEN.flatMap((v) => v.formen.map((f) => ({ id: f.id, text: f.fa, stimme: 'farid' as const }))),
+    ...SCHNELLFRAGEN.flatMap((q) => [
+      { id: q.frage.id, text: q.frage.fa, stimme: 'dilara' as const },
+      { id: q.antwort.id, text: q.antwort.fa, stimme: 'farid' as const },
+    ]),
     ...SCHRIFT.flatMap((e) => [
       ...e.buchstaben.map((b) => ({ id: schriftTonId(b), text: b.tts, stimme: 'farid' as const })),
       ...e.woerter.map((w) => ({ id: schriftTonId(w), text: w.tts ?? w.fa, stimme: 'farid' as const })),

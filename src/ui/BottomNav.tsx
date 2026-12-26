@@ -11,7 +11,7 @@ const TABS = [
 export function BottomNav({ faellig }: { faellig: number }) {
   const { pathname } = useLocation()
   // Unterseiten, die über „Lektionen“ erreichbar sind
-  const beiLektionen = /^\/(lektion|schrift|hoeren|verben|nachschlagen|eigene)/.test(pathname)
+  const beiLektionen = /^\/(lektion|schrift|hoeren|verben|nachschlagen|eigene|antworten)/.test(pathname)
   return (
     <nav aria-label="Hauptnavigation" className="fixed inset-x-0 bottom-0 z-20 border-t border-linie bg-grund/92 backdrop-blur-md">
       <ul className="mx-auto flex max-w-[560px] px-1 pb-[max(6px,env(safe-area-inset-bottom))] pt-1">

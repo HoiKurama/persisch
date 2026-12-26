@@ -24,13 +24,13 @@ export function UebungsRahmen({ zurueck, ueber, titel, children }: { zurueck: st
   )
 }
 
-export function Geschafft({ fehler, text, children }: { fehler: number; text: string; children: ReactNode }) {
+export function Geschafft({ fehler, text, unter, children }: { fehler: number; text: string; unter?: string; children: ReactNode }) {
   return (
     <div className="flex flex-1 flex-col items-center justify-center text-center">
       <p className="um text-3xl">âfarin!</p>
       <p className="mt-1 text-xl font-bold">{text}</p>
       <p className="mt-2 text-tinte-2">
-        {fehler === 0 ? 'Alles beim ersten Versuch richtig.' : fehler === 1 ? 'Ein Fehler, danach hat es geklappt.' : `${fehler} Fehler, am Ende hat es geklappt.`}
+        {unter ?? (fehler === 0 ? 'Alles beim ersten Versuch richtig.' : fehler === 1 ? 'Ein Fehler, danach hat es geklappt.' : `${fehler} Fehler, am Ende hat es geklappt.`)}
       </p>
       <div className="mt-8 grid w-full gap-3">{children}</div>
     </div>

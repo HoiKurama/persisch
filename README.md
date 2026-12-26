@@ -10,6 +10,7 @@ mit der Familie. Läuft im Browser und offline als App auf dem Home-Bildschirm.
 - 24 Lektionen, von der Begrüßung bis zum großen Familienessen
 - Hörgeschichten: Verwandte erzählen, danach Verständnisfragen
 - Verb-Trainer: zwölf Verben in Gegenwart und Vergangenheit
+- Schnell antworten: Frage hören, in fünf Sekunden laut antworten, Beispielantwort hören
 - Schrift-Kurs: alle 32 Buchstaben in acht Einheiten
 - Nachschlagen: alle Ausdrücke durchsuchen
 - Tagesziel und Serie

@@ -8,9 +8,9 @@ import { SCHRIFT } from '../inhalt/schrift'
 import { Seite } from '../ui/bausteine'
 import { IconHaken } from '../ui/Icons'
 
-function Kachel({ zu, titel, unter, breit }: { zu: string; titel: string; unter: string; breit?: boolean }) {
+function Kachel({ zu, titel, unter }: { zu: string; titel: string; unter: string }) {
   return (
-    <Link to={zu} className={`flex flex-col rounded-3xl bg-firuze-zart p-4 hover:brightness-95 ${breit ? 'col-span-2' : ''}`}>
+    <Link to={zu} className="flex flex-col rounded-3xl bg-firuze-zart p-4 hover:brightness-95">
       <span className="font-bold">{titel}</span>
       <span className="text-[15px] leading-snug text-tinte-2">{unter}</span>
     </Link>
@@ -28,9 +28,10 @@ export function LektionenSeite() {
       <div className="mb-6 grid grid-cols-2 gap-3">
         <Kachel zu="/hoeren" titel="Hörgeschichten" unter={geschichten ? `${geschichten} von ${GESCHICHTEN.length} gehört` : 'Verwandten zuhören'} />
         <Kachel zu="/verben" titel="Verb-Trainer" unter="Gestern und heute" />
+        <Kachel zu="/antworten" titel="Schnell antworten" unter="Fünf Sekunden Zeit" />
         <Kachel zu="/schrift" titel="Schrift lesen" unter={schrift ? `${schrift} von ${SCHRIFT.length} Einheiten` : 'Das Alphabet lernen'} />
         <Kachel zu="/nachschlagen" titel="Nachschlagen" unter="Ausdrücke suchen" />
-        <Kachel zu="/eigene" titel="Eigene Wörter" unter={eigene ? `${eigene} eingetragen` : 'Aufgeschnapptes von der Familie eintragen'} breit />
+        <Kachel zu="/eigene" titel="Eigene Wörter" unter={eigene ? `${eigene} eingetragen` : 'Von der Familie'} />
       </div>
       <ol className="grid gap-3">
         {LEKTIONEN.map((l) => {

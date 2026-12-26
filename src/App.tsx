@@ -3,6 +3,7 @@ import { useEffect } from 'react'
 import { HashRouter, Navigate, Route, Routes, useLocation } from 'react-router'
 import { db, standardEinstellungen, type Einstellungen } from './db/db'
 import { useHeute } from './db/hooks'
+import { AntwortenSeite, AntwortenUebenSeite } from './features/AntwortenSeite'
 import { EigeneSeite } from './features/EigeneSeite'
 import { GeschichteSeite, GeschichtenSeite } from './features/GeschichtenSeite'
 import { HeuteSeite } from './features/HeuteSeite'
@@ -39,7 +40,7 @@ function Rahmen({ e }: { e: Einstellungen }) {
   const tag = useHeute()
   const faellig = useLiveQuery(() => db.karten.where('faellig').belowOrEqual(tag).count(), [tag], 0)
   if (!e.eingerichtet) return <Willkommen />
-  const imSchritt = /^\/(lektion\/[^/]+|schrift|hoeren|verben)\/./.test(ort.pathname)
+  const imSchritt = /^\/(lektion\/[^/]+|schrift|hoeren|verben|antworten)\/./.test(ort.pathname)
   return (
     <>
       <Routes>
@@ -55,6 +56,8 @@ function Rahmen({ e }: { e: Einstellungen }) {
         <Route path="/verben" element={<VerbenSeite />} />
         <Route path="/verben/ueben" element={<VerbenUebenSeite />} />
         <Route path="/nachschlagen" element={<NachschlagenSeite />} />
+        <Route path="/antworten" element={<AntwortenSeite />} />
+        <Route path="/antworten/ueben" element={<AntwortenUebenSeite />} />
         <Route path="/eigene" element={<EigeneSeite />} />
         <Route path="/wiederholen" element={<WiederholenSeite />} />
         <Route path="/mehr" element={<MehrSeite />} />
