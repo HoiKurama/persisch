@@ -11,7 +11,7 @@ export function rollenspielText(l: Lektion, bekannt: Ausdruck[]): string {
     `Du bist ${r.rolle}. Situation: ${r.szene}`,
     `Regeln:`,
     `- Sprich langsam und in kurzen, einfachen Sätzen.`,
-    `- Benutze vor allem Wörter, die ich schon kenne: ${woerter}.`,
+    `- Benutze vor allem Wörter, die ich schon kenne: ${woerter}.${l.nr > 6 ? ' Einfache Grundwörter kenne ich auch.' : ''}`,
     `- Fang du an und warte dann auf meine Antwort.`,
     `- Wenn ich nicht weiterweiß oder einen Fehler mache, hilf mir kurz auf Deutsch und lass mich es nochmal versuchen.`,
     `- Meine Ziele: ${r.aufgaben.join('; ')}.`,

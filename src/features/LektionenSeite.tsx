@@ -3,33 +3,32 @@ import { Link } from 'react-router'
 import { naechsteLektionId } from '../db/aktionen'
 import { db, SCHRITTE } from '../db/db'
 import { LEKTIONEN } from '../inhalt'
+import { GESCHICHTEN } from '../inhalt/geschichten'
 import { SCHRIFT } from '../inhalt/schrift'
 import { Seite } from '../ui/bausteine'
-import { IconHaken, IconSuche } from '../ui/Icons'
+import { IconHaken } from '../ui/Icons'
+
+function Kachel({ zu, titel, unter }: { zu: string; titel: string; unter: string }) {
+  return (
+    <Link to={zu} className="flex flex-col rounded-3xl bg-firuze-zart p-4 hover:brightness-95">
+      <span className="font-bold">{titel}</span>
+      <span className="text-[15px] leading-snug text-tinte-2">{unter}</span>
+    </Link>
+  )
+}
 
 export function LektionenSeite() {
   const staende = useLiveQuery(() => db.lektionen.toArray(), [], [])
   const schrift = useLiveQuery(() => db.schrift.count(), [], 0)
+  const geschichten = useLiveQuery(() => db.geschichten.count(), [], 0)
   const naechste = naechsteLektionId(staende)
   return (
     <Seite titel="Lektionen" unter="Am besten der Reihe nach. Jede Lektion hat sechs kurze Schritte.">
       <div className="mb-6 grid grid-cols-2 gap-3">
-        <Link to="/schrift" className="flex flex-col rounded-3xl bg-firuze-zart p-4 hover:brightness-95">
-          <span lang="fa" aria-hidden="true" className="fa text-left text-[26px] leading-[1.5]! text-firuze">
-            الفبا
-          </span>
-          <span className="font-bold">Schrift lesen</span>
-          <span className="text-[15px] text-tinte-2">
-            {schrift === 0 ? 'Das Alphabet lernen' : `${schrift} von ${SCHRIFT.length} Einheiten`}
-          </span>
-        </Link>
-        <Link to="/nachschlagen" className="flex flex-col rounded-3xl bg-firuze-zart p-4 hover:brightness-95">
-          <span className="flex h-[39px] items-center text-firuze">
-            <IconSuche />
-          </span>
-          <span className="font-bold">Nachschlagen</span>
-          <span className="text-[15px] text-tinte-2">Alle Ausdrücke durchsuchen</span>
-        </Link>
+        <Kachel zu="/hoeren" titel="Hörgeschichten" unter={geschichten ? `${geschichten} von ${GESCHICHTEN.length} gehört` : 'Verwandten zuhören'} />
+        <Kachel zu="/verben" titel="Verb-Trainer" unter="Gestern und heute" />
+        <Kachel zu="/schrift" titel="Schrift lesen" unter={schrift ? `${schrift} von ${SCHRIFT.length} Einheiten` : 'Das Alphabet lernen'} />
+        <Kachel zu="/nachschlagen" titel="Nachschlagen" unter="Ausdrücke suchen" />
       </div>
       <ol className="grid gap-3">
         {LEKTIONEN.map((l) => {

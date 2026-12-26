@@ -45,6 +45,10 @@ export async function schriftErledigt(id: string, tag = heute(), d: GoftoguDB = 
   if (!(await d.schrift.get(id))) await d.schrift.put({ id, fertigAm: tag })
 }
 
+export async function geschichteErledigt(id: string, tag = heute(), d: GoftoguDB = db) {
+  if (!(await d.geschichten.get(id))) await d.geschichten.put({ id, fertigAm: tag })
+}
+
 /** Zählt Lernzeit für heute hoch. */
 export async function lernzeitDazu(sekunden: number, tag = heute(), d: GoftoguDB = db) {
   await d.transaction('rw', d.tage, async () => {

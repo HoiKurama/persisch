@@ -11,11 +11,26 @@ import { lektion09 } from './lektion-09.ts'
 import { lektion10 } from './lektion-10.ts'
 import { lektion11 } from './lektion-11.ts'
 import { lektion12 } from './lektion-12.ts'
+import { lektion13 } from './lektion-13.ts'
+import { lektion14 } from './lektion-14.ts'
+import { lektion15 } from './lektion-15.ts'
+import { lektion16 } from './lektion-16.ts'
+import { lektion17 } from './lektion-17.ts'
+import { lektion18 } from './lektion-18.ts'
+import { lektion19 } from './lektion-19.ts'
+import { lektion20 } from './lektion-20.ts'
+import { lektion21 } from './lektion-21.ts'
+import { lektion22 } from './lektion-22.ts'
+import { lektion23 } from './lektion-23.ts'
+import { lektion24 } from './lektion-24.ts'
+import { GESCHICHTEN } from './geschichten.ts'
 import { SCHRIFT, schriftTonId } from './schrift.ts'
 import type { Ausdruck, DialogZeile, Lektion, Stimme } from './typen.ts'
+import { VERBEN } from './verben.ts'
 
 export const LEKTIONEN: Lektion[] = [
   lektion01, lektion02, lektion03, lektion04, lektion05, lektion06, lektion07, lektion08, lektion09, lektion10, lektion11, lektion12,
+  lektion13, lektion14, lektion15, lektion16, lektion17, lektion18, lektion19, lektion20, lektion21, lektion22, lektion23, lektion24,
 ]
 
 export const ALLE_AUSDRUECKE: Ausdruck[] = LEKTIONEN.flatMap((l) => l.ausdruecke)
@@ -38,6 +53,8 @@ export function tonEintrag(id: string): { fa: string; um: string; de: string } |
   return (
     ausdruck(id) ??
     LEKTIONEN.flatMap((l) => l.dialog.zeilen).find((z) => z.id === id) ??
+    GESCHICHTEN.flatMap((g) => g.saetze).find((s) => s.id === id) ??
+    VERBEN.flatMap((v) => v.formen).find((f) => f.id === id) ??
     SCHRIFT.flatMap((e) => [
       ...e.woerter,
       ...e.buchstaben.map((b) => ({ id: b.id, fa: b.zeichen, um: b.name, de: `Buchstabe, Laut ${b.laut}` })),
@@ -50,6 +67,8 @@ export function alleTonEintraege(): { id: string; text: string; stimme: Stimme }
   const zeilen: (Ausdruck | DialogZeile)[] = LEKTIONEN.flatMap((l) => [...l.ausdruecke, ...l.dialog.zeilen])
   return [
     ...zeilen.map((z) => ({ id: z.id, text: z.tts ?? z.fa, stimme: 'stimme' in z ? z.stimme : ('farid' as const) })),
+    ...GESCHICHTEN.flatMap((g) => g.saetze.map((s) => ({ id: s.id, text: s.tts ?? s.fa, stimme: g.stimme }))),
+    ...VERBEN.flatMap((v) => v.formen.map((f) => ({ id: f.id, text: f.fa, stimme: 'farid' as const }))),
     ...SCHRIFT.flatMap((e) => [
       ...e.buchstaben.map((b) => ({ id: schriftTonId(b), text: b.tts, stimme: 'farid' as const })),
       ...e.woerter.map((w) => ({ id: schriftTonId(w), text: w.tts ?? w.fa, stimme: 'farid' as const })),

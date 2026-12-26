@@ -8,8 +8,8 @@ import { DialogMitsprechen } from './DialogMitsprechen'
 import type { SchrittProps } from './SchrittSeite'
 
 export function RollenspielSchritt({ l, fertig }: SchrittProps) {
-  // Bekannt: alles aus dieser und den vorherigen Lektionen
-  const bekannt = useMemo(() => LEKTIONEN.filter((x) => x.nr <= l.nr).flatMap((x) => x.ausdruecke), [l.nr])
+  // Bekannt: diese und die fünf Lektionen davor (alle 24 würden den Text viel zu lang machen)
+  const bekannt = useMemo(() => LEKTIONEN.filter((x) => x.nr <= l.nr && x.nr > l.nr - 6).flatMap((x) => x.ausdruecke), [l.nr])
   const text = useMemo(() => rollenspielText(l, bekannt), [l, bekannt])
   const [kopiert, setKopiert] = useState(false)
 

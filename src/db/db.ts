@@ -31,6 +31,12 @@ export interface SchriftStand {
   fertigAm: string
 }
 
+/** Gehörte Geschichte, bei der alle Fragen beantwortet sind */
+export interface GeschichteStand {
+  id: string
+  fertigAm: string
+}
+
 export interface Aufnahme {
   /** Ausdruck-ID */
   id: string
@@ -55,6 +61,7 @@ export class GoftoguDB extends Dexie {
   aufnahmen!: EntityTable<Aufnahme, 'id'>
   meldungen!: EntityTable<Meldung, 'id'>
   schrift!: EntityTable<SchriftStand, 'id'>
+  geschichten!: EntityTable<GeschichteStand, 'id'>
 
   constructor(name = 'goftogu') {
     super(name)
@@ -68,11 +75,13 @@ export class GoftoguDB extends Dexie {
     })
     // v0.3: Schrift-Kurs
     this.version(2).stores({ schrift: 'id' })
+    // v1.1: Hörgeschichten
+    this.version(3).stores({ geschichten: 'id' })
   }
 }
 
 /** Tabellen im Backup. Aufnahmen fehlen absichtlich (zu groß, nur fürs eigene Vergleichen). */
-export const BACKUP_TABELLEN = ['einstellungen', 'karten', 'lektionen', 'tage', 'meldungen', 'schrift'] as const
+export const BACKUP_TABELLEN = ['einstellungen', 'karten', 'lektionen', 'tage', 'meldungen', 'schrift', 'geschichten'] as const
 export type BackupTabelle = (typeof BACKUP_TABELLEN)[number]
 
 export const db = new GoftoguDB()

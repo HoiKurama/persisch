@@ -3,6 +3,7 @@ import { useEffect } from 'react'
 import { HashRouter, Navigate, Route, Routes, useLocation } from 'react-router'
 import { db, standardEinstellungen, type Einstellungen } from './db/db'
 import { useHeute } from './db/hooks'
+import { GeschichteSeite, GeschichtenSeite } from './features/GeschichtenSeite'
 import { HeuteSeite } from './features/HeuteSeite'
 import { LektionenSeite } from './features/LektionenSeite'
 import { LektionSeite } from './features/LektionSeite'
@@ -11,6 +12,7 @@ import { NachschlagenSeite } from './features/NachschlagenSeite'
 import { SchriftEinheitSeite, SchriftUebenSeite } from './features/schrift/SchriftEinheitSeite'
 import { SchriftSeite } from './features/schrift/SchriftSeite'
 import { SchrittSeite } from './features/schritte/SchrittSeite'
+import { VerbenSeite, VerbenUebenSeite } from './features/VerbenSeite'
 import { WiederholenSeite } from './features/WiederholenSeite'
 import { Willkommen } from './features/Willkommen'
 import { BottomNav } from './ui/BottomNav'
@@ -36,7 +38,7 @@ function Rahmen({ e }: { e: Einstellungen }) {
   const tag = useHeute()
   const faellig = useLiveQuery(() => db.karten.where('faellig').belowOrEqual(tag).count(), [tag], 0)
   if (!e.eingerichtet) return <Willkommen />
-  const imSchritt = /^\/(lektion\/[^/]+|schrift)\/./.test(ort.pathname)
+  const imSchritt = /^\/(lektion\/[^/]+|schrift|hoeren|verben)\/./.test(ort.pathname)
   return (
     <>
       <Routes>
@@ -47,6 +49,10 @@ function Rahmen({ e }: { e: Einstellungen }) {
         <Route path="/schrift" element={<SchriftSeite />} />
         <Route path="/schrift/ueben" element={<SchriftUebenSeite />} />
         <Route path="/schrift/:id" element={<SchriftEinheitSeite />} />
+        <Route path="/hoeren" element={<GeschichtenSeite />} />
+        <Route path="/hoeren/:id" element={<GeschichteSeite />} />
+        <Route path="/verben" element={<VerbenSeite />} />
+        <Route path="/verben/ueben" element={<VerbenUebenSeite />} />
         <Route path="/nachschlagen" element={<NachschlagenSeite />} />
         <Route path="/wiederholen" element={<WiederholenSeite />} />
         <Route path="/mehr" element={<MehrSeite />} />

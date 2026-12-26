@@ -1,50 +1,18 @@
 import { useLiveQuery } from 'dexie-react-hooks'
-import { useEffect, useMemo, useState, type ReactNode } from 'react'
-import { Link, Navigate, useNavigate, useParams } from 'react-router'
+import { useEffect, useMemo, useState } from 'react'
+import { Navigate, useNavigate, useParams } from 'react-router'
 import { schriftErledigt } from '../../db/aktionen'
 import { db } from '../../db/db'
-import { useEinstellungen, useLernzeit } from '../../db/hooks'
+import { useEinstellungen } from '../../db/hooks'
 import { formen, SCHRIFT, schriftEinheit, schriftTonId, type SchriftEinheit } from '../../inhalt/schrift'
 import { fragenFuerEinheit, gemischteFragen } from '../../logic/schrift'
-import { spiele, stoppe } from '../../ton/ton'
+import { spiele } from '../../ton/ton'
 import { Knopf } from '../../ui/bausteine'
-import { IconSchliessen } from '../../ui/Icons'
 import { Melden } from '../../ui/Melden'
 import { Abspielen } from '../../ui/Stern'
+import { Geschafft, UebungsRahmen } from '../UebungsRahmen'
 import { Punkte } from '../schritte/WoerterSchritt'
 import { SchriftQuiz } from './SchriftQuiz'
-
-function Rahmen({ ueber, titel, children }: { ueber: string; titel: string; children: ReactNode }) {
-  useLernzeit()
-  useEffect(() => () => stoppe(), [])
-  return (
-    <main className="mx-auto flex min-h-dvh w-full max-w-[560px] flex-col px-4 pb-[max(20px,env(safe-area-inset-bottom))] pt-[max(8px,env(safe-area-inset-top))]">
-      <header className="mb-4 flex items-center gap-2">
-        <Link to="/schrift" aria-label="Übung verlassen" className="-ml-2 flex size-11 items-center justify-center rounded-xl text-tinte-2 hover:bg-flaeche-2">
-          <IconSchliessen />
-        </Link>
-        <div className="min-w-0 flex-1">
-          <p className="text-[13px] text-tinte-2">{ueber}</p>
-          <h1 className="truncate text-lg font-bold leading-tight">{titel}</h1>
-        </div>
-      </header>
-      {children}
-    </main>
-  )
-}
-
-function Geschafft({ fehler, text, children }: { fehler: number; text: string; children: ReactNode }) {
-  return (
-    <div className="flex flex-1 flex-col items-center justify-center text-center">
-      <p className="um text-3xl">âfarin!</p>
-      <p className="mt-1 text-xl font-bold">{text}</p>
-      <p className="mt-2 text-tinte-2">
-        {fehler === 0 ? 'Alles beim ersten Versuch richtig.' : fehler === 1 ? 'Ein Fehler, danach hat es geklappt.' : `${fehler} Fehler, am Ende hat es geklappt.`}
-      </p>
-      <div className="mt-8 grid w-full gap-3">{children}</div>
-    </div>
-  )
-}
 
 /** Buchstaben und danach die Lesewörter, eine Karte nach der anderen. */
 function Karten({ einheit, fertig }: { einheit: SchriftEinheit; fertig: () => void }) {
@@ -125,7 +93,7 @@ function Einheit({ einheit }: { einheit: SchriftEinheit }) {
   const naechste = SCHRIFT[einheit.nr]
 
   return (
-    <Rahmen ueber={`Schrift · Einheit ${einheit.nr} von ${SCHRIFT.length}`} titel={einheit.titel}>
+    <UebungsRahmen zurueck="/schrift" ueber={`Schrift · Einheit ${einheit.nr} von ${SCHRIFT.length}`} titel={einheit.titel}>
       {fehler !== null ? (
         <Geschafft fehler={fehler} text={naechste ? `Einheit ${einheit.nr} geschafft` : 'Du kennst jetzt alle 32 Buchstaben'}>
           {naechste && (
@@ -148,7 +116,7 @@ function Einheit({ einheit }: { einheit: SchriftEinheit }) {
       ) : (
         <Karten einheit={einheit} fertig={() => setUeben(true)} />
       )}
-    </Rahmen>
+    </UebungsRahmen>
   )
 }
 
@@ -166,7 +134,7 @@ function Gemischt({ gelernt }: { gelernt: SchriftEinheit[] }) {
   const [fehler, setFehler] = useState<number | null>(null)
   const fragen = useMemo(() => gemischteFragen(gelernt), [runde])
   return (
-    <Rahmen ueber="Schrift" titel="Gemischt üben">
+    <UebungsRahmen zurueck="/schrift" ueber="Schrift" titel="Gemischt üben">
       {fehler === null ? (
         <SchriftQuiz key={runde} fragen={fragen} fertig={setFehler} />
       ) : (
@@ -183,7 +151,7 @@ function Gemischt({ gelernt }: { gelernt: SchriftEinheit[] }) {
           <Knopf onClick={() => nav('/schrift', { replace: true })}>Zur Übersicht</Knopf>
         </Geschafft>
       )}
-    </Rahmen>
+    </UebungsRahmen>
   )
 }
 
