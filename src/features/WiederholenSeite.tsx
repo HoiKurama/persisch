@@ -1,9 +1,9 @@
 import { useLiveQuery } from 'dexie-react-hooks'
 import { useEffect, useState } from 'react'
 import { useNavigate } from 'react-router'
-import { heute, karteBewerten } from '../db/aktionen'
+import { karteBewerten } from '../db/aktionen'
 import { db } from '../db/db'
-import { useEinstellungen, useLernzeit } from '../db/hooks'
+import { useEinstellungen, useHeute, useLernzeit } from '../db/hooks'
 import { ausdruck } from '../inhalt'
 import { vonISO } from '../logic/datum'
 import type { Bewertung, Karte } from '../logic/leitner'
@@ -112,6 +112,7 @@ function Sitzung({ start, zaehlt, ende }: { start: Karte[]; zaehlt: boolean; end
 export function WiederholenSeite() {
   const e = useEinstellungen()
   const nav = useNavigate()
+  const tag = useHeute()
   const karten = useLiveQuery(() => db.karten.toArray())
   const [sitzung, setSitzung] = useState<{ karten: Karte[]; zaehlt: boolean } | null>(null)
   const [geschafft, setGeschafft] = useState<number | null>(null)
@@ -133,7 +134,6 @@ export function WiederholenSeite() {
     )
   }
 
-  const tag = heute()
   const plan = stelleWiederholungZusammen(karten, tag, e.tagesziel)
   const naechste = karten.filter((k) => k.faellig > tag).sort((a, b) => (a.faellig < b.faellig ? -1 : 1))[0]
 

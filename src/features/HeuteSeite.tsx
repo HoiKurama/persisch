@@ -1,10 +1,11 @@
 import { useLiveQuery } from 'dexie-react-hooks'
 import { Link, useNavigate } from 'react-router'
 import { SCHRITT_INFO } from '../config/schritte'
-import { heute, naechsteLektionId } from '../db/aktionen'
+import { naechsteLektionId } from '../db/aktionen'
 import { db, SCHRITTE } from '../db/db'
-import { useEinstellungen } from '../db/hooks'
+import { useEinstellungen, useHeute } from '../db/hooks'
 import { lektion, LEKTIONEN } from '../inhalt'
+import { SCHRIFT } from '../inhalt/schrift'
 import { serie } from '../logic/serie'
 import { schritteProTag, vorschlag } from '../logic/sitzung'
 import { Abschnitt, Flaeche, Knopf } from '../ui/bausteine'
@@ -37,15 +38,16 @@ function Ring({ anteil, mitte }: { anteil: number; mitte: React.ReactNode }) {
 export function HeuteSeite() {
   const e = useEinstellungen()
   const nav = useNavigate()
-  const tag = heute()
+  const tag = useHeute()
   const daten = useLiveQuery(async () => {
-    const [tage, staende, faellig, karten] = await Promise.all([
+    const [tage, staende, faellig, karten, schrift] = await Promise.all([
       db.tage.toArray(),
       db.lektionen.toArray(),
       db.karten.where('faellig').belowOrEqual(tag).count(),
       db.karten.toArray(),
+      db.schrift.count(),
     ])
-    return { tage, staende, faellig, karten }
+    return { tage, staende, faellig, karten, schrift }
   }, [tag])
   if (!e || !daten) return null
 
@@ -119,7 +121,14 @@ export function HeuteSeite() {
           {v.art === 'alles-fertig' && (
             <>
               <p className="text-xl font-bold">Alle {LEKTIONEN.length} Lektionen sind fertig.</p>
-              <p className="mt-1 text-tinte-2">Neue Lektionen kommen bald. Bis dahin hält der Karteikasten alles frisch.</p>
+              <p className="mt-1 text-tinte-2">
+                {daten.schrift < SCHRIFT.length
+                  ? 'Der Karteikasten hält alles frisch. Als Nächstes kannst du lernen, die persische Schrift zu lesen.'
+                  : 'Der Karteikasten hält alles frisch. Führ jetzt so viele echte Gespräche wie möglich, mit der Familie oder im Rollenspiel.'}
+              </p>
+              <Knopf art="haupt" className="mt-4 w-full" onClick={() => nav(daten.schrift < SCHRIFT.length ? '/schrift' : '/lektionen')}>
+                {daten.schrift < SCHRIFT.length ? 'Schrift lesen lernen' : 'Rollenspiel aussuchen'}
+              </Knopf>
             </>
           )}
         </Flaeche>

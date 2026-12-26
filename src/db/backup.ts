@@ -3,7 +3,7 @@
 import { BACKUP_TABELLEN, type BackupTabelle, type GoftoguDB } from './db'
 
 export const BACKUP_APP = 'goftogu'
-export const BACKUP_VERSION = 1
+export const BACKUP_VERSION = 2
 
 export interface Backup {
   app: typeof BACKUP_APP

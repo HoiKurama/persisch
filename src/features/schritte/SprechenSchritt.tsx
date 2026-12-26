@@ -1,5 +1,5 @@
 import { useLiveQuery } from 'dexie-react-hooks'
-import { useEffect, useMemo, useState } from 'react'
+import { useEffect, useMemo, useRef, useState } from 'react'
 import { db } from '../../db/db'
 import { useEinstellungen } from '../../db/hooks'
 import { aufnahmeMoeglich, useAufnahme } from '../../ton/aufnahme'
@@ -28,14 +28,27 @@ export function SprechenSchritt({ l, fertig }: SchrittProps) {
   })
   const nimmtAuf = rec.status === 'nimmt-auf'
 
+  // Erhöht sich bei jedem Vergleich und beim Weiterblättern, damit ein alter Vergleich nicht dazwischenfunkt
+  const vergleich = useRef(0)
+  useEffect(() => () => void vergleich.current++, [])
+
   async function vergleichen() {
     if (!url) return
-    await spiele(a.id, tempo)
+    const nr = ++vergleich.current
+    if (!(await spiele(a.id, tempo))) return
     await pause(400)
-    await spieleUrl(url, 'eigene', 1)
+    if (vergleich.current === nr) await spieleUrl(url, 'eigene', 1)
+  }
+
+  function geheZu(neu: number) {
+    vergleich.current++
+    rec.stoppe()
+    stoppe()
+    setI(neu)
   }
 
   async function aufnehmen() {
+    vergleich.current++
     if (nimmtAuf) return rec.stoppe()
     stoppe()
     rec.starte()
@@ -99,10 +112,10 @@ export function SprechenSchritt({ l, fertig }: SchrittProps) {
       {rec.fehler && <p className="mt-3 rounded-2xl bg-anar-zart p-3 text-[15px]">{rec.fehler}</p>}
 
       <div className="mt-auto grid grid-cols-[auto_1fr] gap-3 pt-6">
-        <Knopf onClick={() => setI(i - 1)} disabled={i === 0}>
+        <Knopf onClick={() => geheZu(i - 1)} disabled={i === 0}>
           Zurück
         </Knopf>
-        <Knopf art="haupt" onClick={() => (letzte ? fertig() : setI(i + 1))}>
+        <Knopf art="haupt" onClick={() => (letzte ? fertig() : geheZu(i + 1))}>
           {letzte ? 'Weiter zum Rollenspiel' : 'Nächster Ausdruck'}
         </Knopf>
       </div>

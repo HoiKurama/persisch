@@ -4,6 +4,7 @@ import { rolleFuerDich, rollenspielText } from '../../logic/rollenspiel'
 import { Knopf } from '../../ui/bausteine'
 import { IconKopieren } from '../../ui/Icons'
 import { Abspielen } from '../../ui/Stern'
+import { DialogMitsprechen } from './DialogMitsprechen'
 import type { SchrittProps } from './SchrittSeite'
 
 export function RollenspielSchritt({ l, fertig }: SchrittProps) {
@@ -24,7 +25,8 @@ export function RollenspielSchritt({ l, fertig }: SchrittProps) {
 
   return (
     <>
-      <p>
+      <DialogMitsprechen l={l} />
+      <p className="mt-6">
         Jetzt wird es echt: Du sprichst mit ChatGPT, und ChatGPT spielt <strong>{rolleFuerDich(l.rollenspiel.rolle)}</strong>.
       </p>
 

@@ -1,4 +1,4 @@
-import { NavLink } from 'react-router'
+import { NavLink, useLocation } from 'react-router'
 import { IconHeute, IconLektionen, IconMehr, IconWiederholen } from './Icons'
 
 const TABS = [
@@ -9,6 +9,9 @@ const TABS = [
 ]
 
 export function BottomNav({ faellig }: { faellig: number }) {
+  const { pathname } = useLocation()
+  // Unterseiten, die über „Lektionen“ erreichbar sind
+  const beiLektionen = /^\/(lektion|schrift|nachschlagen)/.test(pathname)
   return (
     <nav aria-label="Hauptnavigation" className="fixed inset-x-0 bottom-0 z-20 border-t border-linie bg-grund/92 backdrop-blur-md">
       <ul className="mx-auto flex max-w-[560px] px-1 pb-[max(6px,env(safe-area-inset-bottom))] pt-1">
@@ -17,7 +20,7 @@ export function BottomNav({ faellig }: { faellig: number }) {
             <NavLink
               to={pfad}
               className={({ isActive }) =>
-                `flex min-h-[54px] flex-col items-center justify-center gap-0.5 rounded-xl text-[12.5px] font-bold ${isActive ? 'text-firuze' : 'text-tinte-2'}`
+                `flex min-h-[54px] flex-col items-center justify-center gap-0.5 rounded-xl text-[12.5px] font-bold ${isActive || (pfad === '/lektionen' && beiLektionen) ? 'text-firuze' : 'text-tinte-2'}`
               }
             >
               <span className="relative">

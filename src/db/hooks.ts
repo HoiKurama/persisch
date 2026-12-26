@@ -1,5 +1,5 @@
 import { useLiveQuery } from 'dexie-react-hooks'
-import { useEffect } from 'react'
+import { useEffect, useSyncExternalStore } from 'react'
 import { db, type Einstellungen } from './db'
 import { heute, lernzeitDazu } from './aktionen'
 
@@ -26,4 +26,16 @@ export function useLernzeit() {
       window.removeEventListener('keydown', aktiv)
     }
   }, [])
+}
+
+/** Das heutige Datum. Aktualisiert sich, wenn die App am nächsten Tag aus dem Hintergrund zurückkommt. */
+export function useHeute(): string {
+  return useSyncExternalStore((h) => {
+    const id = window.setInterval(h, 60_000)
+    document.addEventListener('visibilitychange', h)
+    return () => {
+      window.clearInterval(id)
+      document.removeEventListener('visibilitychange', h)
+    }
+  }, heute)
 }

@@ -7,17 +7,15 @@ import { lektion05 } from './lektion-05.ts'
 import { lektion06 } from './lektion-06.ts'
 import { lektion07 } from './lektion-07.ts'
 import { lektion08 } from './lektion-08.ts'
-import type { Ausdruck, DialogZeile, Lektion, LektionVorschau } from './typen.ts'
+import { lektion09 } from './lektion-09.ts'
+import { lektion10 } from './lektion-10.ts'
+import { lektion11 } from './lektion-11.ts'
+import { lektion12 } from './lektion-12.ts'
+import { SCHRIFT, schriftTonId } from './schrift.ts'
+import type { Ausdruck, DialogZeile, Lektion, Stimme } from './typen.ts'
 
 export const LEKTIONEN: Lektion[] = [
-  lektion01, lektion02, lektion03, lektion04, lektion05, lektion06, lektion07, lektion08,
-]
-
-export const DEMNAECHST: LektionVorschau[] = [
-  { nr: 9, titel: 'Hobbys', kurz: 'Volleyball, Laufen, Klavier, Kochen.' },
-  { nr: 10, titel: 'Schule und Alltag', kurz: 'Was du den ganzen Tag machst.' },
-  { nr: 11, titel: 'Telefonieren', kurz: 'Ein Anruf bei Verwandten.' },
-  { nr: 12, titel: 'Feste', kurz: 'Nowruz, Yaldâ und Geburtstag.' },
+  lektion01, lektion02, lektion03, lektion04, lektion05, lektion06, lektion07, lektion08, lektion09, lektion10, lektion11, lektion12,
 ]
 
 export const ALLE_AUSDRUECKE: Ausdruck[] = LEKTIONEN.flatMap((l) => l.ausdruecke)
@@ -35,8 +33,26 @@ export function lektionVon(ausdruckId: string): Lektion | undefined {
   return LEKTIONEN.find((l) => l.ausdruecke.some((a) => a.id === ausdruckId))
 }
 
+/** Text zu einer Ton-ID, egal ob Ausdruck, Dialogzeile, Buchstabe oder Lesewort. */
+export function tonEintrag(id: string): { fa: string; um: string; de: string } | undefined {
+  return (
+    ausdruck(id) ??
+    LEKTIONEN.flatMap((l) => l.dialog.zeilen).find((z) => z.id === id) ??
+    SCHRIFT.flatMap((e) => [
+      ...e.woerter,
+      ...e.buchstaben.map((b) => ({ id: b.id, fa: b.zeichen, um: b.name, de: `Buchstabe, Laut ${b.laut}` })),
+    ]).find((x) => schriftTonId(x) === id)
+  )
+}
+
 /** Alles, was eine Tondatei braucht (für scripts/ton-erzeugen.ts und Tests). */
-export function alleTonEintraege(): { id: string; text: string; stimme: 'farid' | 'dilara' }[] {
+export function alleTonEintraege(): { id: string; text: string; stimme: Stimme }[] {
   const zeilen: (Ausdruck | DialogZeile)[] = LEKTIONEN.flatMap((l) => [...l.ausdruecke, ...l.dialog.zeilen])
-  return zeilen.map((z) => ({ id: z.id, text: z.tts ?? z.fa, stimme: 'stimme' in z ? z.stimme : 'farid' }))
+  return [
+    ...zeilen.map((z) => ({ id: z.id, text: z.tts ?? z.fa, stimme: 'stimme' in z ? z.stimme : ('farid' as const) })),
+    ...SCHRIFT.flatMap((e) => [
+      ...e.buchstaben.map((b) => ({ id: schriftTonId(b), text: b.tts, stimme: 'farid' as const })),
+      ...e.woerter.map((w) => ({ id: schriftTonId(w), text: w.tts ?? w.fa, stimme: 'farid' as const })),
+    ]),
+  ]
 }

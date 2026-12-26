@@ -18,7 +18,7 @@ export function QuizSchritt({ l, fertig }: SchrittProps) {
   const [gewaehlt, setGewaehlt] = useState<string | null>(null)
   const [fehler, setFehler] = useState(0)
   const a = reihe[i]
-  const optionen = useMemo(() => (a ? antworten(a, l.ausdruecke, ALLE_AUSDRUECKE) : []), [a, l.ausdruecke])
+  const optionen = useMemo(() => (a ? antworten(a, l.ausdruecke, ALLE_AUSDRUECKE) : []), [a, i, l.ausdruecke])
 
   useEffect(() => {
     if (a) spiele(a.id, e?.tempo ?? 1)
@@ -78,7 +78,7 @@ export function QuizSchritt({ l, fertig }: SchrittProps) {
                 : 'border-linie bg-flaeche opacity-50'
           return (
             <button
-              key={o.id}
+              key={`${i}-${o.id}`}
               type="button"
               onClick={() => waehle(o.id)}
               className={`min-h-14 rounded-2xl border-2 px-4 text-left font-bold transition-colors ${zustand}`}

@@ -20,6 +20,8 @@ export function useAufnahme(fertig: (blob: Blob, typ: string) => void) {
   const [fehler, setFehler] = useState('')
   const recorder = useRef<MediaRecorder | null>(null)
   const timer = useRef<number | undefined>(undefined)
+  const weg = useRef(false)
+  const startet = useRef(false)
   const fertigRef = useRef(fertig)
   useEffect(() => {
     fertigRef.current = fertig
@@ -31,9 +33,17 @@ export function useAufnahme(fertig: (blob: Blob, typ: string) => void) {
   }, [])
 
   const starte = useCallback(async () => {
+    if (startet.current || recorder.current?.state === 'recording') return
+    startet.current = true
     setFehler('')
+    // Die Aufnahme gehört zu dem Ausdruck, bei dem sie gestartet wurde, auch wenn man inzwischen weitertippt
+    const beiFertig = fertigRef.current
     try {
       const stream = await navigator.mediaDevices.getUserMedia({ audio: true })
+      if (weg.current) {
+        stream.getTracks().forEach((t) => t.stop())
+        return
+      }
       const typ = passenderTyp()
       const r = new MediaRecorder(stream, typ ? { mimeType: typ } : undefined)
       const teile: Blob[] = []
@@ -42,7 +52,7 @@ export function useAufnahme(fertig: (blob: Blob, typ: string) => void) {
         stream.getTracks().forEach((t) => t.stop())
         setStatus('bereit')
         const t = r.mimeType || typ || 'audio/mp4'
-        if (teile.length) fertigRef.current(new Blob(teile, { type: t }), t)
+        if (teile.length) beiFertig(new Blob(teile, { type: t }), t)
       }
       recorder.current = r
       r.start()
@@ -55,10 +65,18 @@ export function useAufnahme(fertig: (blob: Blob, typ: string) => void) {
           ? 'Das Mikrofon ist nicht erlaubt. Auf dem iPhone: Einstellungen → Safari → Mikrofon → Erlauben.'
           : 'Das Mikrofon lässt sich gerade nicht nutzen.',
       )
+    } finally {
+      startet.current = false
     }
   }, [stoppe])
 
-  useEffect(() => stoppe, [stoppe])
+  useEffect(() => {
+    weg.current = false
+    return () => {
+      weg.current = true
+      stoppe()
+    }
+  }, [stoppe])
 
   return { status, fehler, starte, stoppe }
 }

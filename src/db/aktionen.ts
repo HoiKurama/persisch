@@ -1,6 +1,6 @@
 // Alles, was Daten verändert, an einem Ort (damit die Seiten schlank bleiben).
 
-import { ausdruck, lektion, LEKTIONEN } from '../inhalt'
+import { lektion, LEKTIONEN, tonEintrag } from '../inhalt'
 import { toISO } from '../logic/datum'
 import { bewerte, neueKarten, type Bewertung, type Karte } from '../logic/leitner'
 import { db, SCHRITTE, standardEinstellungen, type Einstellungen, type GoftoguDB, type Meldung, type Schritt } from './db'
@@ -40,6 +40,11 @@ export async function karteBewerten(k: Karte, b: Bewertung, tag = heute(), d: Go
   return neu
 }
 
+/** Merkt sich eine geschaffte Einheit im Schrift-Kurs (das erste Datum bleibt). */
+export async function schriftErledigt(id: string, tag = heute(), d: GoftoguDB = db) {
+  if (!(await d.schrift.get(id))) await d.schrift.put({ id, fertigAm: tag })
+}
+
 /** Zählt Lernzeit für heute hoch. */
 export async function lernzeitDazu(sekunden: number, tag = heute(), d: GoftoguDB = db) {
   await d.transaction('rw', d.tage, async () => {
@@ -63,8 +68,7 @@ export function meldungenAlsText(meldungen: Meldung[]): string {
   const art = { aussprache: 'Klingt falsch', uebersetzung: 'Übersetzung stimmt nicht', anderes: 'Anderes' }
   return meldungen
     .map((m) => {
-      const a = ausdruck(m.eintragId)
-      const z = a ?? LEKTIONEN.flatMap((l) => l.dialog.zeilen).find((x) => x.id === m.eintragId)
+      const z = tonEintrag(m.eintragId)
       const was = z ? `${z.um} – ${z.fa} – „${z.de}“` : m.eintragId
       return `- [${m.eintragId}] ${art[m.art]}: ${was}${m.notiz ? `\n  Notiz: ${m.notiz}` : ''}`
     })

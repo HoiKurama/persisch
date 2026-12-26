@@ -73,3 +73,9 @@ export const IconFlagge = () => (
     <path d="M5 21V4M5 4h11l-2 4 2 4H5" />
   </Icon>
 )
+export const IconSuche = () => (
+  <Icon>
+    <circle cx="11" cy="11" r="7" />
+    <path d="m20 20-4-4" />
+  </Icon>
+)

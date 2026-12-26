@@ -16,7 +16,7 @@ Alltagssprache, Fachbegriffe kurz erklären.
 - Umschrift-Regeln in `src/config/umschrift.ts` (â, kh, gh, sh, ch, zh, ’). Einheitlich halten.
 - Ältere Verwandte werden mit shomâ angesprochen, Gleichaltrige mit to.
 - Figuren in den Dialogen: Sâm (Lernender aus Deutschland, 17), Tante (khâle), Cousine Minâ. Sâm spricht mit Farid,
-  weibliche Figuren mit Dilara.
+  weibliche Figuren (auch Oma in Lektion 11) mit Dilara.
 - Rollen im Rollenspiel aus Sicht des Lernenden schreiben („meine Tante, die mich …“), ohne „ich“;
   die App macht daraus „deine Tante, die dich …“ (`rolleFuerDich`).
 - Inhalte schreibt Claude. Gemeldete Fehler kommen als kopierter Text aus der App (Mehr → Gemeldete Fehler).
@@ -30,6 +30,10 @@ Vite 8, React 19, TypeScript 7, Tailwind 4, Dexie 4 (IndexedDB), react-router 8 
   (Stimmen `fa-IR-FaridNeural`, `fa-IR-DilaraNeural`, vom Nutzer gewählt) und `afconvert`. edge-tts liegt per
   `pip --user` in `~/Library/Python/3.9/bin`. Weicht die Aussprache ab, Feld `tts` mit Vokalzeichen setzen.
   Der Test `inhalt.test.ts` meldet fehlende Tondateien.
+- **Abspielen** (`src/ton/ton.ts`): genau ein `<audio>`-Element, Dateien werden erst ganz geholt und dann gespielt.
+  Beides ist wegen Safari auf dem iPhone nötig, nicht „vereinfachen“. `spiele()` liefert false, wenn abgebrochen wurde.
+- **Schrift-Kurs:** Lesewörter dürfen nur Buchstaben enthalten, die schon dran waren (Test prüft das). Fortschritt in
+  der Tabelle `schrift`, Tondateien `s-<id>`.
 - Lernlogik als reine Funktionen mit Tests in `src/logic/` (Leitner-Kasten, Sitzung nach Tagesziel, Serie, Quiz,
   Rollenspiel-Text). Datenänderungen in `src/db/aktionen.ts`.
 - Datenbank-Schema `src/db/db.ts`: bei Änderungen neue `version()` anlegen, nie die alte ändern.
@@ -49,5 +53,6 @@ Veröffentlichen mit `npm run veroeffentlichen` (Zweig gh-pages).
    Nachsprechen mit Aufnahme, Rollenspiel-Text für ChatGPT), Wiederholen (Leitner, zwei Richtungen),
    Tagesziel 5/15/30 Min., Serie, Meldungen, Backup, offline.
 2. ✅ v0.2.0 (2026-12-10): Lektion 5–8 (Essen, Zahlen/Uhrzeit, Fragen, Familie und Gefühle).
-   Offen: Lektion 9–12 (Liste in `DEMNAECHST` in `src/inhalt/index.ts`).
-3. Schrift-Modul: Alphabet und Buchstabenformen.
+3. ✅ v1.0.0 (2026-12-26): Lektion 9–12 (Hobbys, Schule, Telefonieren, Feste), Schrift-Kurs (32 Buchstaben, 8 Einheiten,
+   `src/inhalt/schrift.ts`), Nachschlagen, Dialog mit verteilten Rollen vor dem Rollenspiel. Tonfehler behoben.
+   Damit ist der geplante Umfang fertig. Weiteres nur nach Meldungen oder Wünschen des Nutzers.

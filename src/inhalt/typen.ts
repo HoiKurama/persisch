@@ -51,10 +51,3 @@ export interface Lektion {
   grammatik: { titel: string; text: string }[]
   rollenspiel: Rollenspiel
 }
-
-/** Lektionen, die noch nicht geschrieben sind, erscheinen nur als Vorschau. */
-export interface LektionVorschau {
-  nr: number
-  titel: string
-  kurz: string
-}

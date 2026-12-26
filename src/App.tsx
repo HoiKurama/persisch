@@ -1,12 +1,15 @@
 import { useLiveQuery } from 'dexie-react-hooks'
 import { useEffect } from 'react'
 import { HashRouter, Navigate, Route, Routes, useLocation } from 'react-router'
-import { heute } from './db/aktionen'
 import { db, standardEinstellungen, type Einstellungen } from './db/db'
+import { useHeute } from './db/hooks'
 import { HeuteSeite } from './features/HeuteSeite'
 import { LektionenSeite } from './features/LektionenSeite'
 import { LektionSeite } from './features/LektionSeite'
 import { MehrSeite } from './features/MehrSeite'
+import { NachschlagenSeite } from './features/NachschlagenSeite'
+import { SchriftEinheitSeite, SchriftUebenSeite } from './features/schrift/SchriftEinheitSeite'
+import { SchriftSeite } from './features/schrift/SchriftSeite'
 import { SchrittSeite } from './features/schritte/SchrittSeite'
 import { WiederholenSeite } from './features/WiederholenSeite'
 import { Willkommen } from './features/Willkommen'
@@ -30,9 +33,10 @@ function useDarstellung(theme: Einstellungen['theme'] | undefined) {
 
 function Rahmen({ e }: { e: Einstellungen }) {
   const ort = useLocation()
-  const faellig = useLiveQuery(() => db.karten.where('faellig').belowOrEqual(heute()).count(), [], 0)
+  const tag = useHeute()
+  const faellig = useLiveQuery(() => db.karten.where('faellig').belowOrEqual(tag).count(), [tag], 0)
   if (!e.eingerichtet) return <Willkommen />
-  const imSchritt = /^\/lektion\/[^/]+\/./.test(ort.pathname)
+  const imSchritt = /^\/(lektion\/[^/]+|schrift)\/./.test(ort.pathname)
   return (
     <>
       <Routes>
@@ -40,6 +44,10 @@ function Rahmen({ e }: { e: Einstellungen }) {
         <Route path="/lektionen" element={<LektionenSeite />} />
         <Route path="/lektion/:id" element={<LektionSeite />} />
         <Route path="/lektion/:id/:schritt" element={<SchrittSeite />} />
+        <Route path="/schrift" element={<SchriftSeite />} />
+        <Route path="/schrift/ueben" element={<SchriftUebenSeite />} />
+        <Route path="/schrift/:id" element={<SchriftEinheitSeite />} />
+        <Route path="/nachschlagen" element={<NachschlagenSeite />} />
         <Route path="/wiederholen" element={<WiederholenSeite />} />
         <Route path="/mehr" element={<MehrSeite />} />
         <Route path="*" element={<Navigate to="/heute" replace />} />
@@ -57,6 +65,12 @@ export default function App() {
   useEffect(() => {
     if (e === null) db.einstellungen.put(standardEinstellungen())
   }, [e])
+
+  // Bittet den Browser, den Lernstand nicht von sich aus zu löschen, wenn der Speicher knapp wird
+  const eingerichtet = e?.eingerichtet
+  useEffect(() => {
+    if (eingerichtet) void navigator.storage?.persist?.().catch(() => false)
+  }, [eingerichtet])
 
   if (!e) return null
   return (

@@ -2,16 +2,36 @@ import { useLiveQuery } from 'dexie-react-hooks'
 import { Link } from 'react-router'
 import { naechsteLektionId } from '../db/aktionen'
 import { db, SCHRITTE } from '../db/db'
-import { DEMNAECHST, LEKTIONEN } from '../inhalt'
-import { Abschnitt, Seite } from '../ui/bausteine'
-import { IconHaken } from '../ui/Icons'
+import { LEKTIONEN } from '../inhalt'
+import { SCHRIFT } from '../inhalt/schrift'
+import { Seite } from '../ui/bausteine'
+import { IconHaken, IconSuche } from '../ui/Icons'
 
 export function LektionenSeite() {
   const staende = useLiveQuery(() => db.lektionen.toArray(), [], [])
+  const schrift = useLiveQuery(() => db.schrift.count(), [], 0)
   const naechste = naechsteLektionId(staende)
   return (
     <Seite titel="Lektionen" unter="Am besten der Reihe nach. Jede Lektion hat sechs kurze Schritte.">
-      <ol className="mb-8 grid gap-3">
+      <div className="mb-6 grid grid-cols-2 gap-3">
+        <Link to="/schrift" className="flex flex-col rounded-3xl bg-firuze-zart p-4 hover:brightness-95">
+          <span lang="fa" aria-hidden="true" className="fa text-left text-[26px] leading-[1.5]! text-firuze">
+            الفبا
+          </span>
+          <span className="font-bold">Schrift lesen</span>
+          <span className="text-[15px] text-tinte-2">
+            {schrift === 0 ? 'Das Alphabet lernen' : `${schrift} von ${SCHRIFT.length} Einheiten`}
+          </span>
+        </Link>
+        <Link to="/nachschlagen" className="flex flex-col rounded-3xl bg-firuze-zart p-4 hover:brightness-95">
+          <span className="flex h-[39px] items-center text-firuze">
+            <IconSuche />
+          </span>
+          <span className="font-bold">Nachschlagen</span>
+          <span className="text-[15px] text-tinte-2">Alle Ausdrücke durchsuchen</span>
+        </Link>
+      </div>
+      <ol className="grid gap-3">
         {LEKTIONEN.map((l) => {
           const s = staende.find((x) => x.id === l.id)
           const anzahl = s?.erledigt.length ?? 0
@@ -45,19 +65,6 @@ export function LektionenSeite() {
           )
         })}
       </ol>
-
-      <Abschnitt titel="Kommt bald">
-        <ol className="grid gap-1">
-          {DEMNAECHST.map((l) => (
-            <li key={l.nr} className="flex items-baseline gap-3 px-1 py-1.5 text-tinte-2">
-              <span className="w-6 text-right font-bold">{l.nr}</span>
-              <span>
-                <span className="font-bold">{l.titel}</span> – {l.kurz}
-              </span>
-            </li>
-          ))}
-        </ol>
-      </Abschnitt>
     </Seite>
   )
 }

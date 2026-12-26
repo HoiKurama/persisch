@@ -1,4 +1,4 @@
-import { useRef, useState } from 'react'
+import { useEffect, useRef, useState } from 'react'
 import { useEinstellungen } from '../../db/hooks'
 import { pause, spiele, stoppe, useLaeuft } from '../../ton/ton'
 import { Persisch } from '../../ui/AusdruckAnzeige'
@@ -12,22 +12,25 @@ export function DialogSchritt({ l, fertig }: SchrittProps) {
   const laeuft = useLaeuft()
   const [deutsch, setDeutsch] = useState(false)
   const [allesLaeuft, setAllesLaeuft] = useState(false)
-  const abbruch = useRef(false)
+  // Jeder Durchlauf hat eine Nummer. Ändert sie sich, hört der alte Durchlauf auf.
+  const lauf = useRef(0)
+  useEffect(() => () => void lauf.current++, [])
 
   async function allesAbspielen() {
+    const nr = ++lauf.current
     if (allesLaeuft) {
-      abbruch.current = true
       stoppe()
+      setAllesLaeuft(false)
       return
     }
-    abbruch.current = false
     setAllesLaeuft(true)
     for (const z of l.dialog.zeilen) {
-      await spiele(z.id, e?.tempo ?? 1)
-      if (abbruch.current) break
+      // false: angehalten oder ein einzelner Satz angetippt
+      if (!(await spiele(z.id, e?.tempo ?? 1))) break
       await pause(500)
+      if (lauf.current !== nr) return
     }
-    setAllesLaeuft(false)
+    if (lauf.current === nr) setAllesLaeuft(false)
   }
 
   return (

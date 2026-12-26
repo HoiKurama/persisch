@@ -1,7 +1,7 @@
 import 'fake-indexeddb/auto'
 import { beforeEach, describe, expect, it } from 'vitest'
 import { GoftoguDB } from './db'
-import { kartenAnlegen, karteBewerten, lernzeitDazu, meldungenAlsText, melden, naechsteLektionId, schrittErledigt } from './aktionen'
+import { kartenAnlegen, karteBewerten, lernzeitDazu, meldungenAlsText, melden, naechsteLektionId, schriftErledigt, schrittErledigt } from './aktionen'
 import { BackupFehler, exportiere, pruefeBackup, spieleEin } from './backup'
 import { LEKTIONEN } from '../inhalt'
 
@@ -55,6 +55,17 @@ describe('Lernzeit und Meldungen', () => {
 })
 
 describe('Backup', () => {
+  it('nimmt den Schrift-Kurs mit und liest auch alte Backups ohne ihn ein', async () => {
+    await schriftErledigt('s1', TAG, d)
+    await schriftErledigt('s1', '2027-01-01', d)
+    const b = pruefeBackup(JSON.parse(JSON.stringify(await exportiere(d))))
+    const neu = new GoftoguDB(`test-schrift-${n}`)
+    await spieleEin(neu, b)
+    expect(await neu.schrift.toArray()).toEqual([{ id: 's1', fertigAm: TAG }])
+    await spieleEin(neu, pruefeBackup({ app: 'goftogu', version: 1, daten: { lektionen: [{ id: 'l01', erledigt: [] }] } }))
+    expect(await neu.lektionen.count()).toBe(1)
+  })
+
   it('exportieren und in eine leere Datenbank einlesen', async () => {
     await schrittErledigt('l01', 'woerter', TAG, d)
     await lernzeitDazu(120, TAG, d)
