@@ -3094,5 +3094,1017 @@
   "q24-1a": {
     "text": "نه، ببخشید. یه بار دیگه بگین، لطفاً.",
     "stimme": "farid"
+  },
+  "l25-hagh": {
+    "text": "حق با شماست.",
+    "stimme": "farid"
+  },
+  "l25-yadamraft": {
+    "text": "یادم رفت.",
+    "stimme": "farid"
+  },
+  "l25-taghsir": {
+    "text": "تقصیر من بود.",
+    "stimme": "farid"
+  },
+  "l25-mazerat": {
+    "text": "معذرت می‌خوام.",
+    "stimme": "farid"
+  },
+  "l25-azdastam": {
+    "text": "از دستم ناراحتی؟",
+    "stimme": "farid"
+  },
+  "l25-eyb": {
+    "text": "عیب نداره.",
+    "stimme": "farid"
+  },
+  "l25-manzuri": {
+    "text": "منظوری نداشتم.",
+    "stimme": "farid"
+  },
+  "l25-tekrar": {
+    "text": "دیگه تکرار نمی‌شه.",
+    "stimme": "farid"
+  },
+  "l25-ashti": {
+    "text": "آشتی؟",
+    "stimme": "farid"
+  },
+  "l25-montazer": {
+    "text": "منتظرت بودم.",
+    "stimme": "farid"
+  },
+  "d25-1": {
+    "text": "چرا دیروز نیومدی؟ خیلی منتظرت بودم.",
+    "stimme": "dilara"
+  },
+  "d25-2": {
+    "text": "ببخشید، کاملاً یادم رفت!",
+    "stimme": "farid"
+  },
+  "d25-3": {
+    "text": "حداقل یه زنگ می‌زدی!",
+    "stimme": "dilara"
+  },
+  "d25-4": {
+    "text": "حق با توئه. تقصیر من بود.",
+    "stimme": "farid"
+  },
+  "d25-5": {
+    "text": "خیلی ناراحت شدم.",
+    "stimme": "dilara"
+  },
+  "l26-shanbe": {
+    "text": "شنبه، یکشنبه، دوشنبه",
+    "stimme": "farid"
+  },
+  "d25-7": {
+    "text": "باشه، آشتی! ولی باید بستنی بخری.",
+    "stimme": "dilara"
+  },
+  "l26-jome": {
+    "text": "سه‌شنبه، چهارشنبه، پنجشنبه، جمعه",
+    "stimme": "farid"
+  },
+  "d25-6": {
+    "text": "می‌دونم. دیگه تکرار نمی‌شه. آشتی؟",
+    "stimme": "farid"
+  },
+  "l26-vaghtdari": {
+    "text": "جمعه وقت داری؟",
+    "stimme": "farid"
+  },
+  "l26-vaghtnadaram": {
+    "text": "وقت ندارم.",
+    "stimme": "farid"
+  },
+  "l26-chetore": {
+    "text": "شنبه چطوره؟",
+    "stimme": "farid"
+  },
+  "l26-pishumad": {
+    "text": "کاری پیش اومد.",
+    "stimme": "farid"
+  },
+  "l26-biaram": {
+    "text": "چیزی بیارم؟",
+    "stimme": "farid"
+  },
+  "l26-dir": {
+    "text": "یه کم دیر می‌رسم.",
+    "stimme": "farid"
+  },
+  "l26-ruzedige": {
+    "text": "یه روز دیگه",
+    "stimme": "farid"
+  },
+  "l26-montazeretunam": {
+    "text": "منتظرتونم.",
+    "stimme": "farid"
+  },
+  "d26-1": {
+    "text": "سام جون، جمعه شام بیا خونه‌ی ما!",
+    "stimme": "dilara"
+  },
+  "d26-3": {
+    "text": "پس شنبه چطوره؟",
+    "stimme": "dilara"
+  },
+  "d26-5": {
+    "text": "هر وقت دوست داری. هفت خوبه؟",
+    "stimme": "dilara"
+  },
+  "d26-2": {
+    "text": "خیلی ممنون خاله، ولی جمعه وقت ندارم. تمرین دارم.",
+    "stimme": "farid"
+  },
+  "d26-4": {
+    "text": "شنبه عالیه! ساعت چند بیام؟",
+    "stimme": "farid"
+  },
+  "l27-bepusham": {
+    "text": "چی بپوشم؟",
+    "stimme": "farid"
+  },
+  "d26-6": {
+    "text": "آره. چیزی بیارم؟",
+    "stimme": "farid"
+  },
+  "d26-7": {
+    "text": "نه عزیزم، فقط خودت بیا!",
+    "stimme": "dilara"
+  },
+  "l27-behetmiad": {
+    "text": "خیلی بهت میاد!",
+    "stimme": "farid"
+  },
+  "l27-bozorge": {
+    "text": "برام بزرگه.",
+    "stimme": "farid"
+  },
+  "l27-tange": {
+    "text": "یه کم تنگه.",
+    "stimme": "farid"
+  },
+  "l27-pirhan": {
+    "text": "پیرهن، شلوار، کفش",
+    "stimme": "farid"
+  },
+  "l27-emtehan": {
+    "text": "می‌تونم امتحانش کنم؟",
+    "stimme": "farid"
+  },
+  "l27-kapshen": {
+    "text": "کاپشنت رو بپوش، سرده!",
+    "stimme": "farid"
+  },
+  "l27-taze": {
+    "text": "تازه خریدمش.",
+    "stimme": "farid"
+  },
+  "l27-mobarake": {
+    "text": "مبارکه!",
+    "stimme": "farid"
+  },
+  "l27-darbiaram": {
+    "text": "کفشام رو در بیارم؟",
+    "stimme": "farid"
+  },
+  "d27-1": {
+    "text": "مینا، برای مهمونی چی بپوشم؟",
+    "stimme": "farid"
+  },
+  "d27-2": {
+    "text": "این پیرهن آبی رو بپوش. خیلی بهت میاد!",
+    "stimme": "dilara"
+  },
+  "d27-4": {
+    "text": "نه، اندازه‌ته.",
+    "stimme": "dilara"
+  },
+  "d27-3": {
+    "text": "یه کم تنگ نیست؟",
+    "stimme": "farid"
+  },
+  "d27-5": {
+    "text": "شلوارم چی؟ اینو بپوشم یا اون سیاهه رو؟",
+    "stimme": "farid"
+  },
+  "l28-menu": {
+    "text": "مِنو رو می‌شه ببینم؟",
+    "stimme": "farid"
+  },
+  "d27-6": {
+    "text": "سیاهه رو. کفشاتم تمیز کن!",
+    "stimme": "dilara"
+  },
+  "l28-kabab": {
+    "text": "من کباب می‌خورم.",
+    "stimme": "farid"
+  },
+  "d27-7": {
+    "text": "چشم! دیگه چی؟",
+    "stimme": "farid"
+  },
+  "l28-hamintor": {
+    "text": "منم همین‌طور.",
+    "stimme": "farid"
+  },
+  "l28-pishnahad": {
+    "text": "چی پیشنهاد می‌کنین؟",
+    "stimme": "farid"
+  },
+  "l28-gusht": {
+    "text": "بدون گوشت چی دارین؟",
+    "stimme": "farid"
+  },
+  "l28-tonde": {
+    "text": "تنده؟",
+    "stimme": "farid"
+  },
+  "l28-harfnadare": {
+    "text": "غذاش حرف نداره!",
+    "stimme": "farid"
+  },
+  "l28-surathesab": {
+    "text": "صورت‌حساب، لطفاً.",
+    "stimme": "farid"
+  },
+  "l28-mehmuneman": {
+    "text": "امروز مهمون من!",
+    "stimme": "farid"
+  },
+  "l28-nobat": {
+    "text": "نوبت منه.",
+    "stimme": "farid"
+  },
+  "d28-1": {
+    "text": "بفرمایید، چی میل دارین؟",
+    "stimme": "dilara"
+  },
+  "d28-2": {
+    "text": "سام، تو چی می‌خوری؟",
+    "stimme": "dilara"
+  },
+  "d28-3": {
+    "text": "من چلوکباب می‌خورم، با دوغ.",
+    "stimme": "farid"
+  },
+  "d28-5": {
+    "text": "خاله، امروز مهمون من!",
+    "stimme": "farid"
+  },
+  "d28-6": {
+    "text": "نه بابا، این حرفا چیه!",
+    "stimme": "dilara"
+  },
+  "d28-4": {
+    "text": "منم همین‌طور. دو تا چلوکباب، لطفاً.",
+    "stimme": "dilara"
+  },
+  "l29-govahiname": {
+    "text": "دارم گواهینامه می‌گیرم.",
+    "stimme": "farid"
+  },
+  "d28-7": {
+    "text": "خواهش می‌کنم! این دفعه نوبت منه.",
+    "stimme": "farid"
+  },
+  "l29-ranandegi": {
+    "text": "بلدی رانندگی کنی؟",
+    "stimme": "farid"
+  },
+  "l29-kamarband": {
+    "text": "کمربندت رو ببند!",
+    "stimme": "farid"
+  },
+  "l29-taksi": {
+    "text": "با تاکسی می‌ریم.",
+    "stimme": "farid"
+  },
+  "l29-sholugh": {
+    "text": "خیلی شلوغه.",
+    "stimme": "farid"
+  },
+  "l29-piade": {
+    "text": "همین‌جا پیاده می‌شم.",
+    "stimme": "farid"
+  },
+  "l29-cheghadr": {
+    "text": "چقدر می‌شه؟",
+    "stimme": "farid"
+  },
+  "l29-miresuni": {
+    "text": "منو می‌رسونی؟",
+    "stimme": "farid"
+  },
+  "l29-yavash": {
+    "text": "یواش برو!",
+    "stimme": "farid"
+  },
+  "l29-turaham": {
+    "text": "تو راهم.",
+    "stimme": "farid"
+  },
+  "d29-1": {
+    "text": "سام، تو آلمان رانندگی می‌کنی؟",
+    "stimme": "dilara"
+  },
+  "d29-2": {
+    "text": "هنوز نه. دارم گواهینامه می‌گیرم.",
+    "stimme": "farid"
+  },
+  "d29-3": {
+    "text": "آفرین! سخته؟",
+    "stimme": "dilara"
+  },
+  "d29-4": {
+    "text": "نه زیاد. ولی اینجا خیلی شلوغه!",
+    "stimme": "farid"
+  },
+  "d29-5": {
+    "text": "عادت می‌کنی! کمربندت رو بستی؟",
+    "stimme": "dilara"
+  },
+  "d29-6": {
+    "text": "آره. خاله، یواش! چراغ قرمزه!",
+    "stimme": "farid"
+  },
+  "l30-komak": {
+    "text": "کمک نمی‌خواین؟",
+    "stimme": "farid"
+  },
+  "l30-sofre": {
+    "text": "سفره رو بنداز.",
+    "stimme": "farid"
+  },
+  "l30-zarfa": {
+    "text": "ظرفا رو من می‌شورم.",
+    "stimme": "farid"
+  },
+  "d29-7": {
+    "text": "دیدم، دیدم! نترس!",
+    "stimme": "dilara"
+  },
+  "l30-bezaram": {
+    "text": "اینو کجا بذارم؟",
+    "stimme": "farid"
+  },
+  "l30-otagham": {
+    "text": "اتاقم رو جمع می‌کنم.",
+    "stimme": "farid"
+  },
+  "l30-yakhchal": {
+    "text": "از یخچال بیار.",
+    "stimme": "farid"
+  },
+  "l30-dar": {
+    "text": "در رو ببند.",
+    "stimme": "farid"
+  },
+  "l30-tamum": {
+    "text": "تموم شد!",
+    "stimme": "farid"
+  },
+  "l30-khastenabashin": {
+    "text": "خسته نباشین!",
+    "stimme": "farid"
+  },
+  "l30-cheragh": {
+    "text": "چراغ رو خاموش کن.",
+    "stimme": "farid"
+  },
+  "d30-2": {
+    "text": "نه عزیزم، تو مهمونی، بشین!",
+    "stimme": "dilara"
+  },
+  "d30-3": {
+    "text": "نه، می‌خوام کمک کنم. ظرفا رو بشورم؟",
+    "stimme": "farid"
+  },
+  "d30-4": {
+    "text": "خب، پس سفره رو بنداز.",
+    "stimme": "dilara"
+  },
+  "d30-1": {
+    "text": "مامان‌بزرگ، کمک نمی‌خواین؟",
+    "stimme": "farid"
+  },
+  "d30-5": {
+    "text": "باشه. قاشقا کجان؟",
+    "stimme": "farid"
+  },
+  "d30-6": {
+    "text": "تو آشپزخونه، روی میز. لیوانا رو هم بیار.",
+    "stimme": "dilara"
+  },
+  "d30-7": {
+    "text": "تموم شد! دیگه چی کار کنم؟",
+    "stimme": "farid"
+  },
+  "l31-esteres": {
+    "text": "استرس دارم.",
+    "stimme": "farid"
+  },
+  "l31-mitarsam": {
+    "text": "می‌ترسم.",
+    "stimme": "farid"
+  },
+  "l31-asabani": {
+    "text": "عصبانی‌ام.",
+    "stimme": "farid"
+  },
+  "l31-khialam": {
+    "text": "خیالم راحت شد.",
+    "stimme": "farid"
+  },
+  "l31-hosele": {
+    "text": "حوصله‌م سر رفته.",
+    "stimme": "farid"
+  },
+  "l31-eftekhar": {
+    "text": "بهت افتخار می‌کنم.",
+    "stimme": "farid"
+  },
+  "l31-khejalat": {
+    "text": "خجالت می‌کشم.",
+    "stimme": "farid"
+  },
+  "l31-ghabul": {
+    "text": "قبول شدم!",
+    "stimme": "farid"
+  },
+  "l31-taajob": {
+    "text": "تعجب کردم.",
+    "stimme": "farid"
+  },
+  "l31-mituni": {
+    "text": "تو می‌تونی!",
+    "stimme": "farid"
+  },
+  "d31-3": {
+    "text": "نترس، قبول می‌شی!",
+    "stimme": "dilara"
+  },
+  "d31-1": {
+    "text": "چرا ساکتی؟",
+    "stimme": "dilara"
+  },
+  "d31-4": {
+    "text": "آخه دفعه‌ی پیش رد شدم.",
+    "stimme": "farid"
+  },
+  "d31-2": {
+    "text": "یه کم استرس دارم. فردا امتحان دارم.",
+    "stimme": "farid"
+  },
+  "d31-5": {
+    "text": "خب که چی؟ من سه بار رد شدم!",
+    "stimme": "dilara"
+  },
+  "d31-6": {
+    "text": "جدی؟ خیالم راحت شد!",
+    "stimme": "farid"
+  },
+  "l32-befrest": {
+    "text": "برام بفرست.",
+    "stimme": "farid"
+  },
+  "d31-7": {
+    "text": "من بهت افتخار می‌کنم. تو می‌تونی!",
+    "stimme": "dilara"
+  },
+  "l32-payam": {
+    "text": "بهت پیام دادم.",
+    "stimme": "farid"
+  },
+  "l32-vayfay": {
+    "text": "رمز وای‌فای چیه؟",
+    "stimme": "farid"
+  },
+  "l32-sharzh": {
+    "text": "شارژ ندارم.",
+    "stimme": "farid"
+  },
+  "l32-aks": {
+    "text": "یه عکس بگیریم!",
+    "stimme": "farid"
+  },
+  "l32-internet": {
+    "text": "اینترنت قطعه.",
+    "stimme": "farid"
+  },
+  "l32-javab": {
+    "text": "چرا جواب نمی‌دی؟",
+    "stimme": "farid"
+  },
+  "l32-shomare": {
+    "text": "شماره‌ت رو بده.",
+    "stimme": "farid"
+  },
+  "l32-alandidam": {
+    "text": "الان دیدم.",
+    "stimme": "farid"
+  },
+  "l32-kharab": {
+    "text": "گوشیم خراب شده.",
+    "stimme": "farid"
+  },
+  "d32-2": {
+    "text": "بدین ببینم. شارژ نداره، مامان‌بزرگ!",
+    "stimme": "farid"
+  },
+  "d32-1": {
+    "text": "سام جون، گوشیم خراب شده!",
+    "stimme": "dilara"
+  },
+  "d32-3": {
+    "text": "آهان! حالا این عکسا رو چطوری بفرستم؟",
+    "stimme": "dilara"
+  },
+  "d32-5": {
+    "text": "فرستادم! رسید؟",
+    "stimme": "dilara"
+  },
+  "d32-7": {
+    "text": "قربونت برم! خیلی باهوشی!",
+    "stimme": "dilara"
+  },
+  "d32-4": {
+    "text": "اینجا رو بزنین، بعد اسم من رو.",
+    "stimme": "farid"
+  },
+  "d32-6": {
+    "text": "آره، رسید. چه عکس قشنگی!",
+    "stimme": "farid"
+  },
+  "l33-kimikhune": {
+    "text": "کی می‌خونه؟",
+    "stimme": "farid"
+  },
+  "l33-darbare": {
+    "text": "درباره‌ی چیه؟",
+    "stimme": "farid"
+  },
+  "l33-shenidi": {
+    "text": "این آهنگ رو شنیدی؟",
+    "stimme": "farid"
+  },
+  "l33-khosham": {
+    "text": "از این خوشم میاد.",
+    "stimme": "farid"
+  },
+  "l33-asheghesham": {
+    "text": "عاشقشم!",
+    "stimme": "farid"
+  },
+  "l33-film": {
+    "text": "بیا فیلم ببینیم.",
+    "stimme": "farid"
+  },
+  "l33-zirnevis": {
+    "text": "زیرنویس داره؟",
+    "stimme": "farid"
+  },
+  "l33-ziadkon": {
+    "text": "صداش رو زیاد کن!",
+    "stimme": "farid"
+  },
+  "d33-1": {
+    "text": "این آهنگ رو شنیدی؟",
+    "stimme": "dilara"
+  },
+  "d33-2": {
+    "text": "نه، کی می‌خونه؟",
+    "stimme": "farid"
+  },
+  "l33-raghsbalad": {
+    "text": "بلد نیستم برقصم.",
+    "stimme": "farid"
+  },
+  "l33-beraghsim": {
+    "text": "بیا برقصیم!",
+    "stimme": "farid"
+  },
+  "d33-5": {
+    "text": "درباره‌ی عشق، مثل همیشه!",
+    "stimme": "dilara"
+  },
+  "d33-6": {
+    "text": "متنش رو برام می‌فرستی؟",
+    "stimme": "farid"
+  },
+  "d33-4": {
+    "text": "صداش خیلی قشنگه. درباره‌ی چیه؟",
+    "stimme": "farid"
+  },
+  "d33-3": {
+    "text": "یه خواننده‌ی قدیمی. مامانم عاشقشه.",
+    "stimme": "dilara"
+  },
+  "l34-motaasefam": {
+    "text": "خیلی متأسفم.",
+    "stimme": "farid"
+  },
+  "l34-tasliyat": {
+    "text": "تسلیت می‌گم.",
+    "stimme": "farid"
+  },
+  "d33-7": {
+    "text": "حتماً! پاشو، حالا برقصیم!",
+    "stimme": "dilara"
+  },
+  "l34-ghameakhar": {
+    "text": "غم آخرتون باشه.",
+    "stimme": "farid"
+  },
+  "l34-rahmat": {
+    "text": "خدا رحمتش کنه.",
+    "stimme": "farid"
+  },
+  "l34-fot": {
+    "text": "فوت کرده.",
+    "stimme": "farid"
+  },
+  "l34-barash": {
+    "text": "دلم براش تنگ شده.",
+    "stimme": "farid"
+  },
+  "l34-gerye": {
+    "text": "گریه نکن.",
+    "stimme": "farid"
+  },
+  "l34-kari": {
+    "text": "کاری از دستم برمیاد؟",
+    "stimme": "farid"
+  },
+  "l34-pishetunam": {
+    "text": "من پیشتونم.",
+    "stimme": "farid"
+  },
+  "l34-dorostmishe": {
+    "text": "درست می‌شه.",
+    "stimme": "farid"
+  },
+  "d34-3": {
+    "text": "تسلیت می‌گم.",
+    "stimme": "farid"
+  },
+  "d34-2": {
+    "text": "مرسی عزیزم. پنجاه سال دوست بودیم.",
+    "stimme": "dilara"
+  },
+  "d34-4": {
+    "text": "خیلی مهربون بود. دلم براش تنگ می‌شه.",
+    "stimme": "dilara"
+  },
+  "d34-1": {
+    "text": "مامان‌بزرگ، شنیدم دوستتون فوت کرده. خیلی متأسفم.",
+    "stimme": "farid"
+  },
+  "d34-5": {
+    "text": "می‌خواین ازش تعریف کنین؟",
+    "stimme": "farid"
+  },
+  "d34-7": {
+    "text": "خدا رحمتش کنه.",
+    "stimme": "farid"
+  },
+  "l35-betunam": {
+    "text": "اگه بتونم، میام.",
+    "stimme": "farid"
+  },
+  "d34-6": {
+    "text": "آره، بشین پیشم. با هم می‌رفتیم مدرسه.",
+    "stimme": "dilara"
+  },
+  "l35-kashinja": {
+    "text": "کاش اینجا بودی!",
+    "stimme": "farid"
+  },
+  "l35-jayeto": {
+    "text": "اگه جای تو بودم…",
+    "stimme": "farid"
+  },
+  "l35-arezu": {
+    "text": "آرزومه.",
+    "stimme": "farid"
+  },
+  "l35-kashbiam": {
+    "text": "کاش می‌تونستم بیام.",
+    "stimme": "farid"
+  },
+  "l35-ghol": {
+    "text": "قول می‌دم.",
+    "stimme": "farid"
+  },
+  "l35-delammikhad": {
+    "text": "دلم می‌خواد ایران رو ببینم.",
+    "stimme": "farid"
+  },
+  "l35-khodabekhad": {
+    "text": "اگه خدا بخواد",
+    "stimme": "farid"
+  },
+  "l35-bastegi": {
+    "text": "بستگی داره.",
+    "stimme": "farid"
+  },
+  "l35-cherakena": {
+    "text": "چرا که نه؟",
+    "stimme": "farid"
+  },
+  "d35-1": {
+    "text": "اگه یه عالمه پول داشتی، چی کار می‌کردی؟",
+    "stimme": "dilara"
+  },
+  "d35-3": {
+    "text": "همین؟",
+    "stimme": "dilara"
+  },
+  "d35-2": {
+    "text": "یه خونه کنار دریا می‌خریدم.",
+    "stimme": "farid"
+  },
+  "d35-7": {
+    "text": "قول می‌دی؟",
+    "stimme": "dilara"
+  },
+  "d35-4": {
+    "text": "نه، برای همه بلیت می‌گرفتم که بیاین آلمان.",
+    "stimme": "farid"
+  },
+  "d35-5": {
+    "text": "کاش می‌شد! خیلی دوست دارم آلمان رو ببینم.",
+    "stimme": "dilara"
+  },
+  "d35-6": {
+    "text": "اگه بیای، همه جا رو نشونت می‌دم.",
+    "stimme": "farid"
+  },
+  "l36-tarif": {
+    "text": "یه چیزی تعریف کنم؟",
+    "stimme": "farid"
+  },
+  "d35-8": {
+    "text": "قول می‌دم!",
+    "stimme": "farid"
+  },
+  "l36-bezarbegam": {
+    "text": "بذار بگم.",
+    "stimme": "farid"
+  },
+  "l36-dashtammiraftam": {
+    "text": "داشتم می‌رفتم خونه.",
+    "stimme": "farid"
+  },
+  "l36-badesh": {
+    "text": "بعدش چی شد؟",
+    "stimme": "farid"
+  },
+  "l36-yeho": {
+    "text": "یهو",
+    "stimme": "farid"
+  },
+  "l36-bavaram": {
+    "text": "باورم نمی‌شد!",
+    "stimme": "farid"
+  },
+  "l36-avval": {
+    "text": "اول، بعد، آخرش",
+    "stimme": "farid"
+  },
+  "l36-bavarkon": {
+    "text": "باور کن!",
+    "stimme": "farid"
+  },
+  "l36-khande": {
+    "text": "از خنده مُردَم!",
+    "stimme": "farid"
+  },
+  "l36-kholase": {
+    "text": "خلاصه…",
+    "stimme": "farid"
+  },
+  "d36-1": {
+    "text": "خاله، بذارین یه چیزی تعریف کنم!",
+    "stimme": "farid"
+  },
+  "d36-2": {
+    "text": "بگو ببینم، چی شده؟",
+    "stimme": "dilara"
+  },
+  "d36-4": {
+    "text": "خب، بعدش چی شد؟",
+    "stimme": "dilara"
+  },
+  "d36-3": {
+    "text": "داشتم میومدم خونه، یهو یه گربه پرید جلوم!",
+    "stimme": "farid"
+  },
+  "d36-5": {
+    "text": "ترسیدم و افتادم تو آب!",
+    "stimme": "farid"
+  },
+  "d36-6": {
+    "text": "وای خدا! چیزیت که نشد؟",
+    "stimme": "dilara"
+  },
+  "d36-7": {
+    "text": "نه، ولی همه داشتن می‌خندیدن!",
+    "stimme": "farid"
+  },
+  "q25-1f": {
+    "text": "چرا دیروز نیومدی؟",
+    "stimme": "dilara"
+  },
+  "q25-2f": {
+    "text": "از دستم ناراحتی؟",
+    "stimme": "dilara"
+  },
+  "q25-1a": {
+    "text": "معذرت می‌خوام، یادم رفت!",
+    "stimme": "farid"
+  },
+  "q25-2a": {
+    "text": "نه، عیب نداره. آشتی!",
+    "stimme": "farid"
+  },
+  "q26-1f": {
+    "text": "جمعه وقت داری؟",
+    "stimme": "dilara"
+  },
+  "q26-2f": {
+    "text": "شام بیا خونه‌ی ما!",
+    "stimme": "dilara"
+  },
+  "q27-1f": {
+    "text": "این پیرهن بهم میاد؟",
+    "stimme": "dilara"
+  },
+  "q26-1a": {
+    "text": "جمعه نه. شنبه چطوره؟",
+    "stimme": "farid"
+  },
+  "q26-2a": {
+    "text": "خیلی ممنون! چیزی بیارم؟",
+    "stimme": "farid"
+  },
+  "q27-1a": {
+    "text": "آره، خیلی بهت میاد!",
+    "stimme": "farid"
+  },
+  "q27-2a": {
+    "text": "نه، برام بزرگه.",
+    "stimme": "farid"
+  },
+  "q28-1f": {
+    "text": "تو چی می‌خوری؟",
+    "stimme": "dilara"
+  },
+  "q27-2f": {
+    "text": "اندازه‌تونه؟",
+    "stimme": "dilara"
+  },
+  "q28-1a": {
+    "text": "من کباب می‌خورم. شما چی؟",
+    "stimme": "farid"
+  },
+  "q28-2f": {
+    "text": "امروز مهمون من!",
+    "stimme": "dilara"
+  },
+  "q29-1f": {
+    "text": "گواهینامه داری؟",
+    "stimme": "dilara"
+  },
+  "q28-2a": {
+    "text": "نه خاله، این دفعه نوبت منه!",
+    "stimme": "farid"
+  },
+  "q29-1a": {
+    "text": "هنوز نه. دارم می‌گیرم.",
+    "stimme": "farid"
+  },
+  "q30-1a": {
+    "text": "نه، می‌خوام کمک کنم!",
+    "stimme": "farid"
+  },
+  "q29-2f": {
+    "text": "کجایی؟ منتظرتم!",
+    "stimme": "dilara"
+  },
+  "q29-2a": {
+    "text": "تو راهم. خیلی شلوغه!",
+    "stimme": "farid"
+  },
+  "q30-1f": {
+    "text": "تو مهمونی، بشین!",
+    "stimme": "dilara"
+  },
+  "q31-1f": {
+    "text": "چرا ساکتی؟",
+    "stimme": "dilara"
+  },
+  "q30-2a": {
+    "text": "چشم! قاشقا کجان؟",
+    "stimme": "farid"
+  },
+  "q30-2f": {
+    "text": "سفره رو بنداز، عزیزم.",
+    "stimme": "dilara"
+  },
+  "q31-1a": {
+    "text": "یه کم استرس دارم.",
+    "stimme": "farid"
+  },
+  "q31-2a": {
+    "text": "نترس، تو می‌تونی!",
+    "stimme": "farid"
+  },
+  "q32-1f": {
+    "text": "چرا جواب نمی‌دی؟",
+    "stimme": "dilara"
+  },
+  "q31-2f": {
+    "text": "فردا امتحان دارم. می‌ترسم!",
+    "stimme": "dilara"
+  },
+  "q32-1a": {
+    "text": "ببخشید، الان دیدم!",
+    "stimme": "farid"
+  },
+  "q32-2a": {
+    "text": "آره، رسید. خیلی قشنگه!",
+    "stimme": "farid"
+  },
+  "q32-2f": {
+    "text": "عکس رو فرستادم. رسید؟",
+    "stimme": "dilara"
+  },
+  "q33-1f": {
+    "text": "از این آهنگ خوشت میاد؟",
+    "stimme": "dilara"
+  },
+  "q33-2f": {
+    "text": "پاشو، بیا برقصیم!",
+    "stimme": "dilara"
+  },
+  "q33-1a": {
+    "text": "آره، عاشقشم! کی می‌خونه؟",
+    "stimme": "farid"
+  },
+  "q33-2a": {
+    "text": "آخه بلد نیستم برقصم!",
+    "stimme": "farid"
+  },
+  "q34-1f": {
+    "text": "دوستم فوت کرده.",
+    "stimme": "dilara"
+  },
+  "q34-2f": {
+    "text": "امروز حالم خوب نیست.",
+    "stimme": "dilara"
+  },
+  "q34-2a": {
+    "text": "کاری از دستم برمیاد؟",
+    "stimme": "farid"
+  },
+  "q34-1a": {
+    "text": "خیلی متأسفم. تسلیت می‌گم.",
+    "stimme": "farid"
+  },
+  "q35-1f": {
+    "text": "اگه پول داشتی، چی کار می‌کردی؟",
+    "stimme": "dilara"
+  },
+  "q35-1a": {
+    "text": "یه خونه کنار دریا می‌خریدم.",
+    "stimme": "farid"
+  },
+  "q35-2a": {
+    "text": "اگه بتونم، حتماً میام!",
+    "stimme": "farid"
+  },
+  "q35-2f": {
+    "text": "تابستون میای پیش ما؟",
+    "stimme": "dilara"
+  },
+  "q36-1f": {
+    "text": "یه چیزی تعریف کنم؟",
+    "stimme": "dilara"
+  },
+  "q36-1a": {
+    "text": "آره، بگو! چی شده؟",
+    "stimme": "farid"
+  },
+  "q36-2a": {
+    "text": "جدی؟ بعدش چی شد؟",
+    "stimme": "farid"
+  },
+  "q36-2f": {
+    "text": "یهو یه گربه پرید جلوم!",
+    "stimme": "dilara"
   }
 }

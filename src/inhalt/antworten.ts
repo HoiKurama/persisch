@@ -131,6 +131,54 @@ const NACH_LEKTION: Record<number, Zeile[]> = {
     [OMA, ['fahmidi chi goftam?', 'فهمیدی چی گفتم؟', 'Hast du verstanden, was ich gesagt habe?'], ['na, bebakhshid. ye bâr-e dige begin, lotfan.', 'نه، ببخشید. یه بار دیگه بگین، لطفاً.', 'Nein, Entschuldigung. Sagen Sie es bitte noch einmal.']],
     [TANTE, ['fârsit kheyli khub shode!', 'فارسیت خیلی خوب شده!', 'Dein Persisch ist sehr gut geworden!'], ['jeddi? kheyli mamnun!', 'جدی؟ خیلی ممنون!', 'Echt? Vielen Dank!']],
   ],
+  25: [
+    [MINA, ['cherâ diruz nayumadi?', 'چرا دیروز نیومدی؟', 'Warum bist du gestern nicht gekommen?'], ['ma’zerat mikhâm, yâdam raft!', 'معذرت می‌خوام، یادم رفت!', 'Es tut mir leid, ich habe es vergessen!']],
+    [MINA, ['az dastam nârâhati?', 'از دستم ناراحتی؟', 'Bist du sauer auf mich?'], ['na, eyb nadâre. âshti!', 'نه، عیب نداره. آشتی!', 'Nein, macht nichts. Alles wieder gut!']],
+  ],
+  26: [
+    [TANTE, ['jom’e vaght dâri?', 'جمعه وقت داری؟', 'Hast du am Freitag Zeit?'], ['jom’e na. shanbe chetor-e?', 'جمعه نه. شنبه چطوره؟', 'Freitag nicht. Wie ist es mit Samstag?']],
+    [TANTE, ['shâm biâ khune-ye mâ!', 'شام بیا خونه‌ی ما!', 'Komm zum Abendessen zu uns!'], ['kheyli mamnun! chizi biâram?', 'خیلی ممنون! چیزی بیارم؟', 'Vielen Dank! Soll ich etwas mitbringen?']],
+  ],
+  27: [
+    [MINA, ['in pirhan behem miâd?', 'این پیرهن بهم میاد؟', 'Steht mir dieses Kleid?'], ['âre, kheyli behet miâd!', 'آره، خیلی بهت میاد!', 'Ja, das steht dir sehr gut!']],
+    [LADEN, ['andâzatun-e?', 'اندازه‌تونه؟', 'Passt es Ihnen?'], ['na, barâm bozorg-e.', 'نه، برام بزرگه.', 'Nein, es ist mir zu groß.']],
+  ],
+  28: [
+    [TANTE, ['to chi mikhori?', 'تو چی می‌خوری؟', 'Was isst du?'], ['man kabâb mikhoram. shomâ chi?', 'من کباب می‌خورم. شما چی؟', 'Ich nehme Kebab. Und Sie?']],
+    [TANTE, ['emruz mehmun-e man!', 'امروز مهمون من!', 'Heute lade ich ein!'], ['na khâle, in daf’e nobat-e man-e!', 'نه خاله، این دفعه نوبت منه!', 'Nein, Tante, dieses Mal bin ich dran!']],
+  ],
+  29: [
+    [TANTE, ['govâhinâme dâri?', 'گواهینامه داری؟', 'Hast du einen Führerschein?'], ['hanuz na. dâram migiram.', 'هنوز نه. دارم می‌گیرم.', 'Noch nicht. Ich mache ihn gerade.']],
+    [MINA, ['kojâi? montazeretam!', 'کجایی؟ منتظرتم!', 'Wo bist du? Ich warte auf dich!'], ['tu râham. kheyli sholugh-e!', 'تو راهم. خیلی شلوغه!', 'Ich bin unterwegs. Es ist viel los!']],
+  ],
+  30: [
+    [OMA, ['to mehmuni, beshin!', 'تو مهمونی، بشین!', 'Du bist Gast, setz dich!'], ['na, mikhâm komak konam!', 'نه، می‌خوام کمک کنم!', 'Nein, ich will helfen!']],
+    [OMA, ['sofre-ro bendâz, azizam.', 'سفره رو بنداز، عزیزم.', 'Deck den Tisch, mein Lieber.'], ['chashm! ghâshoghâ kojân?', 'چشم! قاشقا کجان؟', 'Mach ich! Wo sind die Löffel?']],
+  ],
+  31: [
+    [MINA, ['cherâ sâketi?', 'چرا ساکتی؟', 'Warum bist du so still?'], ['ye kam esteres dâram.', 'یه کم استرس دارم.', 'Ich bin etwas gestresst.']],
+    [MINA, ['fardâ emtehân dâram. mitarsam!', 'فردا امتحان دارم. می‌ترسم!', 'Ich habe morgen eine Prüfung. Ich habe Angst!'], ['natars, to mituni!', 'نترس، تو می‌تونی!', 'Keine Angst, du schaffst das!']],
+  ],
+  32: [
+    [MINA, ['cherâ javâb nemidi?', 'چرا جواب نمی‌دی؟', 'Warum antwortest du nicht?'], ['bebakhshid, alân didam!', 'ببخشید، الان دیدم!', 'Entschuldigung, ich habe es gerade erst gesehen!']],
+    [OMA, ['aks-o ferestâdam. resid?', 'عکس رو فرستادم. رسید؟', 'Ich habe das Foto geschickt. Ist es angekommen?'], ['âre, resid. kheyli ghashang-e!', 'آره، رسید. خیلی قشنگه!', 'Ja, ist angekommen. Es ist sehr schön!']],
+  ],
+  33: [
+    [MINA, ['az in âhang khoshet miâd?', 'از این آهنگ خوشت میاد؟', 'Gefällt dir dieses Lied?'], ['âre, âsheghesham! ki mikhune?', 'آره، عاشقشم! کی می‌خونه؟', 'Ja, ich liebe es! Wer singt das?']],
+    [TANTE, ['pâsho, biâ beraghsim!', 'پاشو، بیا برقصیم!', 'Steh auf, komm, wir tanzen!'], ['âkhe balad nistam beraghsam!', 'آخه بلد نیستم برقصم!', 'Aber ich kann doch nicht tanzen!']],
+  ],
+  34: [
+    [OMA, ['dustam fot karde.', 'دوستم فوت کرده.', 'Meine Freundin ist gestorben.'], ['kheyli mota’assefam. tasliyat migam.', 'خیلی متأسفم. تسلیت می‌گم.', 'Es tut mir sehr leid. Mein Beileid.']],
+    [TANTE, ['emruz hâlam khub nist.', 'امروز حالم خوب نیست.', 'Heute geht es mir nicht gut.'], ['kâri az dastam bar miâd?', 'کاری از دستم برمیاد؟', 'Kann ich etwas für Sie tun?']],
+  ],
+  35: [
+    [MINA, ['age pul dâshti, chi kâr mikardi?', 'اگه پول داشتی، چی کار می‌کردی؟', 'Was würdest du machen, wenn du Geld hättest?'], ['ye khune kenâr-e daryâ mikharidam.', 'یه خونه کنار دریا می‌خریدم.', 'Ich würde ein Haus am Meer kaufen.']],
+    [OMA, ['tâbestun miâi pish-e mâ?', 'تابستون میای پیش ما؟', 'Kommst du im Sommer zu uns?'], ['age betunam, hatman miâm!', 'اگه بتونم، حتماً میام!', 'Wenn ich kann, komme ich auf jeden Fall!']],
+  ],
+  36: [
+    [MINA, ['ye chizi ta’rif konam?', 'یه چیزی تعریف کنم؟', 'Soll ich dir was erzählen?'], ['âre, begu! chi shode?', 'آره، بگو! چی شده؟', 'Ja, erzähl! Was ist passiert?']],
+    [MINA, ['yeho ye gorbe parid jelom!', 'یهو یه گربه پرید جلوم!', 'Plötzlich sprang eine Katze vor mich!'], ['jeddi? ba’desh chi shod?', 'جدی؟ بعدش چی شد؟', 'Echt? Und was ist dann passiert?']],
+  ],
 }
 
 function satz(id: string, [um, fa, de]: Text): Satz {

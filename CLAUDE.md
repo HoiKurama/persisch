@@ -67,4 +67,6 @@ Veröffentlichen mit `npm run veroeffentlichen` (Zweig gh-pages).
    Gesundheit, Wetter/Reisen, Menschen, Zukunft, im Gespräch bleiben), acht Hörgeschichten, Verb-Trainer.
 5. ✅ v1.2.0 (2026-12-26): eigene Wörter (`EigeneSeite.tsx`) und falsch beantwortete Verbformen im Karteikasten.
 6. ✅ v1.3.0 (2026-12-26): „Schnell antworten“ mit 55 Fragen und Fünf-Sekunden-Uhr.
+7. ✅ v1.4.0 (2026-12-26): Lektion 25–36 (Entschuldigen, Verabreden, Kleidung, Restaurant, Auto, Haushalt, Gefühle, Handy,
+   Musik, Beileid, Träume/Bedingungen, Erzählen), 24 weitere Schnellfragen (79).
    Weiteres nach Meldungen oder Wünschen des Nutzers.
